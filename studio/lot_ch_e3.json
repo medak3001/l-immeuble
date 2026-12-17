@@ -1,0 +1,42 @@
+[
+ {
+  "nom": "loge_e3",
+  "image": "imm_loge_e2.png",
+  "n": 2,
+  "seed": 90189,
+  "prompt": "The floorboards have been pried up and taken away: the floor is now bare rough wooden joists and subfloor beams with dark gaps between them, a few bent nails, splinters and sawdust, a thin layer of dust. The stove still stands on its slate hearth. Keep exactly the same room, same camera, same framing, same brick frame, same walls and wall colour, same window, same black wood stove and copper flue pipe, same soft white winter daylight, no light on. Photorealistic miniature diorama.",
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "cabinet_e3",
+  "image": "imm_cabinet_e2.png",
+  "n": 2,
+  "seed": 90263,
+  "prompt": "The floorboards have been pried up and taken away: the floor is now bare rough wooden joists and subfloor beams with dark gaps between them, a few bent nails, splinters and sawdust, a thin layer of dust. The stove still stands on its slate hearth. Keep exactly the same room, same camera, same framing, same brick frame, same walls and wall colour, same window, same black wood stove and copper flue pipe, same soft white winter daylight, no light on. Photorealistic miniature diorama.",
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "horlogerie_e3",
+  "image": "imm_horlogerie_e2.png",
+  "n": 2,
+  "seed": 90337,
+  "prompt": "The floorboards have been pried up and taken away: the floor is now bare rough wooden joists and subfloor beams with dark gaps between them, a few bent nails, splinters and sawdust, a thin layer of dust. The stove still stands on its slate hearth. Keep exactly the same room, same camera, same framing, same brick frame, same walls and wall colour, same window, same black wood stove and copper flue pipe, same soft white winter daylight, no light on. Photorealistic miniature diorama.",
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "classe_e3",
+  "image": "imm_classe_e2.png",
+  "n": 2,
+  "seed": 90411,
+  "prompt": "The floorboards have been pried up and taken away: the floor is now bare rough wooden joists and subfloor beams with dark gaps between them, a few bent nails, splinters and sawdust, a thin layer of dust. The stove still stands on its slate hearth. Keep exactly the same room, same camera, same framing, same brick frame, same walls and wall colour, same window, same black wood stove and copper flue pipe, same soft white winter daylight, no light on. Photorealistic miniature diorama.",
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "couture_e3",
+  "image": "imm_couture_e2.png",
+  "n": 2,
+  "seed": 90485,
+  "prompt": "The floorboards have been pried up and taken away: the floor is now bare rough wooden joists and subfloor beams with dark gaps between them, a few bent nails, splinters and sawdust, a thin layer of dust. The stove still stands on its slate hearth. Keep exactly the same room, same camera, same framing, same brick frame, same walls and wall colour, same window, same black wood stove and copper flue pipe, same soft white winter daylight, no light on. Photorealistic miniature diorama.",
+  "api": "http://127.0.0.1:8188"
+ }
+]

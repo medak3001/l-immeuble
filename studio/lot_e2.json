@@ -1,0 +1,9 @@
+[
+ {
+  "nom": "musique_e2_sansmeubles",
+  "image": "imm_musique_e1.png",
+  "n": 3,
+  "seed": 71100,
+  "prompt": "Remove all the furniture and belongings from this room: the piano and its stool, the cello and its stand, the music stand, the velvet armchair and throw, the rug, the picture frames, the gilded frame, the candles, the dried flowers and the velvet curtains are all gone (only the bare curtain rod remains), leaving faint pale marks on the walls where the frames hung. The herringbone parquet floor stays, bare and dusty. Keep exactly the same room, same camera, same framing, same brick frame, same walls, window, curtain rod, copper flue pipe and wood stove, same daylight. Photorealistic miniature diorama."
+ }
+]

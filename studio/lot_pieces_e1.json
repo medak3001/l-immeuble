@@ -1,0 +1,79 @@
+[
+ {
+  "nom": "salon_e1",
+  "image": "imm_musique_e2.png",
+  "n": 3,
+  "seed": 74000,
+  "prompt": "Turn this empty room into the cosy ground-floor living room of an old retired man: a deep moss-green velvet sofa with knitted cushions and a plaid, a thick wool rug, an old wooden valve radio set on a side table, a low coffee table with a teapot, a reading lamp (switched off), shelves of old books, framed family photographs, walls papered with faded mustard and sage floral wallpaper, herringbone parquet floor. A cat basket near the stove. Keep exactly the same room geometry, same camera, same framing, same brick frame and floor slab, same window position and size, same black cast-iron wood stove and copper flue pipe on the right, same soft white winter daylight. No electric light is on (the power is cut): only daylight from the window. No people. Photorealistic handcrafted miniature diorama, rich realistic materials, ultra detailed."
+ },
+ {
+  "nom": "loge_e1",
+  "image": "imm_musique_e2.png",
+  "n": 3,
+  "seed": 74100,
+  "prompt": "Turn this empty room into the lodge of the building's old concierge: a wall-mounted wooden key cabinet full of numbered brass keys, a pigeon-hole letter rack with envelopes and parcels, a small desk with a ledger and an oil lamp, a worn leather armchair, a lace curtain on the window, potted geraniums, walls painted duck-egg blue, tiled floor in black and white cement tiles. Keep exactly the same room geometry, same camera, same framing, same brick frame and floor slab, same window position and size, same black cast-iron wood stove and copper flue pipe on the right, same soft white winter daylight. No electric light is on (the power is cut): only daylight from the window. No people. Photorealistic handcrafted miniature diorama, rich realistic materials, ultra detailed."
+ },
+ {
+  "nom": "atelier_e1",
+  "image": "imm_musique_e2.png",
+  "n": 3,
+  "seed": 74200,
+  "prompt": "Turn this empty room into a carpenter's workshop: a long heavy oak workbench with a cast-iron vice, hand planes, chisels and saws hanging on a pegboard wall, wood shavings and sawdust on the floor, planks stacked against the wall, a half-finished wooden chair, a green enamel work lamp (off), walls of bare whitewashed plaster, wide old pine floorboards. Keep exactly the same room geometry, same camera, same framing, same brick frame and floor slab, same window position and size, same black cast-iron wood stove and copper flue pipe on the right, same soft white winter daylight. No electric light is on (the power is cut): only daylight from the window. No people. Photorealistic handcrafted miniature diorama, rich realistic materials, ultra detailed."
+ },
+ {
+  "nom": "cabinet_e1",
+  "image": "imm_musique_e2.png",
+  "n": 3,
+  "seed": 74300,
+  "prompt": "Turn this empty room into a small nurse's consulting room: a glass-fronted white medicine cabinet with brown glass bottles and jars, a leather examination daybed with a folded wool blanket, a folding screen, a small desk with a brown leather nurse's bag, a stethoscope and a mortar and pestle, a washbasin and a jug, walls painted pale sage green, linoleum floor. No cross symbol anywhere. Keep exactly the same room geometry, same camera, same framing, same brick frame and floor slab, same window position and size, same black cast-iron wood stove and copper flue pipe on the right, same soft white winter daylight. No electric light is on (the power is cut): only daylight from the window. No people. Photorealistic handcrafted miniature diorama, rich realistic materials, ultra detailed."
+ },
+ {
+  "nom": "cuisine_e1",
+  "image": "imm_musique_e2.png",
+  "n": 3,
+  "seed": 74400,
+  "prompt": "Turn this empty room into the kitchen of a cook: an old cast-iron cooking range, copper pans and ladles hanging on a rail, a big wooden table with a bowl of potatoes, onions and bread, shelves with jars of preserves and spices, braids of garlic, a stoneware sink, a chef's apron on a hook, white metro tiles on the walls, terracotta tomette floor. Keep exactly the same room geometry, same camera, same framing, same brick frame and floor slab, same window position and size, same black cast-iron wood stove and copper flue pipe on the right, same soft white winter daylight. No electric light is on (the power is cut): only daylight from the window. No people. Photorealistic handcrafted miniature diorama, rich realistic materials, ultra detailed."
+ },
+ {
+  "nom": "horlogerie_e1",
+  "image": "imm_musique_e2.png",
+  "n": 3,
+  "seed": 74500,
+  "prompt": "Turn this empty room into a watchmaker's workshop: a tall oak grandfather clock against the left wall, a watchmaker's workbench under the window with tiny tools, loupes, gears and open pocket watches, many wall clocks of all sizes, a glass display case of watches, a stool, walls covered with dark green damask wallpaper, oak parquet floor. Keep exactly the same room geometry, same camera, same framing, same brick frame and floor slab, same window position and size, same black cast-iron wood stove and copper flue pipe on the right, same soft white winter daylight. No electric light is on (the power is cut): only daylight from the window. No people. Photorealistic handcrafted miniature diorama, rich realistic materials, ultra detailed."
+ },
+ {
+  "nom": "studio_e1",
+  "image": "imm_musique_e2.png",
+  "n": 3,
+  "seed": 74600,
+  "prompt": "Turn this empty room into the small studio of a young delivery cyclist: an orange cargo bike parked in the middle, a wooden loft bed on stilts with a desk underneath, a backpack, helmets and orange bags on hooks, a map of the city pinned on the wall, plants, string of paper lanterns (unlit), walls painted soft white, painted grey floorboards. Keep exactly the same room geometry, same camera, same framing, same brick frame and floor slab, same window position and size, same black cast-iron wood stove and copper flue pipe on the right, same soft white winter daylight. No electric light is on (the power is cut): only daylight from the window. No people. Photorealistic handcrafted miniature diorama, rich realistic materials, ultra detailed."
+ },
+ {
+  "nom": "classe_e1",
+  "image": "imm_musique_e2.png",
+  "n": 3,
+  "seed": 74700,
+  "prompt": "Turn this empty room into an old village schoolroom: a large green blackboard on the left wall with chalk drawings, a few rows of small wooden desks with inkwells and little chairs, a teacher's desk with a globe and a stack of books, old pull-down maps of the world, children's drawings pinned on the wall, an abacus, walls painted cream and pale blue, worn oak floorboards. Keep exactly the same room geometry, same camera, same framing, same brick frame and floor slab, same window position and size, same black cast-iron wood stove and copper flue pipe on the right, same soft white winter daylight. No electric light is on (the power is cut): only daylight from the window. No people. Photorealistic handcrafted miniature diorama, rich realistic materials, ultra detailed."
+ },
+ {
+  "nom": "grandappart_e1",
+  "image": "imm_musique_e2.png",
+  "n": 3,
+  "seed": 74800,
+  "prompt": "Turn this empty room into the grand salon of a wealthy landlord: a massive carved walnut sideboard with silverware, a gilded bronze mantel clock under a glass dome, a crystal chandelier with real candles (unlit), a Louis XVI armchair in gold silk, heavy brocade curtains, oil paintings in golden frames, walls with crimson silk wallpaper and white mouldings, polished Versailles parquet. Keep exactly the same room geometry, same camera, same framing, same brick frame and floor slab, same window position and size, same black cast-iron wood stove and copper flue pipe on the right, same soft white winter daylight. No electric light is on (the power is cut): only daylight from the window. No people. Photorealistic handcrafted miniature diorama, rich realistic materials, ultra detailed."
+ },
+ {
+  "nom": "couture_e1",
+  "image": "imm_musique_e2.png",
+  "n": 3,
+  "seed": 74900,
+  "prompt": "Turn this empty room into a seamstress's sewing room: an antique black Singer-style treadle sewing machine with gold decorations under the window, a dressmaker's dummy wearing a half-finished plum dress, rolls and bolts of colourful fabrics on shelves, a tape measure, spools of thread, a patchwork quilt on a chair, an ironing board, walls with plum and cream striped wallpaper, oak parquet floor. Keep exactly the same room geometry, same camera, same framing, same brick frame and floor slab, same window position and size, same black cast-iron wood stove and copper flue pipe on the right, same soft white winter daylight. No electric light is on (the power is cut): only daylight from the window. No people. Photorealistic handcrafted miniature diorama, rich realistic materials, ultra detailed."
+ },
+ {
+  "nom": "mansarde_e1",
+  "image": "imm_musique_e2.png",
+  "n": 3,
+  "seed": 75000,
+  "prompt": "Turn this empty room into an attic room right under the roof: the ceiling now slopes steeply down to the right with exposed old oak rafters, a small skylight in the sloping roof instead of the window, a narrow iron bed under the slope with a red wool blanket, coils of climbing rope, carabiners and a red woollen hat hanging on a beam, a roofer's tool bag, zinc sheets, walls of rough whitewashed plaster, wide pine floorboards. Keep exactly the same room geometry, same camera, same framing, same brick frame and floor slab, same window position and size, same black cast-iron wood stove and copper flue pipe on the right, same soft white winter daylight. No electric light is on (the power is cut): only daylight from the window. No people. Photorealistic handcrafted miniature diorama, rich realistic materials, ultra detailed."
+ }
+]

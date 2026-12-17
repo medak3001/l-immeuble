@@ -1,0 +1,30 @@
+[
+ {
+  "nom": "musique_n1",
+  "image": "imm_musique_e1.png",
+  "n": 2,
+  "seed": 75010,
+  "prompt": "It is now a deep winter night: the sky outside the window is deep petrol blue with falling snow, the room is plunged into deep cool petrol-blue darkness, only faint moonlight and the glow of snow, the wood stove is cold and unlit. Keep exactly the same room, same camera, same framing, same objects and their positions, same brick frame. Photorealistic miniature diorama."
+ },
+ {
+  "nom": "musique_n2",
+  "image": "imm_musique_e2.png",
+  "n": 2,
+  "seed": 75020,
+  "prompt": "It is now a deep winter night: the sky outside the window is deep petrol blue with falling snow, the room is plunged into deep cool petrol-blue darkness, only faint moonlight and the glow of snow, the wood stove is cold and unlit. Keep exactly the same room, same camera, same framing, same objects and their positions, same brick frame. Photorealistic miniature diorama."
+ },
+ {
+  "nom": "musique_n3",
+  "image": "imm_musique_e3.png",
+  "n": 2,
+  "seed": 75030,
+  "prompt": "It is now a deep winter night: the sky outside the window is deep petrol blue with falling snow, the room is plunged into deep cool petrol-blue darkness, only faint moonlight and the glow of snow, the wood stove is cold and unlit. Keep exactly the same room, same camera, same framing, same objects and their positions, same brick frame. Photorealistic miniature diorama."
+ },
+ {
+  "nom": "musique_n4",
+  "image": "imm_musique_e4.png",
+  "n": 2,
+  "seed": 75040,
+  "prompt": "It is now a deep winter night: the sky outside the window is deep petrol blue with falling snow, the room is plunged into deep cool petrol-blue darkness, only faint moonlight and the glow of snow, the wood stove is cold and unlit. Keep exactly the same room, same camera, same framing, same objects and their positions, same brick frame. Photorealistic miniature diorama."
+ }
+]

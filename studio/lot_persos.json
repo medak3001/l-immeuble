@@ -1,0 +1,122 @@
+[
+ {
+  "nom": "perso_odile",
+  "prompt": "Odile, the old retired concierge of the building, a small lively woman in her seventies with short white curly hair and round glasses, a teal duck-blue knitted cardigan over a flowered dress, thick wool stockings, felt slippers, a big ring of brass keys hanging at her belt. Full-body character, standing, facing the viewer in a gentle three-quarter view, whole body visible from head to shoes, centered, warm kind expressive face, dressed warmly for a hard winter without heating, realistic handcrafted look like a beautifully painted collectible figurine for an antique dollhouse, soft warm studio light, plain light warm-grey seamless background, no shadow on the background, ultra detailed, sharp, premium game character art, single person, no text.",
+  "w": 832,
+  "h": 1248,
+  "n": 3,
+  "seed": 76000,
+  "neg": "text, letters, watermark, logo, blurry, lowres, deformed, extra fingers, extra limbs, cropped feet, cut off head, multiple people, busy background, red cross",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "perso_gaston",
+  "prompt": "Gaston, a kind retired man in his late seventies with a full white beard and a flat cap, a mustard-yellow cable-knit jumper, brown corduroy trousers, holding a black cat with yellow eyes in his arms. Full-body character, standing, facing the viewer in a gentle three-quarter view, whole body visible from head to shoes, centered, warm kind expressive face, dressed warmly for a hard winter without heating, realistic handcrafted look like a beautifully painted collectible figurine for an antique dollhouse, soft warm studio light, plain light warm-grey seamless background, no shadow on the background, ultra detailed, sharp, premium game character art, single person, no text.",
+  "w": 832,
+  "h": 1248,
+  "n": 3,
+  "seed": 76050,
+  "neg": "text, letters, watermark, logo, blurry, lowres, deformed, extra fingers, extra limbs, cropped feet, cut off head, multiple people, busy background, red cross",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "perso_marius",
+  "prompt": "Marius, a sturdy carpenter in his fifties with a greying moustache, rolled sleeves over a flannel shirt, a forest-green leather work apron, a carpenter's pencil behind his ear, strong hands. Full-body character, standing, facing the viewer in a gentle three-quarter view, whole body visible from head to shoes, centered, warm kind expressive face, dressed warmly for a hard winter without heating, realistic handcrafted look like a beautifully painted collectible figurine for an antique dollhouse, soft warm studio light, plain light warm-grey seamless background, no shadow on the background, ultra detailed, sharp, premium game character art, single person, no text.",
+  "w": 832,
+  "h": 1248,
+  "n": 3,
+  "seed": 76100,
+  "neg": "text, letters, watermark, logo, blurry, lowres, deformed, extra fingers, extra limbs, cropped feet, cut off head, multiple people, busy background, red cross",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "perso_ines",
+  "prompt": "Ines, a nurse in her thirties of North African descent with dark hair in a bun, a light-coloured nurse's tunic under a thick grey wool cardigan, a brown leather medical bag in her hand. Full-body character, standing, facing the viewer in a gentle three-quarter view, whole body visible from head to shoes, centered, warm kind expressive face, dressed warmly for a hard winter without heating, realistic handcrafted look like a beautifully painted collectible figurine for an antique dollhouse, soft warm studio light, plain light warm-grey seamless background, no shadow on the background, ultra detailed, sharp, premium game character art, single person, no text.",
+  "w": 832,
+  "h": 1248,
+  "n": 3,
+  "seed": 76150,
+  "neg": "text, letters, watermark, logo, blurry, lowres, deformed, extra fingers, extra limbs, cropped feet, cut off head, multiple people, busy background, red cross",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "perso_bako",
+  "prompt": "Bako, a tall West African cook in his forties with a warm smile, a white double-breasted chef's jacket and an old worn chef's toque, a striped apron, a wooden ladle in his hand. Full-body character, standing, facing the viewer in a gentle three-quarter view, whole body visible from head to shoes, centered, warm kind expressive face, dressed warmly for a hard winter without heating, realistic handcrafted look like a beautifully painted collectible figurine for an antique dollhouse, soft warm studio light, plain light warm-grey seamless background, no shadow on the background, ultra detailed, sharp, premium game character art, single person, no text.",
+  "w": 832,
+  "h": 1248,
+  "n": 3,
+  "seed": 76200,
+  "neg": "text, letters, watermark, logo, blurry, lowres, deformed, extra fingers, extra limbs, cropped feet, cut off head, multiple people, busy background, red cross",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "perso_lila",
+  "prompt": "Lila, a young cellist in her twenties with long red wavy hair, a bordeaux velvet dress with a long knitted scarf, fingerless gloves, holding a cello by its neck. Full-body character, standing, facing the viewer in a gentle three-quarter view, whole body visible from head to shoes, centered, warm kind expressive face, dressed warmly for a hard winter without heating, realistic handcrafted look like a beautifully painted collectible figurine for an antique dollhouse, soft warm studio light, plain light warm-grey seamless background, no shadow on the background, ultra detailed, sharp, premium game character art, single person, no text.",
+  "w": 832,
+  "h": 1248,
+  "n": 3,
+  "seed": 76250,
+  "neg": "text, letters, watermark, logo, blurry, lowres, deformed, extra fingers, extra limbs, cropped feet, cut off head, multiple people, busy background, red cross",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "perso_fournier",
+  "prompt": "Monsieur Fournier, an elderly watchmaker in his sixties, thin and elegant, a slate-grey three-piece suit with a pocket watch chain, a watchmaker's loupe pushed up on his forehead, neat grey hair. Full-body character, standing, facing the viewer in a gentle three-quarter view, whole body visible from head to shoes, centered, warm kind expressive face, dressed warmly for a hard winter without heating, realistic handcrafted look like a beautifully painted collectible figurine for an antique dollhouse, soft warm studio light, plain light warm-grey seamless background, no shadow on the background, ultra detailed, sharp, premium game character art, single person, no text.",
+  "w": 832,
+  "h": 1248,
+  "n": 3,
+  "seed": 76300,
+  "neg": "text, letters, watermark, logo, blurry, lowres, deformed, extra fingers, extra limbs, cropped feet, cut off head, multiple people, busy background, red cross",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "perso_sofia",
+  "prompt": "Sofia, a young delivery cyclist in her twenties with a dark ponytail, a bright orange windbreaker, a beanie, gloves, a cycling helmet clipped to her backpack, energetic. Full-body character, standing, facing the viewer in a gentle three-quarter view, whole body visible from head to shoes, centered, warm kind expressive face, dressed warmly for a hard winter without heating, realistic handcrafted look like a beautifully painted collectible figurine for an antique dollhouse, soft warm studio light, plain light warm-grey seamless background, no shadow on the background, ultra detailed, sharp, premium game character art, single person, no text.",
+  "w": 832,
+  "h": 1248,
+  "n": 3,
+  "seed": 76350,
+  "neg": "text, letters, watermark, logo, blurry, lowres, deformed, extra fingers, extra limbs, cropped feet, cut off head, multiple people, busy background, red cross",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "perso_karim",
+  "prompt": "Karim, a primary school teacher in his thirties of Maghrebi descent with short dark hair and a short beard, a light blue shirt under a navy wool pullover, chalk dust on his fingers, holding a few books. Full-body character, standing, facing the viewer in a gentle three-quarter view, whole body visible from head to shoes, centered, warm kind expressive face, dressed warmly for a hard winter without heating, realistic handcrafted look like a beautifully painted collectible figurine for an antique dollhouse, soft warm studio light, plain light warm-grey seamless background, no shadow on the background, ultra detailed, sharp, premium game character art, single person, no text.",
+  "w": 832,
+  "h": 1248,
+  "n": 3,
+  "seed": 76400,
+  "neg": "text, letters, watermark, logo, blurry, lowres, deformed, extra fingers, extra limbs, cropped feet, cut off head, multiple people, busy background, red cross",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "perso_victor",
+  "prompt": "Victor, the building's landlord in his sixties, tall and a bit stiff, a long black wool overcoat with a fur collar, a silk scarf, slicked silver hair, a heavy ring of keys in his hand. Full-body character, standing, facing the viewer in a gentle three-quarter view, whole body visible from head to shoes, centered, warm kind expressive face, dressed warmly for a hard winter without heating, realistic handcrafted look like a beautifully painted collectible figurine for an antique dollhouse, soft warm studio light, plain light warm-grey seamless background, no shadow on the background, ultra detailed, sharp, premium game character art, single person, no text.",
+  "w": 832,
+  "h": 1248,
+  "n": 3,
+  "seed": 76450,
+  "neg": "text, letters, watermark, logo, blurry, lowres, deformed, extra fingers, extra limbs, cropped feet, cut off head, multiple people, busy background, red cross",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "perso_petrov",
+  "prompt": "Madame Petrov, a Russian-born seamstress in her sixties with grey hair in a bun, a plum-coloured knitted shawl over her shoulders, a tape measure around her neck, a pincushion on her wrist. Full-body character, standing, facing the viewer in a gentle three-quarter view, whole body visible from head to shoes, centered, warm kind expressive face, dressed warmly for a hard winter without heating, realistic handcrafted look like a beautifully painted collectible figurine for an antique dollhouse, soft warm studio light, plain light warm-grey seamless background, no shadow on the background, ultra detailed, sharp, premium game character art, single person, no text.",
+  "w": 832,
+  "h": 1248,
+  "n": 3,
+  "seed": 76500,
+  "neg": "text, letters, watermark, logo, blurry, lowres, deformed, extra fingers, extra limbs, cropped feet, cut off head, multiple people, busy background, red cross",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "perso_pablo",
+  "prompt": "Pablo, a roofer in his forties of Spanish descent, weathered tanned face, stubble, a red woollen beanie, a padded work jacket, a coil of climbing rope over his shoulder and carabiners at his belt. Full-body character, standing, facing the viewer in a gentle three-quarter view, whole body visible from head to shoes, centered, warm kind expressive face, dressed warmly for a hard winter without heating, realistic handcrafted look like a beautifully painted collectible figurine for an antique dollhouse, soft warm studio light, plain light warm-grey seamless background, no shadow on the background, ultra detailed, sharp, premium game character art, single person, no text.",
+  "w": 832,
+  "h": 1248,
+  "n": 3,
+  "seed": 76550,
+  "neg": "text, letters, watermark, logo, blurry, lowres, deformed, extra fingers, extra limbs, cropped feet, cut off head, multiple people, busy background, red cross",
+  "api": "http://127.0.0.1:8189"
+ }
+]

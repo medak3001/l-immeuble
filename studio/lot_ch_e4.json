@@ -1,0 +1,90 @@
+[
+ {
+  "nom": "salon_e4",
+  "image": "imm_salon_e3.png",
+  "n": 2,
+  "seed": 90153,
+  "prompt": "Same room, now abandoned to the cold: the window sashes and glass have been taken out, leaving the empty rectangular window opening exactly where the window was, same size and position, the wind blows snow in through it; patches of plaster and wallpaper have fallen off the walls showing bare brick and laths; a drift of snow lies on the bare floor joists under the window; frost on the walls and on the cold stove; cold steel-blue and white daylight. Keep exactly the same room geometry, same camera, same framing, same brick frame, same stove and copper flue pipe. Realistic, restrained, photorealistic miniature diorama.",
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "loge_e4",
+  "image": "imm_loge_e3.png",
+  "n": 2,
+  "seed": 90190,
+  "prompt": "Same room, now abandoned to the cold: the window sashes and glass have been taken out, leaving the empty rectangular window opening exactly where the window was, same size and position, the wind blows snow in through it; patches of plaster and wallpaper have fallen off the walls showing bare brick and laths; a drift of snow lies on the bare floor joists under the window; frost on the walls and on the cold stove; cold steel-blue and white daylight. Keep exactly the same room geometry, same camera, same framing, same brick frame, same stove and copper flue pipe. Realistic, restrained, photorealistic miniature diorama.",
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "atelier_e4",
+  "image": "imm_atelier_e3.png",
+  "n": 2,
+  "seed": 90227,
+  "prompt": "Same room, now abandoned to the cold: the window sashes and glass have been taken out, leaving the empty rectangular window opening exactly where the window was, same size and position, the wind blows snow in through it; patches of plaster and wallpaper have fallen off the walls showing bare brick and laths; a drift of snow lies on the bare floor joists under the window; frost on the walls and on the cold stove; cold steel-blue and white daylight. Keep exactly the same room geometry, same camera, same framing, same brick frame, same stove and copper flue pipe. Realistic, restrained, photorealistic miniature diorama.",
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "cabinet_e4",
+  "image": "imm_cabinet_e3.png",
+  "n": 2,
+  "seed": 90264,
+  "prompt": "Same room, now abandoned to the cold: the window sashes and glass have been taken out, leaving the empty rectangular window opening exactly where the window was, same size and position, the wind blows snow in through it; patches of plaster and wallpaper have fallen off the walls showing bare brick and laths; a drift of snow lies on the bare floor joists under the window; frost on the walls and on the cold stove; cold steel-blue and white daylight. Keep exactly the same room geometry, same camera, same framing, same brick frame, same stove and copper flue pipe. Realistic, restrained, photorealistic miniature diorama.",
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "cuisine_e4",
+  "image": "imm_cuisine_e3.png",
+  "n": 2,
+  "seed": 90301,
+  "prompt": "Same room, now abandoned to the cold: the window sashes and glass have been taken out, leaving the empty rectangular window opening exactly where the window was, same size and position, the wind blows snow in through it; patches of plaster and wallpaper have fallen off the walls showing bare brick and laths; a drift of snow lies on the bare floor joists under the window; frost on the walls and on the cold stove; cold steel-blue and white daylight. Keep exactly the same room geometry, same camera, same framing, same brick frame, same stove and copper flue pipe. Realistic, restrained, photorealistic miniature diorama.",
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "horlogerie_e4",
+  "image": "imm_horlogerie_e3.png",
+  "n": 2,
+  "seed": 90338,
+  "prompt": "Same room, now abandoned to the cold: the window sashes and glass have been taken out, leaving the empty rectangular window opening exactly where the window was, same size and position, the wind blows snow in through it; patches of plaster and wallpaper have fallen off the walls showing bare brick and laths; a drift of snow lies on the bare floor joists under the window; frost on the walls and on the cold stove; cold steel-blue and white daylight. Keep exactly the same room geometry, same camera, same framing, same brick frame, same stove and copper flue pipe. Realistic, restrained, photorealistic miniature diorama.",
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "studio_e4",
+  "image": "imm_studio_e3.png",
+  "n": 2,
+  "seed": 90375,
+  "prompt": "Same room, now abandoned to the cold: the window sashes and glass have been taken out, leaving the empty rectangular window opening exactly where the window was, same size and position, the wind blows snow in through it; patches of plaster and wallpaper have fallen off the walls showing bare brick and laths; a drift of snow lies on the bare floor joists under the window; frost on the walls and on the cold stove; cold steel-blue and white daylight. Keep exactly the same room geometry, same camera, same framing, same brick frame, same stove and copper flue pipe. Realistic, restrained, photorealistic miniature diorama.",
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "classe_e4",
+  "image": "imm_classe_e3.png",
+  "n": 2,
+  "seed": 90412,
+  "prompt": "Same room, now abandoned to the cold: the window sashes and glass have been taken out, leaving the empty rectangular window opening exactly where the window was, same size and position, the wind blows snow in through it; patches of plaster and wallpaper have fallen off the walls showing bare brick and laths; a drift of snow lies on the bare floor joists under the window; frost on the walls and on the cold stove; cold steel-blue and white daylight. Keep exactly the same room geometry, same camera, same framing, same brick frame, same stove and copper flue pipe. Realistic, restrained, photorealistic miniature diorama.",
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "grandappart_e4",
+  "image": "imm_grandappart_e3.png",
+  "n": 2,
+  "seed": 90449,
+  "prompt": "Same room, now abandoned to the cold: the window sashes and glass have been taken out, leaving the empty rectangular window opening exactly where the window was, same size and position, the wind blows snow in through it; patches of plaster and wallpaper have fallen off the walls showing bare brick and laths; a drift of snow lies on the bare floor joists under the window; frost on the walls and on the cold stove; cold steel-blue and white daylight. Keep exactly the same room geometry, same camera, same framing, same brick frame, same stove and copper flue pipe. Realistic, restrained, photorealistic miniature diorama.",
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "couture_e4",
+  "image": "imm_couture_e3.png",
+  "n": 2,
+  "seed": 90486,
+  "prompt": "Same room, now abandoned to the cold: the window sashes and glass have been taken out, leaving the empty rectangular window opening exactly where the window was, same size and position, the wind blows snow in through it; patches of plaster and wallpaper have fallen off the walls showing bare brick and laths; a drift of snow lies on the bare floor joists under the window; frost on the walls and on the cold stove; cold steel-blue and white daylight. Keep exactly the same room geometry, same camera, same framing, same brick frame, same stove and copper flue pipe. Realistic, restrained, photorealistic miniature diorama.",
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "mansarde_e4",
+  "image": "imm_mansarde_e3.png",
+  "n": 2,
+  "seed": 90523,
+  "prompt": "Same room, now abandoned to the cold: the window sashes and glass have been taken out, leaving the empty rectangular window opening exactly where the window was, same size and position, the wind blows snow in through it; patches of plaster and wallpaper have fallen off the walls showing bare brick and laths; a drift of snow lies on the bare floor joists under the window; frost on the walls and on the cold stove; cold steel-blue and white daylight. Keep exactly the same room geometry, same camera, same framing, same brick frame, same stove and copper flue pipe. Realistic, restrained, photorealistic miniature diorama.",
+  "api": "http://127.0.0.1:8188"
+ }
+]

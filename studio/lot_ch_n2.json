@@ -1,0 +1,90 @@
+[
+ {
+  "nom": "salon_n2",
+  "image": "imm_salon_e2.png",
+  "n": 1,
+  "seed": 90160,
+  "prompt": "It is now a deep winter night: the sky outside the window is deep petrol blue with falling snow, the room is plunged into deep cool petrol-blue darkness, only faint moonlight and the glow of snow, the wood stove is cold, dark and unlit, no fire, no lamp. Keep exactly the same room, same camera, same framing, same objects and their positions, same brick frame. Photorealistic miniature diorama.",
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "loge_n2",
+  "image": "imm_loge_e2.png",
+  "n": 1,
+  "seed": 90197,
+  "prompt": "It is now a deep winter night: the sky outside the window is deep petrol blue with falling snow, the room is plunged into deep cool petrol-blue darkness, only faint moonlight and the glow of snow, the wood stove is cold, dark and unlit, no fire, no lamp. Keep exactly the same room, same camera, same framing, same objects and their positions, same brick frame. Photorealistic miniature diorama.",
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "atelier_n2",
+  "image": "imm_atelier_e2.png",
+  "n": 1,
+  "seed": 90234,
+  "prompt": "It is now a deep winter night: the sky outside the window is deep petrol blue with falling snow, the room is plunged into deep cool petrol-blue darkness, only faint moonlight and the glow of snow, the wood stove is cold, dark and unlit, no fire, no lamp. Keep exactly the same room, same camera, same framing, same objects and their positions, same brick frame. Photorealistic miniature diorama.",
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "cabinet_n2",
+  "image": "imm_cabinet_e2.png",
+  "n": 1,
+  "seed": 90271,
+  "prompt": "It is now a deep winter night: the sky outside the window is deep petrol blue with falling snow, the room is plunged into deep cool petrol-blue darkness, only faint moonlight and the glow of snow, the wood stove is cold, dark and unlit, no fire, no lamp. Keep exactly the same room, same camera, same framing, same objects and their positions, same brick frame. Photorealistic miniature diorama.",
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "cuisine_n2",
+  "image": "imm_cuisine_e2.png",
+  "n": 1,
+  "seed": 90308,
+  "prompt": "It is now a deep winter night: the sky outside the window is deep petrol blue with falling snow, the room is plunged into deep cool petrol-blue darkness, only faint moonlight and the glow of snow, the wood stove is cold, dark and unlit, no fire, no lamp. Keep exactly the same room, same camera, same framing, same objects and their positions, same brick frame. Photorealistic miniature diorama.",
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "horlogerie_n2",
+  "image": "imm_horlogerie_e2.png",
+  "n": 1,
+  "seed": 90345,
+  "prompt": "It is now a deep winter night: the sky outside the window is deep petrol blue with falling snow, the room is plunged into deep cool petrol-blue darkness, only faint moonlight and the glow of snow, the wood stove is cold, dark and unlit, no fire, no lamp. Keep exactly the same room, same camera, same framing, same objects and their positions, same brick frame. Photorealistic miniature diorama.",
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "studio_n2",
+  "image": "imm_studio_e2.png",
+  "n": 1,
+  "seed": 90382,
+  "prompt": "It is now a deep winter night: the sky outside the window is deep petrol blue with falling snow, the room is plunged into deep cool petrol-blue darkness, only faint moonlight and the glow of snow, the wood stove is cold, dark and unlit, no fire, no lamp. Keep exactly the same room, same camera, same framing, same objects and their positions, same brick frame. Photorealistic miniature diorama.",
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "classe_n2",
+  "image": "imm_classe_e2.png",
+  "n": 1,
+  "seed": 90419,
+  "prompt": "It is now a deep winter night: the sky outside the window is deep petrol blue with falling snow, the room is plunged into deep cool petrol-blue darkness, only faint moonlight and the glow of snow, the wood stove is cold, dark and unlit, no fire, no lamp. Keep exactly the same room, same camera, same framing, same objects and their positions, same brick frame. Photorealistic miniature diorama.",
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "grandappart_n2",
+  "image": "imm_grandappart_e2.png",
+  "n": 1,
+  "seed": 90456,
+  "prompt": "It is now a deep winter night: the sky outside the window is deep petrol blue with falling snow, the room is plunged into deep cool petrol-blue darkness, only faint moonlight and the glow of snow, the wood stove is cold, dark and unlit, no fire, no lamp. Keep exactly the same room, same camera, same framing, same objects and their positions, same brick frame. Photorealistic miniature diorama.",
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "couture_n2",
+  "image": "imm_couture_e2.png",
+  "n": 1,
+  "seed": 90493,
+  "prompt": "It is now a deep winter night: the sky outside the window is deep petrol blue with falling snow, the room is plunged into deep cool petrol-blue darkness, only faint moonlight and the glow of snow, the wood stove is cold, dark and unlit, no fire, no lamp. Keep exactly the same room, same camera, same framing, same objects and their positions, same brick frame. Photorealistic miniature diorama.",
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "mansarde_n2",
+  "image": "imm_mansarde_e2.png",
+  "n": 1,
+  "seed": 90530,
+  "prompt": "It is now a deep winter night: the sky outside the window is deep petrol blue with falling snow, the room is plunged into deep cool petrol-blue darkness, only faint moonlight and the glow of snow, the wood stove is cold, dark and unlit, no fire, no lamp. Keep exactly the same room, same camera, same framing, same objects and their positions, same brick frame. Photorealistic miniature diorama.",
+  "api": "http://127.0.0.1:8188"
+ }
+]

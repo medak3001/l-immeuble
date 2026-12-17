@@ -1,0 +1,482 @@
+[
+ {
+  "nom": "v_odile_froid",
+  "image": "imm_v_odile.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79000,
+  "prompt": "The person is now very cold: shoulders hunched, arms wrapped around the body, a thick wool blanket over the shoulders, red nose, shivering, worried eyes, frost on the hair. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_odile_triste",
+  "image": "imm_v_odile.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79001,
+  "prompt": "The person is now sad and exhausted: head bowed, shoulders slumped, eyes lowered, a weary sorrowful expression, standing still. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_odile_valise",
+  "image": "imm_v_odile.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79002,
+  "prompt": "The person is now leaving: wearing a coat and scarf, holding a small old leather suitcase in one hand, turning slightly away towards the left, a sad farewell expression. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_odile_content",
+  "image": "imm_v_odile.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79003,
+  "prompt": "The person is now happy and warm: a big warm smile, relaxed shoulders, cheeks rosy, one hand raised in a friendly wave. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_gaston_froid",
+  "image": "imm_v_gaston.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79020,
+  "prompt": "The person is now very cold: shoulders hunched, arms wrapped around the body, a thick wool blanket over the shoulders, red nose, shivering, worried eyes, frost on the hair. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_gaston_triste",
+  "image": "imm_v_gaston.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79021,
+  "prompt": "The person is now sad and exhausted: head bowed, shoulders slumped, eyes lowered, a weary sorrowful expression, standing still. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_gaston_valise",
+  "image": "imm_v_gaston.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79022,
+  "prompt": "The person is now leaving: wearing a coat and scarf, holding a small old leather suitcase in one hand, turning slightly away towards the left, a sad farewell expression. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_gaston_content",
+  "image": "imm_v_gaston.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79023,
+  "prompt": "The person is now happy and warm: a big warm smile, relaxed shoulders, cheeks rosy, one hand raised in a friendly wave. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_marius_froid",
+  "image": "imm_v_marius.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79040,
+  "prompt": "The person is now very cold: shoulders hunched, arms wrapped around the body, a thick wool blanket over the shoulders, red nose, shivering, worried eyes, frost on the hair. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_marius_triste",
+  "image": "imm_v_marius.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79041,
+  "prompt": "The person is now sad and exhausted: head bowed, shoulders slumped, eyes lowered, a weary sorrowful expression, standing still. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_marius_valise",
+  "image": "imm_v_marius.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79042,
+  "prompt": "The person is now leaving: wearing a coat and scarf, holding a small old leather suitcase in one hand, turning slightly away towards the left, a sad farewell expression. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_marius_content",
+  "image": "imm_v_marius.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79043,
+  "prompt": "The person is now happy and warm: a big warm smile, relaxed shoulders, cheeks rosy, one hand raised in a friendly wave. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_ines_froid",
+  "image": "imm_v_ines.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79060,
+  "prompt": "The person is now very cold: shoulders hunched, arms wrapped around the body, a thick wool blanket over the shoulders, red nose, shivering, worried eyes, frost on the hair. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_ines_triste",
+  "image": "imm_v_ines.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79061,
+  "prompt": "The person is now sad and exhausted: head bowed, shoulders slumped, eyes lowered, a weary sorrowful expression, standing still. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_ines_valise",
+  "image": "imm_v_ines.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79062,
+  "prompt": "The person is now leaving: wearing a coat and scarf, holding a small old leather suitcase in one hand, turning slightly away towards the left, a sad farewell expression. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_ines_content",
+  "image": "imm_v_ines.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79063,
+  "prompt": "The person is now happy and warm: a big warm smile, relaxed shoulders, cheeks rosy, one hand raised in a friendly wave. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_bako_froid",
+  "image": "imm_v_bako.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79080,
+  "prompt": "The person is now very cold: shoulders hunched, arms wrapped around the body, a thick wool blanket over the shoulders, red nose, shivering, worried eyes, frost on the hair. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_bako_triste",
+  "image": "imm_v_bako.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79081,
+  "prompt": "The person is now sad and exhausted: head bowed, shoulders slumped, eyes lowered, a weary sorrowful expression, standing still. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_bako_valise",
+  "image": "imm_v_bako.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79082,
+  "prompt": "The person is now leaving: wearing a coat and scarf, holding a small old leather suitcase in one hand, turning slightly away towards the left, a sad farewell expression. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_bako_content",
+  "image": "imm_v_bako.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79083,
+  "prompt": "The person is now happy and warm: a big warm smile, relaxed shoulders, cheeks rosy, one hand raised in a friendly wave. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_lila_froid",
+  "image": "imm_v_lila.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79100,
+  "prompt": "The person is now very cold: shoulders hunched, arms wrapped around the body, a thick wool blanket over the shoulders, red nose, shivering, worried eyes, frost on the hair. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_lila_triste",
+  "image": "imm_v_lila.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79101,
+  "prompt": "The person is now sad and exhausted: head bowed, shoulders slumped, eyes lowered, a weary sorrowful expression, standing still. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_lila_valise",
+  "image": "imm_v_lila.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79102,
+  "prompt": "The person is now leaving: wearing a coat and scarf, holding a small old leather suitcase in one hand, turning slightly away towards the left, a sad farewell expression. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_lila_content",
+  "image": "imm_v_lila.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79103,
+  "prompt": "The person is now happy and warm: a big warm smile, relaxed shoulders, cheeks rosy, one hand raised in a friendly wave. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_fournier_froid",
+  "image": "imm_v_fournier.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79120,
+  "prompt": "The person is now very cold: shoulders hunched, arms wrapped around the body, a thick wool blanket over the shoulders, red nose, shivering, worried eyes, frost on the hair. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_fournier_triste",
+  "image": "imm_v_fournier.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79121,
+  "prompt": "The person is now sad and exhausted: head bowed, shoulders slumped, eyes lowered, a weary sorrowful expression, standing still. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_fournier_valise",
+  "image": "imm_v_fournier.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79122,
+  "prompt": "The person is now leaving: wearing a coat and scarf, holding a small old leather suitcase in one hand, turning slightly away towards the left, a sad farewell expression. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_fournier_content",
+  "image": "imm_v_fournier.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79123,
+  "prompt": "The person is now happy and warm: a big warm smile, relaxed shoulders, cheeks rosy, one hand raised in a friendly wave. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_sofia_froid",
+  "image": "imm_v_sofia.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79140,
+  "prompt": "The person is now very cold: shoulders hunched, arms wrapped around the body, a thick wool blanket over the shoulders, red nose, shivering, worried eyes, frost on the hair. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_sofia_triste",
+  "image": "imm_v_sofia.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79141,
+  "prompt": "The person is now sad and exhausted: head bowed, shoulders slumped, eyes lowered, a weary sorrowful expression, standing still. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_sofia_valise",
+  "image": "imm_v_sofia.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79142,
+  "prompt": "The person is now leaving: wearing a coat and scarf, holding a small old leather suitcase in one hand, turning slightly away towards the left, a sad farewell expression. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_sofia_content",
+  "image": "imm_v_sofia.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79143,
+  "prompt": "The person is now happy and warm: a big warm smile, relaxed shoulders, cheeks rosy, one hand raised in a friendly wave. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_karim_froid",
+  "image": "imm_v_karim.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79160,
+  "prompt": "The person is now very cold: shoulders hunched, arms wrapped around the body, a thick wool blanket over the shoulders, red nose, shivering, worried eyes, frost on the hair. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_karim_triste",
+  "image": "imm_v_karim.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79161,
+  "prompt": "The person is now sad and exhausted: head bowed, shoulders slumped, eyes lowered, a weary sorrowful expression, standing still. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_karim_valise",
+  "image": "imm_v_karim.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79162,
+  "prompt": "The person is now leaving: wearing a coat and scarf, holding a small old leather suitcase in one hand, turning slightly away towards the left, a sad farewell expression. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_karim_content",
+  "image": "imm_v_karim.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79163,
+  "prompt": "The person is now happy and warm: a big warm smile, relaxed shoulders, cheeks rosy, one hand raised in a friendly wave. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_victor_froid",
+  "image": "imm_v_victor.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79180,
+  "prompt": "The person is now very cold: shoulders hunched, arms wrapped around the body, a thick wool blanket over the shoulders, red nose, shivering, worried eyes, frost on the hair. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_victor_triste",
+  "image": "imm_v_victor.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79181,
+  "prompt": "The person is now sad and exhausted: head bowed, shoulders slumped, eyes lowered, a weary sorrowful expression, standing still. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_victor_valise",
+  "image": "imm_v_victor.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79182,
+  "prompt": "The person is now leaving: wearing a coat and scarf, holding a small old leather suitcase in one hand, turning slightly away towards the left, a sad farewell expression. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_victor_content",
+  "image": "imm_v_victor.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79183,
+  "prompt": "The person is now happy and warm: a big warm smile, relaxed shoulders, cheeks rosy, one hand raised in a friendly wave. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_petrov_froid",
+  "image": "imm_v_petrov.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79200,
+  "prompt": "The person is now very cold: shoulders hunched, arms wrapped around the body, a thick wool blanket over the shoulders, red nose, shivering, worried eyes, frost on the hair. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_petrov_triste",
+  "image": "imm_v_petrov.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79201,
+  "prompt": "The person is now sad and exhausted: head bowed, shoulders slumped, eyes lowered, a weary sorrowful expression, standing still. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_petrov_valise",
+  "image": "imm_v_petrov.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79202,
+  "prompt": "The person is now leaving: wearing a coat and scarf, holding a small old leather suitcase in one hand, turning slightly away towards the left, a sad farewell expression. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_petrov_content",
+  "image": "imm_v_petrov.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79203,
+  "prompt": "The person is now happy and warm: a big warm smile, relaxed shoulders, cheeks rosy, one hand raised in a friendly wave. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_pablo_froid",
+  "image": "imm_v_pablo.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79220,
+  "prompt": "The person is now very cold: shoulders hunched, arms wrapped around the body, a thick wool blanket over the shoulders, red nose, shivering, worried eyes, frost on the hair. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_pablo_triste",
+  "image": "imm_v_pablo.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79221,
+  "prompt": "The person is now sad and exhausted: head bowed, shoulders slumped, eyes lowered, a weary sorrowful expression, standing still. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_pablo_valise",
+  "image": "imm_v_pablo.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79222,
+  "prompt": "The person is now leaving: wearing a coat and scarf, holding a small old leather suitcase in one hand, turning slightly away towards the left, a sad farewell expression. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_pablo_content",
+  "image": "imm_v_pablo.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79223,
+  "prompt": "The person is now happy and warm: a big warm smile, relaxed shoulders, cheeks rosy, one hand raised in a friendly wave. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ }
+]

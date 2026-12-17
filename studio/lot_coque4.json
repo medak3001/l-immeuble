@@ -1,0 +1,20 @@
+[
+ {
+  "nom": "coque2_soir",
+  "image": "imm_coque2_jour.png",
+  "w": 1152,
+  "h": 1472,
+  "n": 2,
+  "seed": 82000,
+  "prompt": "It is now a deep winter evening after a power cut: deep petrol-blue night sky with falling snow, the neighbouring buildings are completely dark with no lit window, the street lamps are off, faint cold moonlight on the snow, the 12 empty rooms are dark and bluish. Keep exactly the same building, same camera, same framing, same grid of 12 empty rooms, same roof, street and lamp posts. Photorealistic miniature diorama."
+ },
+ {
+  "nom": "coque2_tempete",
+  "image": "imm_coque2_jour.png",
+  "w": 1152,
+  "h": 1472,
+  "n": 2,
+  "seed": 82100,
+  "prompt": "A violent snowstorm is raging: almost monochrome grey-blue light, thick snow blowing across the picture, snow piling on the roof, ledges and street, the neighbouring buildings half hidden by the blizzard, very cold and dramatic. Keep exactly the same building, same camera, same framing, same grid of 12 empty rooms, same roof, street and lamp posts. Photorealistic miniature diorama."
+ }
+]

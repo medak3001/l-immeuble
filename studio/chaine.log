@@ -1,0 +1,106 @@
+21:33:30 === debut chaine
+21:33:30 retenu retenues/imm_salon_e1.png salon_e1off_1_00001_.png cadre -0.12 interieur 29.8
+21:33:30 retenu retenues/imm_atelier_e1.png atelier_e1off_1_00001_.png cadre 0.18 interieur 30.9
+21:33:30 retenu retenues/imm_studio_e1.png studio_e1off_1_00001_.png cadre -0.25 interieur 37.9
+21:33:30 retenu retenues/imm_grandappart_e1.png grandappart_e1off_1_00001_.png cadre -0.12 interieur 30.1
+21:33:30 retenu retenues/imm_salon_e2.png salon_e2_1_00001_.png cadre -0.14 interieur 41.8
+21:33:31 retenu retenues/imm_loge_e2.png loge_e2_0_00001_.png cadre -0.16 interieur 40.3
+21:33:31 retenu retenues/imm_atelier_e2.png atelier_e2_1_00001_.png cadre 0.15 interieur 41.8
+21:33:31 retenu retenues/imm_cabinet_e2.png cabinet_e2_1_00001_.png cadre -3.12 interieur 35.6
+21:33:31 retenu retenues/imm_cuisine_e2.png cuisine_e2_1_00001_.png cadre 0.14 interieur 36.7
+21:33:31 retenu retenues/imm_horlogerie_e2.png horlogerie_e2_1_00001_.png cadre -3.10 interieur 38.2
+21:33:31 retenu retenues/imm_studio_e2.png studio_e2_0_00001_.png cadre 0.16 interieur 57.2
+21:33:31 retenu retenues/imm_classe_e2.png classe_e2_0_00001_.png cadre 0.01 interieur 38.4
+21:33:31 retenu retenues/imm_grandappart_e2.png grandappart_e2_1_00001_.png cadre -0.06 interieur 47.6
+21:33:31 retenu retenues/imm_couture_e2.png couture_e2_0_00001_.png cadre -3.11 interieur 35.8
+21:33:31 retenu retenues/imm_mansarde_e2.png mansarde_e2_1_00001_.png cadre -0.09 interieur 31.6
+21:33:31 lot lot_ch_e3.json 11 travaux
+21:42:16 === debut chaine
+21:42:16 retenu retenues/imm_salon_e1.png salon_e1off_0_00001_.png cadre -0.07 interieur 21.6
+21:42:17 retenu retenues/imm_atelier_e1.png atelier_e1off_0_00001_.png cadre -0.26 interieur 27.9
+21:42:17 retenu retenues/imm_studio_e1.png studio_e1off_0_00001_.png cadre 0.14 interieur 30.0
+21:42:17 retenu retenues/imm_grandappart_e1.png grandappart_e1off_0_00001_.png cadre -0.04 interieur 17.8
+21:42:17 retenu retenues/imm_salon_e2.png salon_e2_0_00001_.png cadre 0.09 interieur 45.8
+21:42:17 retenu retenues/imm_loge_e2.png loge_e2_0_00001_.png cadre -0.16 interieur 40.3
+21:42:17 retenu retenues/imm_atelier_e2.png atelier_e2_1_00001_.png cadre -0.14 interieur 40.8
+21:42:17 retenu retenues/imm_cabinet_e2.png cabinet_e2_1_00001_.png cadre -3.12 interieur 35.6
+21:42:17 retenu retenues/imm_cuisine_e2.png cuisine_e2_1_00001_.png cadre 0.14 interieur 36.7
+21:42:17 retenu retenues/imm_horlogerie_e2.png horlogerie_e2_1_00001_.png cadre -3.10 interieur 38.2
+21:42:17 retenu retenues/imm_studio_e2.png studio_e2_1_00001_.png cadre 0.09 interieur 42.6
+21:42:17 retenu retenues/imm_classe_e2.png classe_e2_0_00001_.png cadre 0.01 interieur 38.4
+21:42:17 retenu retenues/imm_grandappart_e2.png grandappart_e2_0_00001_.png cadre 0.04 interieur 46.6
+21:42:17 retenu retenues/imm_couture_e2.png couture_e2_0_00001_.png cadre -3.11 interieur 35.8
+21:42:17 retenu retenues/imm_mansarde_e2.png mansarde_e2_1_00001_.png cadre -0.09 interieur 31.6
+21:42:17 lot lot_ch_e3.json 5 travaux
+21:46:46 retenu retenues/imm_salon_e3.png salon_e3_1_00001_.png cadre 0.11 interieur 24.9
+21:46:46 retenu retenues/imm_loge_e3.png loge_e3_1_00001_.png cadre -0.16 interieur 22.0
+21:46:46 retenu retenues/imm_atelier_e3.png atelier_e3_1_00001_.png cadre -0.10 interieur 19.6
+21:46:46 retenu retenues/imm_cabinet_e3.png cabinet_e3_0_00001_.png cadre 0.03 interieur 22.3
+21:46:47 retenu retenues/imm_cuisine_e3.png cuisine_e3_0_00001_.png cadre -0.14 interieur 19.4
+21:46:47 retenu retenues/imm_horlogerie_e3.png horlogerie_e3_1_00001_.png cadre 0.09 interieur 17.5
+21:46:47 retenu retenues/imm_studio_e3.png studio_e3_0_00001_.png cadre -0.05 interieur 25.5
+21:46:47 retenu retenues/imm_classe_e3.png classe_e3_1_00001_.png cadre 0.17 interieur 18.0
+21:46:47 retenu retenues/imm_grandappart_e3.png grandappart_e3_0_00001_.png cadre 0.04 interieur 31.0
+21:46:47 retenu retenues/imm_couture_e3.png couture_e3_0_00001_.png cadre 0.13 interieur 12.5
+21:46:47 retenu retenues/imm_mansarde_e3.png mansarde_e3_0_00001_.png cadre 0.05 interieur 16.3
+21:46:47 lot lot_ch_e4.json 11 travaux
+21:58:52 retenu retenues/imm_salon_e4.png salon_e4_1_00001_.png cadre 0.07 interieur 61.2
+21:58:52 retenu retenues/imm_loge_e4.png loge_e4_0_00001_.png cadre 0.21 interieur 30.2
+21:58:52 retenu retenues/imm_atelier_e4.png atelier_e4_0_00001_.png cadre -0.11 interieur 50.8
+21:58:53 retenu retenues/imm_cabinet_e4.png cabinet_e4_1_00001_.png cadre 0.27 interieur 45.4
+21:58:53 retenu retenues/imm_cuisine_e4.png cuisine_e4_1_00001_.png cadre -0.11 interieur 47.9
+21:58:53 retenu retenues/imm_horlogerie_e4.png horlogerie_e4_0_00001_.png cadre -0.09 interieur 55.1
+21:58:53 retenu retenues/imm_studio_e4.png studio_e4_1_00001_.png cadre 0.06 interieur 58.7
+21:58:53 retenu retenues/imm_classe_e4.png classe_e4_0_00001_.png cadre 0.23 interieur 38.4
+21:58:53 retenu retenues/imm_grandappart_e4.png grandappart_e4_0_00001_.png cadre 0.08 interieur 65.0
+21:58:53 retenu retenues/imm_couture_e4.png couture_e4_0_00001_.png cadre 0.28 interieur 49.1
+21:58:53 retenu retenues/imm_mansarde_e4.png mansarde_e4_0_00001_.png cadre -0.12 interieur 54.2
+21:58:53 lot lot_ch_n1.json 11 travaux
+22:04:19 retenu retenues/imm_salon_n1.png salon_n1_0_00001_.png cadre -4.78 interieur 54.9
+22:04:19 retenu retenues/imm_loge_n1.png loge_n1_0_00001_.png cadre -0.45 interieur 60.3
+22:04:19 retenu retenues/imm_atelier_n1.png atelier_n1_0_00001_.png cadre -5.17 interieur 73.6
+22:04:19 retenu retenues/imm_cabinet_n1.png cabinet_n1_0_00001_.png cadre -5.50 interieur 66.9
+22:04:19 retenu retenues/imm_cuisine_n1.png cuisine_n1_0_00001_.png cadre -4.82 interieur 63.1
+22:04:19 retenu retenues/imm_horlogerie_n1.png horlogerie_n1_0_00001_.png cadre -3.11 interieur 40.1
+22:04:19 retenu retenues/imm_studio_n1.png studio_n1_0_00001_.png cadre -2.97 interieur 74.0
+22:04:19 retenu retenues/imm_classe_n1.png classe_n1_0_00001_.png cadre 0.06 interieur 64.2
+22:04:19 retenu retenues/imm_grandappart_n1.png grandappart_n1_0_00001_.png cadre -3.32 interieur 47.4
+22:04:19 retenu retenues/imm_couture_n1.png couture_n1_0_00001_.png cadre -6.66 interieur 50.0
+22:04:19 retenu retenues/imm_mansarde_n1.png mansarde_n1_0_00001_.png cadre -0.08 interieur 59.3
+22:04:19 lot lot_ch_n2.json 11 travaux
+22:09:45 retenu retenues/imm_salon_n2.png salon_n2_0_00001_.png cadre 0.10 interieur 63.6
+22:09:45 retenu retenues/imm_loge_n2.png loge_n2_0_00001_.png cadre -2.17 interieur 59.8
+22:09:45 retenu retenues/imm_atelier_n2.png atelier_n2_0_00001_.png cadre -0.01 interieur 69.4
+22:09:45 retenu retenues/imm_cabinet_n2.png cabinet_n2_0_00001_.png cadre -5.14 interieur 64.6
+22:09:45 retenu retenues/imm_cuisine_n2.png cuisine_n2_0_00001_.png cadre 0.01 interieur 88.3
+22:09:45 retenu retenues/imm_horlogerie_n2.png horlogerie_n2_0_00001_.png cadre -0.27 interieur 36.7
+22:09:45 retenu retenues/imm_studio_n2.png studio_n2_0_00001_.png cadre -11.88 interieur 101.4
+22:09:45 retenu retenues/imm_classe_n2.png classe_n2_0_00001_.png cadre -0.97 interieur 65.4
+22:09:45 retenu retenues/imm_grandappart_n2.png grandappart_n2_0_00001_.png cadre -4.38 interieur 48.6
+22:09:45 retenu retenues/imm_couture_n2.png couture_n2_0_00001_.png cadre -4.30 interieur 60.9
+22:09:45 retenu retenues/imm_mansarde_n2.png mansarde_n2_0_00001_.png cadre -0.05 interieur 52.4
+22:09:45 lot lot_ch_n3.json 11 travaux
+22:15:14 retenu retenues/imm_salon_n3.png salon_n3_0_00001_.png cadre -2.58 interieur 61.8
+22:15:14 retenu retenues/imm_loge_n3.png loge_n3_0_00001_.png cadre -3.57 interieur 63.7
+22:15:14 retenu retenues/imm_atelier_n3.png atelier_n3_0_00001_.png cadre -4.21 interieur 70.4
+22:15:14 retenu retenues/imm_cabinet_n3.png cabinet_n3_0_00001_.png cadre -2.67 interieur 66.0
+22:15:14 retenu retenues/imm_cuisine_n3.png cuisine_n3_0_00001_.png cadre -12.01 interieur 69.5
+22:15:14 retenu retenues/imm_horlogerie_n3.png horlogerie_n3_0_00001_.png cadre -6.60 interieur 41.9
+22:15:14 retenu retenues/imm_studio_n3.png studio_n3_0_00001_.png cadre -2.70 interieur 86.4
+22:15:14 retenu retenues/imm_classe_n3.png classe_n3_0_00001_.png cadre -5.00 interieur 66.2
+22:15:14 retenu retenues/imm_grandappart_n3.png grandappart_n3_0_00001_.png cadre -0.27 interieur 52.0
+22:15:14 retenu retenues/imm_couture_n3.png couture_n3_0_00001_.png cadre -6.29 interieur 55.8
+22:15:14 retenu retenues/imm_mansarde_n3.png mansarde_n3_0_00001_.png cadre -4.21 interieur 55.7
+22:15:14 lot lot_ch_n4.json 11 travaux
+22:20:43 retenu retenues/imm_salon_n4.png salon_n4_0_00001_.png cadre -0.05 interieur 68.1
+22:20:43 retenu retenues/imm_loge_n4.png loge_n4_0_00001_.png cadre -0.07 interieur 60.7
+22:20:43 retenu retenues/imm_atelier_n4.png atelier_n4_0_00001_.png cadre -0.03 interieur 73.7
+22:20:43 retenu retenues/imm_cabinet_n4.png cabinet_n4_0_00001_.png cadre 0.04 interieur 70.3
+22:20:43 retenu retenues/imm_cuisine_n4.png cuisine_n4_0_00001_.png cadre -6.18 interieur 66.0
+22:20:43 retenu retenues/imm_horlogerie_n4.png horlogerie_n4_0_00001_.png cadre 0.12 interieur 65.0
+22:20:43 retenu retenues/imm_studio_n4.png studio_n4_0_00001_.png cadre 0.03 interieur 59.0
+22:20:44 retenu retenues/imm_classe_n4.png classe_n4_0_00001_.png cadre 0.19 interieur 60.6
+22:20:44 retenu retenues/imm_grandappart_n4.png grandappart_n4_0_00001_.png cadre 0.09 interieur 68.6
+22:20:44 retenu retenues/imm_couture_n4.png couture_n4_0_00001_.png cadre -4.56 interieur 52.8
+22:20:44 retenu retenues/imm_mansarde_n4.png mansarde_n4_0_00001_.png cadre -3.24 interieur 61.0
+22:20:44 === fin chaine

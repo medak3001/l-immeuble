@@ -1,0 +1,65 @@
+[
+ {
+  "nom": "evt2_anniversaire",
+  "prompt": "A small homemade cake with a single lit candle on a rustic wooden kitchen table in a cold candlelit apartment, knitted gloves and a teapot beside it, frost on the window behind. Cinematic still photograph of a detailed handcrafted miniature set, 1960s Paris in a hard winter during a power cut, rich realistic materials, tender wintry mood, soft light, ultra detailed, sharp, premium game illustration, no text, no letters, no toy house, no model building.",
+  "w": 1344,
+  "h": 768,
+  "n": 2,
+  "seed": 87000,
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "evt2_canalisation",
+  "prompt": "A frozen water pipe bursting out of a cracked plaster wall inside an old apartment, a jet of water frozen into ice, icicles and frost spreading across the wallpaper. Cinematic still photograph of a detailed handcrafted miniature set, 1960s Paris in a hard winter during a power cut, rich realistic materials, tender wintry mood, soft light, ultra detailed, sharp, premium game illustration, no text, no letters, no toy house, no model building.",
+  "w": 1344,
+  "h": 768,
+  "n": 2,
+  "seed": 87010,
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "evt2_cave",
+  "prompt": "A flooded vaulted stone cellar with icy black water, wooden crates of potatoes and tins floating, a lantern glowing on the stone steps. Cinematic still photograph of a detailed handcrafted miniature set, 1960s Paris in a hard winter during a power cut, rich realistic materials, tender wintry mood, soft light, ultra detailed, sharp, premium game illustration, no text, no letters, no toy house, no model building.",
+  "w": 1344,
+  "h": 768,
+  "n": 2,
+  "seed": 87020,
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "evt2_courrier",
+  "prompt": "An old brass wall letterbox in the entrance hall of an old Paris building overflowing with envelopes and postcards, some fallen on the tiled floor, snow on the doormat. Cinematic still photograph of a detailed handcrafted miniature set, 1960s Paris in a hard winter during a power cut, rich realistic materials, tender wintry mood, soft light, ultra detailed, sharp, premium game illustration, no text, no letters, no toy house, no model building.",
+  "w": 1344,
+  "h": 768,
+  "n": 2,
+  "seed": 87030,
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "evt2_grenier",
+  "prompt": "Pigeons nesting under the old rafters of a cold attic, nests of twigs and feathers on the beams, pale light through a cracked skylight, dust. Cinematic still photograph of a detailed handcrafted miniature set, 1960s Paris in a hard winter during a power cut, rich realistic materials, tender wintry mood, soft light, ultra detailed, sharp, premium game illustration, no text, no letters, no toy house, no model building.",
+  "w": 1344,
+  "h": 768,
+  "n": 2,
+  "seed": 87040,
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "evt2_journal",
+  "prompt": "A tall stack of yellowed old newspapers tied with string in a dusty attic corner next to a cold cast-iron stove, dry as hay. Cinematic still photograph of a detailed handcrafted miniature set, 1960s Paris in a hard winter during a power cut, rich realistic materials, tender wintry mood, soft light, ultra detailed, sharp, premium game illustration, no text, no letters, no toy house, no model building.",
+  "w": 1344,
+  "h": 768,
+  "n": 2,
+  "seed": 87050,
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "evt2_rideaux",
+  "prompt": "Tall heavy dark-red velvet curtains with gold tassels in the grand entrance hall of an old Paris building, snowy daylight behind them, a marble staircase. Cinematic still photograph of a detailed handcrafted miniature set, 1960s Paris in a hard winter during a power cut, rich realistic materials, tender wintry mood, soft light, ultra detailed, sharp, premium game illustration, no text, no letters, no toy house, no model building.",
+  "w": 1344,
+  "h": 768,
+  "n": 2,
+  "seed": 87060,
+  "api": "http://127.0.0.1:8189"
+ }
+]

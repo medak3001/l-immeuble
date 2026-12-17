@@ -1,0 +1,128 @@
+[
+ {
+  "nom": "lieu_epicerie",
+  "prompt": "The inside of a small abandoned Parisian grocery shop, half-empty wooden shelves with a few tins and jars, a counter with brass scales, snow blown in through the broken door, pale daylight. Cinematic still photograph of a detailed handcrafted miniature set, 1960s Paris in a hard winter during a power cut, rich realistic materials, quiet abandoned wintry mood, cold daylight, ultra detailed, sharp, premium game illustration, no text, no letters, no people, no toy house, no model building.",
+  "w": 1344,
+  "h": 768,
+  "n": 2,
+  "seed": 98000,
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "lieu_ecole",
+  "prompt": "An empty primary school classroom in winter, small wooden desks, a cast-iron stove gone cold, a blackboard wiped clean, firewood crates near the wall, frost on tall windows. Cinematic still photograph of a detailed handcrafted miniature set, 1960s Paris in a hard winter during a power cut, rich realistic materials, silent wintry mood, pale blue daylight, ultra detailed, sharp, premium game illustration, no text, no letters, no people, no toy house, no model building.",
+  "w": 1344,
+  "h": 768,
+  "n": 2,
+  "seed": 98010,
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "lieu_quincaillerie",
+  "prompt": "The inside of an old hardware store, walls of small wooden drawers, hanging tools, coils of wire, metal buckets, nails in boxes, dust and frost, a dim shaft of light. Cinematic still photograph of a detailed handcrafted miniature set, 1960s Paris in a hard winter during a power cut, rich realistic materials, dusty wintry mood, dim cold light, ultra detailed, sharp, premium game illustration, no text, no letters, no people, no toy house, no model building.",
+  "w": 1344,
+  "h": 768,
+  "n": 2,
+  "seed": 98020,
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "lieu_pharmacie",
+  "prompt": "The inside of an old apothecary shop, dark wood cabinets with rows of brown glass bottles and ceramic jars, a marble counter, a brass lamp, frost on the shop window, no cross symbol. Cinematic still photograph of a detailed handcrafted miniature set, 1960s Paris in a hard winter during a power cut, rich realistic materials, hushed wintry mood, soft cold light, ultra detailed, sharp, premium game illustration, no text, no letters, no people, no toy house, no model building.",
+  "w": 1344,
+  "h": 768,
+  "n": 2,
+  "seed": 98030,
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "lieu_chantier",
+  "prompt": "An abandoned construction site under deep snow, wooden scaffolding, stacks of planks and beams, a rusty wheelbarrow, a half-built stone wall, grey sky, wind blowing snow. Cinematic still photograph of a detailed handcrafted miniature set, 1960s Paris in a hard winter during a power cut, rich realistic materials, bleak dangerous wintry mood, grey light, ultra detailed, sharp, premium game illustration, no text, no letters, no people, no toy house, no model building.",
+  "w": 1344,
+  "h": 768,
+  "n": 2,
+  "seed": 98040,
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "lieu_parc",
+  "prompt": "A small Parisian public park under heavy snow, bare trees, a frozen fountain, green wooden benches half buried, a bandstand, fallen branches on the ground. Cinematic still photograph of a detailed handcrafted miniature set, 1960s Paris in a hard winter during a power cut, rich realistic materials, calm wintry mood, soft white light, ultra detailed, sharp, premium game illustration, no text, no letters, no people, no toy house, no model building.",
+  "w": 1344,
+  "h": 768,
+  "n": 2,
+  "seed": 98050,
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "nuit_vitre",
+  "prompt": "A cracked window pane at night with a hole in the glass, snow blowing through it into a dark room, curtain flapping, shards of glass on the wooden floor, moonlight. Cinematic still photograph of a detailed handcrafted miniature set, 1960s Paris in a hard winter during a power cut, rich realistic materials, tense night mood, cold blue moonlight, ultra detailed, sharp, premium game illustration, no text, no letters, no people, no toy house, no model building.",
+  "w": 1344,
+  "h": 768,
+  "n": 2,
+  "seed": 98060,
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "nuit_poele",
+  "prompt": "A small cast-iron wood stove at night with its fire dying, only a few red embers glowing behind the open door, a thin trail of smoke, an empty log basket beside it. Cinematic still photograph of a detailed handcrafted miniature set, 1960s Paris in a hard winter during a power cut, rich realistic materials, anxious night mood, deep blue darkness with faint ember glow, ultra detailed, sharp, premium game illustration, no text, no letters, no people, no toy house, no model building.",
+  "w": 1344,
+  "h": 768,
+  "n": 2,
+  "seed": 98070,
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "nuit_pleurs",
+  "prompt": "A dark bedroom at night, an empty rumpled bed with a thick quilt, a single candle burning on the bedside table, a steaming bowl of soup beside it, frost on the window. Cinematic still photograph of a detailed handcrafted miniature set, 1960s Paris in a hard winter during a power cut, rich realistic materials, tender sleepless night mood, warm candle glow in blue darkness, ultra detailed, sharp, premium game illustration, no text, no letters, no people, no toy house, no model building.",
+  "w": 1344,
+  "h": 768,
+  "n": 2,
+  "seed": 98080,
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "nuit_visiteur",
+  "prompt": "A heavy old wooden entrance door of a Parisian building seen from inside the dark hallway at night, snow blowing in under the door, a lantern on the floor, a long shadow of someone standing outside through the frosted glass. Cinematic still photograph of a detailed handcrafted miniature set, 1960s Paris in a hard winter during a power cut, rich realistic materials, mysterious night mood, lantern glow in blue darkness, ultra detailed, sharp, premium game illustration, no text, no letters, no people, no toy house, no model building.",
+  "w": 1344,
+  "h": 768,
+  "n": 2,
+  "seed": 98090,
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "nuit_reserve",
+  "prompt": "A dark cellar pantry at night lit by a lantern, wooden shelves with sacks of flour, jars and potatoes, one sack torn open and spilled on the stone floor, small paw prints in the flour. Cinematic still photograph of a detailed handcrafted miniature set, 1960s Paris in a hard winter during a power cut, rich realistic materials, uneasy night mood, lantern glow, ultra detailed, sharp, premium game illustration, no text, no letters, no people, no toy house, no model building.",
+  "w": 1344,
+  "h": 768,
+  "n": 2,
+  "seed": 98100,
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "nuit_tuyau",
+  "prompt": "An old lead water pipe along a brick cellar wall covered in thick frost and icicles at night, a bucket underneath, a rag wrapped around one section, lantern light. Cinematic still photograph of a detailed handcrafted miniature set, 1960s Paris in a hard winter during a power cut, rich realistic materials, cold night mood, icy blue light with a lantern glow, ultra detailed, sharp, premium game illustration, no text, no letters, no people, no toy house, no model building.",
+  "w": 1344,
+  "h": 768,
+  "n": 2,
+  "seed": 98110,
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "nuit_toit",
+  "prompt": "A Parisian zinc roof at night under a huge load of snow in a blizzard, dormer windows, chimneys, a wooden ladder leaning on the edge, snow sliding. Cinematic still photograph of a detailed handcrafted miniature set, 1960s Paris in a hard winter during a power cut, rich realistic materials, stormy night mood, dark blue blizzard, ultra detailed, sharp, premium game illustration, no text, no letters, no people, no toy house, no model building.",
+  "w": 1344,
+  "h": 768,
+  "n": 2,
+  "seed": 98120,
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "nuit_aurore",
+  "prompt": "A rare green and violet aurora glowing in the night sky above snowy Parisian zinc rooftops and chimneys, stars, deep snow, total silence. Cinematic still photograph of a detailed handcrafted miniature set, 1960s Paris in a hard winter during a power cut, rich realistic materials, magical wonder night mood, luminous sky, ultra detailed, sharp, premium game illustration, no text, no letters, no people, no toy house, no model building.",
+  "w": 1344,
+  "h": 768,
+  "n": 2,
+  "seed": 98130,
+  "api": "http://127.0.0.1:8189"
+ }
+]

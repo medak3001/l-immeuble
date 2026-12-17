@@ -1,0 +1,242 @@
+[
+ {
+  "nom": "v_odile_faim",
+  "image": "imm_v_odile.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79500,
+  "prompt": "The person is now very hungry: both hands pressed on the stomach, slightly bent forward, a pained tired expression, pale face. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_odile_dort",
+  "image": "imm_v_odile.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79501,
+  "prompt": "The person is now asleep sitting on the floor wrapped in a thick wool blanket, knees drawn up, head resting on the knees, eyes closed, peaceful. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_gaston_faim",
+  "image": "imm_v_gaston.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79520,
+  "prompt": "The person is now very hungry: both hands pressed on the stomach, slightly bent forward, a pained tired expression, pale face. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_gaston_dort",
+  "image": "imm_v_gaston.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79521,
+  "prompt": "The person is now asleep sitting on the floor wrapped in a thick wool blanket, knees drawn up, head resting on the knees, eyes closed, peaceful. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_marius_faim",
+  "image": "imm_v_marius.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79540,
+  "prompt": "The person is now very hungry: both hands pressed on the stomach, slightly bent forward, a pained tired expression, pale face. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_marius_dort",
+  "image": "imm_v_marius.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79541,
+  "prompt": "The person is now asleep sitting on the floor wrapped in a thick wool blanket, knees drawn up, head resting on the knees, eyes closed, peaceful. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_ines_faim",
+  "image": "imm_v_ines.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79560,
+  "prompt": "The person is now very hungry: both hands pressed on the stomach, slightly bent forward, a pained tired expression, pale face. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_ines_dort",
+  "image": "imm_v_ines.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79561,
+  "prompt": "The person is now asleep sitting on the floor wrapped in a thick wool blanket, knees drawn up, head resting on the knees, eyes closed, peaceful. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_bako_faim",
+  "image": "imm_v_bako.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79580,
+  "prompt": "The person is now very hungry: both hands pressed on the stomach, slightly bent forward, a pained tired expression, pale face. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_bako_dort",
+  "image": "imm_v_bako.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79581,
+  "prompt": "The person is now asleep sitting on the floor wrapped in a thick wool blanket, knees drawn up, head resting on the knees, eyes closed, peaceful. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_lila_faim",
+  "image": "imm_v_lila.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79600,
+  "prompt": "The person is now very hungry: both hands pressed on the stomach, slightly bent forward, a pained tired expression, pale face. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_lila_dort",
+  "image": "imm_v_lila.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79601,
+  "prompt": "The person is now asleep sitting on the floor wrapped in a thick wool blanket, knees drawn up, head resting on the knees, eyes closed, peaceful. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_fournier_faim",
+  "image": "imm_v_fournier.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79620,
+  "prompt": "The person is now very hungry: both hands pressed on the stomach, slightly bent forward, a pained tired expression, pale face. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_fournier_dort",
+  "image": "imm_v_fournier.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79621,
+  "prompt": "The person is now asleep sitting on the floor wrapped in a thick wool blanket, knees drawn up, head resting on the knees, eyes closed, peaceful. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_sofia_faim",
+  "image": "imm_v_sofia.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79640,
+  "prompt": "The person is now very hungry: both hands pressed on the stomach, slightly bent forward, a pained tired expression, pale face. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_sofia_dort",
+  "image": "imm_v_sofia.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79641,
+  "prompt": "The person is now asleep sitting on the floor wrapped in a thick wool blanket, knees drawn up, head resting on the knees, eyes closed, peaceful. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_karim_faim",
+  "image": "imm_v_karim.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79660,
+  "prompt": "The person is now very hungry: both hands pressed on the stomach, slightly bent forward, a pained tired expression, pale face. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_karim_dort",
+  "image": "imm_v_karim.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79661,
+  "prompt": "The person is now asleep sitting on the floor wrapped in a thick wool blanket, knees drawn up, head resting on the knees, eyes closed, peaceful. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_victor_faim",
+  "image": "imm_v_victor.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79680,
+  "prompt": "The person is now very hungry: both hands pressed on the stomach, slightly bent forward, a pained tired expression, pale face. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_victor_dort",
+  "image": "imm_v_victor.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79681,
+  "prompt": "The person is now asleep sitting on the floor wrapped in a thick wool blanket, knees drawn up, head resting on the knees, eyes closed, peaceful. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_petrov_faim",
+  "image": "imm_v_petrov.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79700,
+  "prompt": "The person is now very hungry: both hands pressed on the stomach, slightly bent forward, a pained tired expression, pale face. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_petrov_dort",
+  "image": "imm_v_petrov.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79701,
+  "prompt": "The person is now asleep sitting on the floor wrapped in a thick wool blanket, knees drawn up, head resting on the knees, eyes closed, peaceful. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_pablo_faim",
+  "image": "imm_v_pablo.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79720,
+  "prompt": "The person is now very hungry: both hands pressed on the stomach, slightly bent forward, a pained tired expression, pale face. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_pablo_dort",
+  "image": "imm_v_pablo.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79721,
+  "prompt": "The person is now asleep sitting on the floor wrapped in a thick wool blanket, knees drawn up, head resting on the knees, eyes closed, peaceful. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ }
+]

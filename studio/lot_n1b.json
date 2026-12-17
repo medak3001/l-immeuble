@@ -1,0 +1,34 @@
+[
+ {
+  "nom": "salon_n1b",
+  "image": "imm_salon_e1.png",
+  "n": 1,
+  "seed": 93000,
+  "prompt": "It is now a deep winter night: the sky outside the window is deep petrol blue with falling snow, the room is plunged into deep cool petrol-blue darkness, only faint moonlight and the glow of snow, the wood stove is cold, dark and unlit, no fire, no lamp, no candle lit. Keep exactly the same room, same camera, same framing, same objects and their positions, same brick frame. Photorealistic miniature diorama.",
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "atelier_n1b",
+  "image": "imm_atelier_e1.png",
+  "n": 1,
+  "seed": 93001,
+  "prompt": "It is now a deep winter night: the sky outside the window is deep petrol blue with falling snow, the room is plunged into deep cool petrol-blue darkness, only faint moonlight and the glow of snow, the wood stove is cold, dark and unlit, no fire, no lamp, no candle lit. Keep exactly the same room, same camera, same framing, same objects and their positions, same brick frame. Photorealistic miniature diorama.",
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "studio_n1b",
+  "image": "imm_studio_e1.png",
+  "n": 1,
+  "seed": 93002,
+  "prompt": "It is now a deep winter night: the sky outside the window is deep petrol blue with falling snow, the room is plunged into deep cool petrol-blue darkness, only faint moonlight and the glow of snow, the wood stove is cold, dark and unlit, no fire, no lamp, no candle lit. Keep exactly the same room, same camera, same framing, same objects and their positions, same brick frame. Photorealistic miniature diorama.",
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "grandappart_n1b",
+  "image": "imm_grandappart_e1.png",
+  "n": 1,
+  "seed": 93003,
+  "prompt": "It is now a deep winter night: the sky outside the window is deep petrol blue with falling snow, the room is plunged into deep cool petrol-blue darkness, only faint moonlight and the glow of snow, the wood stove is cold, dark and unlit, no fire, no lamp, no candle lit. Keep exactly the same room, same camera, same framing, same objects and their positions, same brick frame. Photorealistic miniature diorama.",
+  "api": "http://127.0.0.1:8188"
+ }
+]

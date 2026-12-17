@@ -1,0 +1,122 @@
+[
+ {
+  "nom": "v_odile_froid2",
+  "image": "imm_v_odile.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79800,
+  "prompt": "The person is now cold: shoulders hunched, arms wrapped around the body, a thick wool blanket over the shoulders, slightly pink cheeks and nose (natural, subtle, not red), a few snowflakes in the hair, worried eyes, shivering. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_gaston_froid2",
+  "image": "imm_v_gaston.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79801,
+  "prompt": "The person is now cold: shoulders hunched, arms wrapped around the body, a thick wool blanket over the shoulders, slightly pink cheeks and nose (natural, subtle, not red), a few snowflakes in the hair, worried eyes, shivering. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_marius_froid2",
+  "image": "imm_v_marius.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79802,
+  "prompt": "The person is now cold: shoulders hunched, arms wrapped around the body, a thick wool blanket over the shoulders, slightly pink cheeks and nose (natural, subtle, not red), a few snowflakes in the hair, worried eyes, shivering. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_ines_froid2",
+  "image": "imm_v_ines.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79803,
+  "prompt": "The person is now cold: shoulders hunched, arms wrapped around the body, a thick wool blanket over the shoulders, slightly pink cheeks and nose (natural, subtle, not red), a few snowflakes in the hair, worried eyes, shivering. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_bako_froid2",
+  "image": "imm_v_bako.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79804,
+  "prompt": "The person is now cold: shoulders hunched, arms wrapped around the body, a thick wool blanket over the shoulders, slightly pink cheeks and nose (natural, subtle, not red), a few snowflakes in the hair, worried eyes, shivering. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_lila_froid2",
+  "image": "imm_v_lila.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79805,
+  "prompt": "The person is now cold: shoulders hunched, arms wrapped around the body, a thick wool blanket over the shoulders, slightly pink cheeks and nose (natural, subtle, not red), a few snowflakes in the hair, worried eyes, shivering. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_fournier_froid2",
+  "image": "imm_v_fournier.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79806,
+  "prompt": "The person is now cold: shoulders hunched, arms wrapped around the body, a thick wool blanket over the shoulders, slightly pink cheeks and nose (natural, subtle, not red), a few snowflakes in the hair, worried eyes, shivering. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_sofia_froid2",
+  "image": "imm_v_sofia.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79807,
+  "prompt": "The person is now cold: shoulders hunched, arms wrapped around the body, a thick wool blanket over the shoulders, slightly pink cheeks and nose (natural, subtle, not red), a few snowflakes in the hair, worried eyes, shivering. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_karim_froid2",
+  "image": "imm_v_karim.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79808,
+  "prompt": "The person is now cold: shoulders hunched, arms wrapped around the body, a thick wool blanket over the shoulders, slightly pink cheeks and nose (natural, subtle, not red), a few snowflakes in the hair, worried eyes, shivering. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_victor_froid2",
+  "image": "imm_v_victor.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79809,
+  "prompt": "The person is now cold: shoulders hunched, arms wrapped around the body, a thick wool blanket over the shoulders, slightly pink cheeks and nose (natural, subtle, not red), a few snowflakes in the hair, worried eyes, shivering. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_petrov_froid2",
+  "image": "imm_v_petrov.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79810,
+  "prompt": "The person is now cold: shoulders hunched, arms wrapped around the body, a thick wool blanket over the shoulders, slightly pink cheeks and nose (natural, subtle, not red), a few snowflakes in the hair, worried eyes, shivering. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "v_pablo_froid2",
+  "image": "imm_v_pablo.png",
+  "w": 832,
+  "h": 1248,
+  "n": 1,
+  "seed": 79811,
+  "prompt": "The person is now cold: shoulders hunched, arms wrapped around the body, a thick wool blanket over the shoulders, slightly pink cheeks and nose (natural, subtle, not red), a few snowflakes in the hair, worried eyes, shivering. Same person, same face, same clothes and accessories, same art style, same light, same plain light warm-grey background, whole body visible from head to shoes, centered.",
+  "api": "http://127.0.0.1:8189"
+ }
+]

@@ -1,0 +1,11 @@
+[
+ {
+  "nom": "pilote_musique_jour_C",
+  "prompt": "Straight-on cross-section of one single room of an old Parisian apartment building, seen like one room of an antique cut-away dollhouse: the front wall is removed, perfectly frontal symmetrical one-point perspective, camera at mid-height, the room fills the whole picture; thick red brick side walls cut clean at the front edge on the left and right, a plaster ceiling slab at the top and a thick oak floor slab at the bottom form a clean rectangular frame. The music room of a young cellist: an upright walnut piano with candle holders against the left wall, a brass music stand with open sheet music, a honey-coloured cello on its stand at the centre, a bordeaux velvet armchair with a knitted throw, a worn Persian rug on herringbone oak parquet, a small black cast-iron wood stove with a copper flue pipe on the right, framed sheet music, a gilded mirror and dried flowers on cream plaster walls, a tall paned window at the centre of the back wall with heavy bordeaux curtains, snowy Paris rooftops and chimneys outside. Winter daytime: luminous soft white snow light pours through the window, cool pale blue-grey shadows contrasting with the warm honey wood, velvet and polished copper, frost flowers on the window panes, dust motes glowing in the light, the stove is cold. Breathtaking handcrafted miniature diorama photographed like a cinematic still, rich realistic materials (brick, plaster, oak, velvet, copper, frost), tender and cosy yet wintry mood, rich colour, soft volumetric light, ultra detailed, sharp, premium game background art, empty room, no people, no text.",
+  "neg": "text, letters, watermark, logo, blurry, lowres, deformed, distorted perspective, people, person, face, hands, red cross, radiator, electric lamp lit, ceiling lamp",
+  "w": 1216,
+  "h": 1088,
+  "n": 8,
+  "seed": 63000
+ }
+]

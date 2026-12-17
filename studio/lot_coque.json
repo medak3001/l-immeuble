@@ -1,0 +1,11 @@
+[
+ {
+  "nom": "coque_jour",
+  "prompt": "Breathtaking handcrafted miniature diorama of a whole old four-storey Parisian apartment building cut in half like an antique dollhouse, seen perfectly straight-on from the front, perfectly symmetrical: the facade is removed and the building is a clean regular grid of exactly 12 identical empty rectangular room boxes, three side by side on each of the four floors, all the same size, separated by thick red brick walls and thick oak floor slabs, every room box completely empty with bare cream plaster walls, no furniture; a slate mansard roof with three dormers and brick chimneys on top, a snowy cobbled street with two iron lamp posts at the bottom, neighbouring snowy buildings on both sides in soft focus. Deep winter daytime, soft white snow light, light snowfall, pale blue-grey sky, rich realistic materials (brick, slate, zinc, oak, plaster, frost), ultra detailed, sharp, premium game background art, no people, no text.",
+  "w": 1088,
+  "h": 1536,
+  "n": 4,
+  "seed": 81000,
+  "api": "http://127.0.0.1:8189"
+ }
+]

@@ -1,0 +1,79 @@
+[
+ {
+  "nom": "salon_e2",
+  "image": "imm_salon_e1.png",
+  "n": 2,
+  "seed": 78000,
+  "prompt": "Remove all the furniture, belongings and decorations from this room: everything movable is gone (furniture, shelves, objects, pictures, curtains, rugs, plants, lamps), leaving pale marks on the walls where things hung and a dusty floor. Only the empty room remains. Keep exactly the same room, same camera, same framing, same brick frame, same wall colour and wallpaper, same floor, same window, same black wood stove and copper flue pipe, same soft white winter daylight, no light on. Photorealistic miniature diorama."
+ },
+ {
+  "nom": "loge_e2",
+  "image": "imm_loge_e1.png",
+  "n": 2,
+  "seed": 78010,
+  "prompt": "Remove all the furniture, belongings and decorations from this room: everything movable is gone (furniture, shelves, objects, pictures, curtains, rugs, plants, lamps), leaving pale marks on the walls where things hung and a dusty floor. Only the empty room remains. Keep exactly the same room, same camera, same framing, same brick frame, same wall colour and wallpaper, same floor, same window, same black wood stove and copper flue pipe, same soft white winter daylight, no light on. Photorealistic miniature diorama."
+ },
+ {
+  "nom": "atelier_e2",
+  "image": "imm_atelier_e1.png",
+  "n": 2,
+  "seed": 78020,
+  "prompt": "Remove all the furniture, belongings and decorations from this room: everything movable is gone (furniture, shelves, objects, pictures, curtains, rugs, plants, lamps), leaving pale marks on the walls where things hung and a dusty floor. Only the empty room remains. Keep exactly the same room, same camera, same framing, same brick frame, same wall colour and wallpaper, same floor, same window, same black wood stove and copper flue pipe, same soft white winter daylight, no light on. Photorealistic miniature diorama."
+ },
+ {
+  "nom": "cabinet_e2",
+  "image": "imm_cabinet_e1.png",
+  "n": 2,
+  "seed": 78030,
+  "prompt": "Remove all the furniture, belongings and decorations from this room: everything movable is gone (furniture, shelves, objects, pictures, curtains, rugs, plants, lamps), leaving pale marks on the walls where things hung and a dusty floor. Only the empty room remains. Keep exactly the same room, same camera, same framing, same brick frame, same wall colour and wallpaper, same floor, same window, same black wood stove and copper flue pipe, same soft white winter daylight, no light on. Photorealistic miniature diorama."
+ },
+ {
+  "nom": "cuisine_e2",
+  "image": "imm_cuisine_e1.png",
+  "n": 2,
+  "seed": 78040,
+  "prompt": "Remove all the furniture, belongings and decorations from this room: everything movable is gone (furniture, shelves, objects, pictures, curtains, rugs, plants, lamps), leaving pale marks on the walls where things hung and a dusty floor. Only the empty room remains. Keep exactly the same room, same camera, same framing, same brick frame, same wall colour and wallpaper, same floor, same window, same black wood stove and copper flue pipe, same soft white winter daylight, no light on. Photorealistic miniature diorama."
+ },
+ {
+  "nom": "horlogerie_e2",
+  "image": "imm_horlogerie_e1.png",
+  "n": 2,
+  "seed": 78050,
+  "prompt": "Remove all the furniture, belongings and decorations from this room: everything movable is gone (furniture, shelves, objects, pictures, curtains, rugs, plants, lamps), leaving pale marks on the walls where things hung and a dusty floor. Only the empty room remains. Keep exactly the same room, same camera, same framing, same brick frame, same wall colour and wallpaper, same floor, same window, same black wood stove and copper flue pipe, same soft white winter daylight, no light on. Photorealistic miniature diorama."
+ },
+ {
+  "nom": "studio_e2",
+  "image": "imm_studio_e1.png",
+  "n": 2,
+  "seed": 78060,
+  "prompt": "Remove all the furniture, belongings and decorations from this room: everything movable is gone (furniture, shelves, objects, pictures, curtains, rugs, plants, lamps), leaving pale marks on the walls where things hung and a dusty floor. Only the empty room remains. Keep exactly the same room, same camera, same framing, same brick frame, same wall colour and wallpaper, same floor, same window, same black wood stove and copper flue pipe, same soft white winter daylight, no light on. Photorealistic miniature diorama."
+ },
+ {
+  "nom": "classe_e2",
+  "image": "imm_classe_e1.png",
+  "n": 2,
+  "seed": 78070,
+  "prompt": "Remove all the furniture, belongings and decorations from this room: everything movable is gone (furniture, shelves, objects, pictures, curtains, rugs, plants, lamps), leaving pale marks on the walls where things hung and a dusty floor. Only the empty room remains. Keep exactly the same room, same camera, same framing, same brick frame, same wall colour and wallpaper, same floor, same window, same black wood stove and copper flue pipe, same soft white winter daylight, no light on. Photorealistic miniature diorama."
+ },
+ {
+  "nom": "grandappart_e2",
+  "image": "imm_grandappart_e1.png",
+  "n": 2,
+  "seed": 78080,
+  "prompt": "Remove all the furniture, belongings and decorations from this room: everything movable is gone (furniture, shelves, objects, pictures, curtains, rugs, plants, lamps), leaving pale marks on the walls where things hung and a dusty floor. Only the empty room remains. Keep exactly the same room, same camera, same framing, same brick frame, same wall colour and wallpaper, same floor, same window, same black wood stove and copper flue pipe, same soft white winter daylight, no light on. Photorealistic miniature diorama."
+ },
+ {
+  "nom": "couture_e2",
+  "image": "imm_couture_e1.png",
+  "n": 2,
+  "seed": 78090,
+  "prompt": "Remove all the furniture, belongings and decorations from this room: everything movable is gone (furniture, shelves, objects, pictures, curtains, rugs, plants, lamps), leaving pale marks on the walls where things hung and a dusty floor. Only the empty room remains. Keep exactly the same room, same camera, same framing, same brick frame, same wall colour and wallpaper, same floor, same window, same black wood stove and copper flue pipe, same soft white winter daylight, no light on. Photorealistic miniature diorama."
+ },
+ {
+  "nom": "mansarde_e2",
+  "image": "imm_mansarde_e1.png",
+  "n": 2,
+  "seed": 78100,
+  "prompt": "Remove all the furniture, belongings and decorations from this room: everything movable is gone (furniture, shelves, objects, pictures, curtains, rugs, plants, lamps), leaving pale marks on the walls where things hung and a dusty floor. Only the empty room remains. Keep exactly the same room, same camera, same framing, same brick frame, same wall colour and wallpaper, same floor, same window, same black wood stove and copper flue pipe, same soft white winter daylight, no light on. Photorealistic miniature diorama."
+ }
+]

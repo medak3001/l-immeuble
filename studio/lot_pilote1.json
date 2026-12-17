@@ -1,0 +1,18 @@
+[
+ {
+  "nom": "pilote_musique_jour_A",
+  "prompt": "Straight-on cross-section view of one single room of an antique 1930s Parisian apartment building, like one room of a cut-away dollhouse: the front wall is removed and we look straight into the room, perfectly frontal symmetrical one-point perspective, camera at mid-height, back wall, wooden floor, ceiling and both side walls visible; the room is framed on all four sides by the clean cut edges of thick red brick walls, a plaster ceiling slab above and an oak floor slab below, with a thin dark margin outside the frame. The music room of a cellist: an upright piano in dark walnut against the left wall, a brass music stand with sheet music, a cello resting on its stand near the centre, a bordeaux velvet armchair, a worn Persian rug on herringbone oak parquet, a small black cast-iron wood stove with a copper flue pipe on the right, framed sheet music and a small mirror on cream plaster walls, a tall paned window in the centre of the back wall showing snowy rooftops outside. Daytime in deep winter: soft white snow light from the window, cold pale blue-grey ambient light, frost crystals on the window panes, the stove is off. Rich realistic materials: brick, plaster, oak, velvet, copper, frost. Handcrafted miniature diorama, warm and cosy yet wintry, ultra detailed, sharp, premium game background art, empty room, no people, no text.",
+  "w": 1216,
+  "h": 1088,
+  "n": 4,
+  "seed": 61000
+ },
+ {
+  "nom": "pilote_musique_jour_B",
+  "prompt": "Straight-on cross-section view of one single room of an antique 1930s Parisian apartment building, like one room of a cut-away dollhouse: the front wall is removed and we look straight into the room, perfectly frontal symmetrical one-point perspective, camera at mid-height, back wall, wooden floor, ceiling and both side walls visible; the room is framed on all four sides by the clean cut edges of thick red brick walls, a plaster ceiling slab above and an oak floor slab below, with a thin dark margin outside the frame. The music room of a cellist: an upright piano in dark walnut against the left wall, a brass music stand with sheet music, a cello resting on its stand near the centre, a bordeaux velvet armchair, a worn Persian rug on herringbone oak parquet, a small black cast-iron wood stove with a copper flue pipe on the right, framed sheet music and a small mirror on cream plaster walls, a tall paned window in the centre of the back wall showing snowy rooftops outside. Daytime in deep winter: soft white snow light from the window, cold pale blue-grey ambient light, frost crystals on the window panes, the stove is off. Painterly cinematic matte painting with real material textures: brick, plaster, oak, velvet, copper, frost. Tender and melancholic mood, ultra detailed, sharp, premium adventure game background art, empty room, no people, no text.",
+  "w": 1216,
+  "h": 1088,
+  "n": 4,
+  "seed": 62000
+ }
+]

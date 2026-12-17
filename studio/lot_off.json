@@ -1,0 +1,30 @@
+[
+ {
+  "nom": "salon_e1off",
+  "image": "imm_salon_e1.png",
+  "n": 2,
+  "seed": 77000,
+  "prompt": "Switch off every electric light in this room: the lamps, light bulbs, string lights and chandelier are all unlit and dark (the power is cut). The room is lit only by the soft white winter daylight from the window. Keep everything else exactly the same: same room, same objects, same camera, same framing. Photorealistic miniature diorama."
+ },
+ {
+  "nom": "atelier_e1off",
+  "image": "imm_atelier_e1.png",
+  "n": 2,
+  "seed": 77010,
+  "prompt": "Switch off every electric light in this room: the lamps, light bulbs, string lights and chandelier are all unlit and dark (the power is cut). The room is lit only by the soft white winter daylight from the window. Keep everything else exactly the same: same room, same objects, same camera, same framing. Photorealistic miniature diorama."
+ },
+ {
+  "nom": "studio_e1off",
+  "image": "imm_studio_e1.png",
+  "n": 2,
+  "seed": 77020,
+  "prompt": "Switch off every electric light in this room: the lamps, light bulbs, string lights and chandelier are all unlit and dark (the power is cut). The room is lit only by the soft white winter daylight from the window. Keep everything else exactly the same: same room, same objects, same camera, same framing. Photorealistic miniature diorama."
+ },
+ {
+  "nom": "grandappart_e1off",
+  "image": "imm_grandappart_e1.png",
+  "n": 2,
+  "seed": 77030,
+  "prompt": "Switch off every electric light in this room: the lamps, light bulbs, string lights and chandelier are all unlit and dark (the power is cut). The room is lit only by the soft white winter daylight from the window. Keep everything else exactly the same: same room, same objects, same camera, same framing. Photorealistic miniature diorama."
+ }
+]

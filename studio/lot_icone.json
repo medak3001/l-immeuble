@@ -1,0 +1,8 @@
+[
+ {"nom": "icone_a", "w": 1024, "h": 1024, "n": 4, "seed": 97000, "api": "http://127.0.0.1:8189",
+  "neg": "text, letters, watermark, logo, blurry, lowres, deformed, people, person, face, red cross, frame, border, many windows lit",
+  "prompt": "App icon illustration, centered, bold simple composition: the front of a tall old Parisian stone apartment building at a freezing winter night, seen straight on, snow on the roof and window ledges, heavy snowfall, deep petrol blue and navy palette, all windows dark and frosted except ONE single window in the middle glowing warm orange from a wood stove fire inside, the warm light spilling onto the snow, strong contrast, painterly miniature diorama style, soft volumetric light, clean readable silhouette, square format, no text"},
+ {"nom": "icone_b", "w": 1024, "h": 1024, "n": 4, "seed": 97100, "api": "http://127.0.0.1:8189",
+  "neg": "text, letters, watermark, logo, blurry, lowres, deformed, people, person, face, red cross, frame, border",
+  "prompt": "App icon illustration, close-up of a small cast iron wood stove with its door open and a bright warm fire inside, in a dark freezing room at night, frost on the floorboards, snowflakes drifting from a broken window above, deep petrol blue cold shadows against the warm orange firelight, painterly miniature diorama style, very simple bold composition centered, square format, no text"}
+]

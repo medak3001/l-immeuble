@@ -1,0 +1,34 @@
+[
+ {
+  "nom": "salon_e1sans",
+  "image": "src_salon_e1.png",
+  "n": 2,
+  "seed": 91000,
+  "prompt": "Remove the electric reading lamp and the ceiling light completely; put a plain unlit candle in a brass holder on the side table instead. Keep everything else exactly the same: same room, same furniture, same camera, same framing, same window, same stove and flue pipe. Natural soft white winter daylight only. Photorealistic miniature diorama.",
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "atelier_e1sans",
+  "image": "src_atelier_e1.png",
+  "n": 2,
+  "seed": 91010,
+  "prompt": "Remove the green electric work lamp completely from the workbench; nothing glows in the room. Keep everything else exactly the same: same room, same furniture, same camera, same framing, same window, same stove and flue pipe. Natural soft white winter daylight only. Photorealistic miniature diorama.",
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "studio_e1sans",
+  "image": "src_studio_e1.png",
+  "n": 2,
+  "seed": 91020,
+  "prompt": "Remove the string of fairy lights completely from the ceiling and walls; nothing glows in the room. Keep everything else exactly the same: same room, same furniture, same camera, same framing, same window, same stove and flue pipe. Natural soft white winter daylight only. Photorealistic miniature diorama.",
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "grandappart_e1sans",
+  "image": "src_grandappart_e1.png",
+  "n": 2,
+  "seed": 91030,
+  "prompt": "The crystal chandelier now holds only white wax candles, all unlit and cold; no light bulb, nothing glows in the room. Keep everything else exactly the same: same room, same furniture, same camera, same framing, same window, same stove and flue pipe. Natural soft white winter daylight only. Photorealistic miniature diorama.",
+  "api": "http://127.0.0.1:8188"
+ }
+]

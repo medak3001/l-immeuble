@@ -1,0 +1,146 @@
+[
+ {
+  "nom": "obj_filtre",
+  "prompt": "A homemade water filter made of a zinc bucket, cloth, charcoal and a copper tap Single object centered on a plain dark warm-brown seamless background, soft warm studio light, handcrafted miniature, ultra detailed, sharp, no text.",
+  "w": 1024,
+  "h": 1024,
+  "n": 2,
+  "seed": 86000,
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "obj_pieges",
+  "prompt": "Two small handmade wooden and wire pigeon traps Single object centered on a plain dark warm-brown seamless background, soft warm studio light, handcrafted miniature, ultra detailed, sharp, no text.",
+  "w": 1024,
+  "h": 1024,
+  "n": 2,
+  "seed": 86010,
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "obj_calfeutrage",
+  "prompt": "Rolls of felt, old newspapers, a hammer and tacks for draught-proofing a window frame Single object centered on a plain dark warm-brown seamless background, soft warm studio light, handcrafted miniature, ultra detailed, sharp, no text.",
+  "w": 1024,
+  "h": 1024,
+  "n": 2,
+  "seed": 86020,
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "obj_raquettes",
+  "prompt": "A pair of old wooden and leather snowshoes Single object centered on a plain dark warm-brown seamless background, soft warm studio light, handcrafted miniature, ultra detailed, sharp, no text.",
+  "w": 1024,
+  "h": 1024,
+  "n": 2,
+  "seed": 86030,
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "obj_barricade",
+  "prompt": "A sturdy barricade of planks, iron bars and an old wardrobe door nailed together Single object centered on a plain dark warm-brown seamless background, soft warm studio light, handcrafted miniature, ultra detailed, sharp, no text.",
+  "w": 1024,
+  "h": 1024,
+  "n": 2,
+  "seed": 86040,
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "obj_radio",
+  "prompt": "An old wind-up crank radio in a wooden case with a brass crank handle Single object centered on a plain dark warm-brown seamless background, soft warm studio light, handcrafted miniature, ultra detailed, sharp, no text.",
+  "w": 1024,
+  "h": 1024,
+  "n": 2,
+  "seed": 86050,
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "res_bois",
+  "prompt": "A small neat bundle of split firewood logs tied with string Single object centered on a plain dark warm-brown seamless background, soft warm studio light, handcrafted miniature, ultra detailed, sharp, no text.",
+  "w": 768,
+  "h": 768,
+  "n": 2,
+  "seed": 86060,
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "res_vivres",
+  "prompt": "A small sack of potatoes, a loaf of bread and a tin can together Single object centered on a plain dark warm-brown seamless background, soft warm studio light, handcrafted miniature, ultra detailed, sharp, no text.",
+  "w": 768,
+  "h": 768,
+  "n": 2,
+  "seed": 86070,
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "res_metal",
+  "prompt": "A small pile of scrap metal: bolts, a hinge, gears and a copper pipe offcut Single object centered on a plain dark warm-brown seamless background, soft warm studio light, handcrafted miniature, ultra detailed, sharp, no text.",
+  "w": 768,
+  "h": 768,
+  "n": 2,
+  "seed": 86080,
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "fin_printemps",
+  "prompt": "The old Parisian dollhouse building on a bright early spring morning, snow melting, the power is back: every window glows warmly, neighbours' laundry on the balconies, birds, hope Handcrafted miniature diorama photographed like a cinematic still, antique Parisian dollhouse world, rich realistic materials, ultra detailed, sharp, premium game illustration, no text, no letters.",
+  "w": 1088,
+  "h": 1408,
+  "n": 3,
+  "seed": 86090,
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "fin_carcasse",
+  "prompt": "The old Parisian dollhouse building on the last winter night, almost stripped bare to its brick skeleton, floors gone, but one single room glowing warmly with a stove where many little lights gather Handcrafted miniature diorama photographed like a cinematic still, antique Parisian dollhouse world, rich realistic materials, ultra detailed, sharp, premium game illustration, no text, no letters.",
+  "w": 1088,
+  "h": 1408,
+  "n": 3,
+  "seed": 86100,
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "fin_fidele",
+  "prompt": "The old Parisian dollhouse building at dawn after a long winter, half stripped, a few rooms still glowing warmly, snow on the empty floors Handcrafted miniature diorama photographed like a cinematic still, antique Parisian dollhouse world, rich realistic materials, ultra detailed, sharp, premium game illustration, no text, no letters.",
+  "w": 1088,
+  "h": 1408,
+  "n": 3,
+  "seed": 86110,
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "fin_murs",
+  "prompt": "The old Parisian dollhouse building nearly empty and stripped at dusk, only two small candle lights left in one room, a lonely mood Handcrafted miniature diorama photographed like a cinematic still, antique Parisian dollhouse world, rich realistic materials, ultra detailed, sharp, premium game illustration, no text, no letters.",
+  "w": 1088,
+  "h": 1408,
+  "n": 3,
+  "seed": 86120,
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "fin_vide",
+  "prompt": "A single old leather suitcase left in the snow in front of the closed door of an old empty Parisian building at dawn, footprints leading away Handcrafted miniature diorama photographed like a cinematic still, antique Parisian dollhouse world, rich realistic materials, ultra detailed, sharp, premium game illustration, no text, no letters.",
+  "w": 1088,
+  "h": 1408,
+  "n": 3,
+  "seed": 86130,
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "achat_immeuble",
+  "prompt": "The old Parisian dollhouse building on a snowy evening, warm windows glowing, seen slightly from below, a long winter ahead, inviting and mysterious Handcrafted miniature diorama photographed like a cinematic still, antique Parisian dollhouse world, rich realistic materials, ultra detailed, sharp, premium game illustration, no text, no letters.",
+  "w": 1344,
+  "h": 768,
+  "n": 3,
+  "seed": 86140,
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "accueil_immeuble",
+  "prompt": "Breathtaking handcrafted miniature diorama of a whole old four-storey Parisian apartment building cut in half like an antique dollhouse, seen straight-on, 12 cosy rooms full of life (a music room with a cello, a watchmaker's shop, a classroom, a kitchen with copper pans, a carpenter's workshop, a seamstress's room, an attic under the roof), every room lit only by warm candles and the orange glow of small cast-iron wood stoves, no electric light anywhere, deep petrol-blue snowy night outside, the neighbouring buildings completely dark (power cut), snow falling, a cobbled street, tender and cosy Handcrafted miniature diorama photographed like a cinematic still, antique Parisian dollhouse world, rich realistic materials, ultra detailed, sharp, premium game illustration, no text, no letters.",
+  "w": 1088,
+  "h": 1536,
+  "n": 3,
+  "seed": 86150,
+  "api": "http://127.0.0.1:8189"
+ }
+]
