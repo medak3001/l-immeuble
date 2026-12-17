@@ -10,6 +10,7 @@ struct JeuVue: View {
     @State private var voisinChoisi: String?
     @State private var aConfirmer: Int?
     @State private var fiche: IdVoisin?
+    @State private var gesteDemontage: Int?
 
     enum Feuille: String, Identifiable { case ville, atelier, reconforter; var id: String { rawValue } }
 
@@ -37,7 +38,9 @@ struct JeuVue: View {
                 }
                 Panneau(selection: $selection, feuille: $feuille, aConfirmer: $aConfirmer, voisinChoisi: $voisinChoisi, ouvrirFiche: { fiche = IdVoisin(id: $0) })
             }
-            if let p = aConfirmer { ConfirmerDemontage(piece: p) { ok in if ok { jeu.demonter(p) }; aConfirmer = nil } }
+            if let p = aConfirmer { ConfirmerDemontage(piece: p) { ok in aConfirmer = nil; if ok { withAnimation { gesteDemontage = p } } } }
+            // le démontage se fait au doigt ; il n'est appliqué que si le geste est mené au bout
+            if let p = gesteDemontage { GesteDemontage(piece: p) { ok in if ok { jeu.demonter(p) }; withAnimation { gesteDemontage = nil } }.transition(.opacity).zIndex(5) }
             Superpositions()
             if jeu.phase == .nuit { NuitVue().transition(.opacity) }
         }

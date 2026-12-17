@@ -50,6 +50,7 @@ public struct Incident: Codable, Sendable, Equatable, Identifiable {
     public var piece: Int? = nil
     public var qui: String? = nil
     public var id: String { type + "_\(piece ?? -1)_" + (qui ?? "") }
+    public init(type: String, piece: Int? = nil, qui: String? = nil) { self.type = type; self.piece = piece; self.qui = qui }
 }
 /// ce qu'une réponse à un incident a changé (pour l'affichage)
 public struct SuiteIncident: Codable, Sendable, Equatable {

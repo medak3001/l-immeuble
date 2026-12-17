@@ -5,7 +5,11 @@ import MoteurImmeuble
 /// « Pousser plus loin » peut tout faire perdre ; « Rentrer » met le sac à l'abri.
 struct ExpeditionVue: View {
     @Environment(Jeu.self) private var jeu
+    var nouveau = false                         // on vient de partir : il faut d'abord dégager le chemin
     let fin: () -> Void
+    @State private var chemin = false
+    @State private var aFouiller = false          // le butin du pas en cours est encore dans les caisses
+    @State private var ouvertes: Set<Int> = []
     @State private var suspense = false
     @State private var secousse = 0.0
     @State private var retour: RetourExpedition?
@@ -18,8 +22,14 @@ struct ExpeditionVue: View {
             Color(red: 0.05, green: 0.06, blue: 0.08).ignoresSafeArea()
             if let r = retour { RetourVue(r: r, fin: fin) }
             else if let e = jeu.x.expedition { enCours(e) }
+            if chemin { GesteChemin { withAnimation { chemin = false }; Sons.shared.effet("sfx_pas_neige") }.transition(.opacity).zIndex(5) }
         }
-        .onAppear { dernier = 0; withAnimation(.easeOut(duration: 0.5)) { dernier = jeu.x.expedition?.pas ?? 0 }; zoom = true }
+        .onAppear {
+            zoom = true
+            let n = jeu.x.expedition?.pas ?? 0
+            if nouveau && !Gestes.auto { dernier = max(0, n - 1); chemin = true; aFouiller = true }
+            else { dernier = 0; withAnimation(.easeOut(duration: 0.5)) { dernier = n } }
+        }
     }
 
     @ViewBuilder func enCours(_ e: Expedition) -> some View {
@@ -41,6 +51,7 @@ struct ExpeditionVue: View {
                         .offset(x: 14 + CGFloat(e.pas - 1) * 34).animation(.easeInOut(duration: 0.9), value: e.pas)
                         .shadow(color: .black.opacity(0.6), radius: 6, y: 3)
                 }
+                .overlay { if aFouiller && !perdu, let t = e.sac.last { Caisses(t: t, pas: e.pas, ouvertes: $ouvertes) { finFouille() } } }
                 .overlay(alignment: .topTrailing) {
                     VStack(alignment: .trailing, spacing: 2) {
                         Text(T("lieu.\(L.id)")).font(.custom("Cinzel-Bold", size: 20, relativeTo: .title3))
@@ -68,9 +79,12 @@ struct ExpeditionVue: View {
                     }
                 }
             }
-            if !perdu { Text(resume(e)).font(.system(size: 16, weight: .bold)).foregroundStyle(Color(red: 1, green: 0.82, blue: 0.5)).accessibilityIdentifier("exp_total") }
+            if !perdu && !aFouiller { Text(resume(e)).font(.system(size: 16, weight: .bold)).foregroundStyle(Color(red: 1, green: 0.82, blue: 0.5)).accessibilityIdentifier("exp_total") }
             Spacer(minLength: 0)
-            if perdu {
+            if aFouiller && !perdu {
+                Label(T("exp.fouillez"), systemImage: "hand.tap.fill").font(.system(size: 15, weight: .semibold)).foregroundStyle(.white.opacity(0.9)).padding(.bottom, 20)
+                    .accessibilityIdentifier("exp_fouillez")
+            } else if perdu {
                 BoutonPrincipal(titre: T("exp.rentrer.vide"), icone: "house.fill") { finir() }.accessibilityIdentifier("exp_rentrer")
             } else {
                 if e.pas < Expedition.pasMax {
@@ -127,12 +141,19 @@ struct ExpeditionVue: View {
                 if !UserDefaults.standard.bool(forKey: "vibrationsCoupees") { UINotificationFeedbackGenerator().notificationOccurred(.error) }
                 withAnimation(.linear(duration: 0.5)) { secousse += 1 }
             case .trouve(let t):
-                Sons.shared.effet(t.tresor != nil ? "sfx_tresor" : "sfx_trouvaille", volume: 0.9)
+                Sons.shared.effet("sfx_trouvaille", volume: 0.9)
                 if !UserDefaults.standard.bool(forKey: "vibrationsCoupees") { UIImpactFeedbackGenerator(style: t.tresor != nil ? .heavy : .light).impactOccurred() }
-                withAnimation { dernier = jeu.x.expedition?.pas ?? dernier }
+                if Gestes.auto { withAnimation { dernier = jeu.x.expedition?.pas ?? dernier } }
+                else { ouvertes = []; withAnimation { aFouiller = true } }       // le butin est là, encore faut-il ouvrir les caisses
+                _ = t
             case nil: break
             }
         }
+    }
+    func finFouille() {
+        let t = jeu.x.expedition?.sac.last
+        Sons.shared.effet(t?.tresor != nil ? "sfx_tresor" : "sfx_bois_reserve", volume: 0.7)
+        withAnimation { aFouiller = false; ouvertes = []; dernier = jeu.x.expedition?.pas ?? dernier }
     }
     func finir() { if let r = jeu.rentrerDeVille() { Sons.shared.effet("sfx_pas_neige"); withAnimation { retour = r } } else { fin() } }
 }
@@ -260,5 +281,111 @@ struct RetourVue: View {
             Text("+\(n)").font(.system(size: 20, weight: .bold)).foregroundStyle(n > 0 ? Color(red: 1, green: 0.8, blue: 0.45) : .white.opacity(0.4))
         }
         .scaleEffect(vu >= k + 1 ? 1 : 0.3).opacity(vu >= k + 1 ? 1 : 0)
+    }
+}
+
+
+/// le butin d'un pas est réparti dans trois caisses à ouvrir du doigt (une peut être vide)
+struct Caisses: View {
+    let t: Trouvaille, pas: Int
+    @Binding var ouvertes: Set<Int>
+    let fin: () -> Void
+    /// ce que contient la caisse k : l'ordre tourne à chaque pas
+    func contenu(_ k: Int) -> [(String, String)] {
+        var lots: [[(String, String)]] = [[], [], []]
+        if t.v > 0 { lots[0].append(("res_vivres", "+\(t.v)")) }
+        if t.b > 0 { lots[1].append(("res_bois", "+\(t.b)")) }
+        if t.p > 0 { lots[2].append(("res_metal", "+\(t.p)")) }
+        if let z = t.tresor { lots[lots.firstIndex { $0.isEmpty } ?? 2].append(("", Tresor.nom(z))) }
+        return lots[(k + pas) % 3]
+    }
+    var body: some View {
+        GeometryReader { g in
+            let places: [CGPoint] = [[CGPoint(x: 0.3, y: 0.78), CGPoint(x: 0.58, y: 0.62), CGPoint(x: 0.84, y: 0.8)],
+                                     [CGPoint(x: 0.42, y: 0.8), CGPoint(x: 0.66, y: 0.58), CGPoint(x: 0.86, y: 0.76)]][pas % 2]
+            ZStack {
+                ForEach(0..<3, id: \.self) { k in
+                    let o = ouvertes.contains(k), c = contenu(k)
+                    Button {
+                        guard !o else { return }
+                        withAnimation(.spring(response: 0.35, dampingFraction: 0.55)) { _ = ouvertes.insert(k) }
+                        Sons.shared.effet(c.isEmpty ? "sfx_tap" : "sfx_trouvaille", volume: 0.8); Gestes.vibre(!c.isEmpty)
+                        if ouvertes.count >= 3 { DispatchQueue.main.asyncAfter(deadline: .now() + 0.9) { fin() } }
+                    } label: {
+                        Image(o ? "res_caisseouverte" : "res_caisse").resizable().scaledToFit().frame(width: g.size.width * 0.24)
+                            .shadow(color: .black.opacity(0.7), radius: 5, y: 4)
+                            .overlay(alignment: .top) {
+                                if o {
+                                    VStack(spacing: 1) {
+                                        if c.isEmpty { Text(T("exp.vide")).font(.system(size: 12, weight: .bold)).foregroundStyle(.white.opacity(0.75)) }
+                                        ForEach(Array(c.enumerated()), id: \.offset) { _, x in
+                                            HStack(spacing: 2) {
+                                                if x.0.isEmpty { Image(systemName: "sparkles").foregroundStyle(Color(red: 1, green: 0.85, blue: 0.4)) } else { Image(x.0).resizable().scaledToFit().frame(width: 24, height: 24) }
+                                                Text(x.1).font(.system(size: x.0.isEmpty ? 11 : 17, weight: .heavy)).foregroundStyle(Color(red: 1, green: 0.88, blue: 0.55)).lineLimit(2).multilineTextAlignment(.center)
+                                            }
+                                        }
+                                    }
+                                    .padding(4).background(.black.opacity(0.65), in: RoundedRectangle(cornerRadius: 8))
+                                    .offset(y: -34).transition(.scale(scale: 0.3).combined(with: .opacity).combined(with: .offset(y: 30)))
+                                }
+                            }
+                    }
+                    .buttonStyle(.plain)
+                    .position(x: places[k].x * g.size.width, y: places[k].y * g.size.height)
+                    .accessibilityIdentifier("caisse_\(k)")
+                }
+            }
+        }
+    }
+}
+
+/// le chemin vers la ville est encombré : deux branches à tirer sur le côté, quatre congères à balayer
+struct GesteChemin: View {
+    let fin: () -> Void
+    @State private var fait = 0
+    @State private var partis: Set<Int> = []
+    @State private var glisse: [Int: CGSize] = [:]
+    var body: some View {
+        CadreGeste(titre: T("geste.chemin.titre"), aide: T("geste.chemin.aide"), fait: fait, total: 6) {
+            GeometryReader { g in
+                let s = g.size
+                ZStack {
+                    Image("lieu_chemin").resizable().scaledToFill().frame(width: s.width, height: s.height).clipped()
+                    // congères (indices 2…5) : on passe le doigt dessus
+                    ForEach(2..<6, id: \.self) { k in
+                        let p = partis.contains(k)
+                        Image("res_neige").resizable().scaledToFit().frame(width: s.width * 0.34)
+                            .offset(x: p ? (k % 2 == 0 ? -s.width : s.width) * 0.6 : 0).opacity(p ? 0 : 1)
+                            .position(x: s.width * [0.24, 0.52, 0.78, 0.5][k - 2], y: s.height * [0.8, 0.86, 0.8, 0.64][k - 2])
+                    }
+                    Color.clear.contentShape(Rectangle())
+                        .gesture(DragGesture(minimumDistance: 0).onChanged { v in
+                            for k in 2..<6 where !partis.contains(k) {
+                                let c = CGPoint(x: s.width * [0.24, 0.52, 0.78, 0.5][k - 2], y: s.height * [0.8, 0.86, 0.8, 0.64][k - 2])
+                                if abs(v.location.x - c.x) < s.width * 0.13 && abs(v.location.y - c.y) < s.height * 0.1 { ote(k, "sfx_pelle") }
+                            }
+                        })
+                        .accessibilityIdentifier("chemin_neige")
+                    // branches (indices 0 et 1) : on les tire hors du passage
+                    ForEach(0..<2, id: \.self) { k in
+                        let d = glisse[k] ?? .zero, p = partis.contains(k), sens: CGFloat = k == 0 ? -1 : 1
+                        Image("res_branche").resizable().scaledToFit().frame(width: s.width * 0.62)
+                            .rotationEffect(.degrees(k == 0 ? -12 : 16)).scaleEffect(x: k == 0 ? 1 : -1, y: 1)
+                            .offset(x: p ? sens * s.width : d.width, y: p ? 0 : d.height * 0.3).opacity(p ? 0 : 1)
+                            .shadow(color: .black.opacity(0.5), radius: 4, y: 4)
+                            .position(x: s.width * (k == 0 ? 0.4 : 0.62), y: s.height * (k == 0 ? 0.5 : 0.7))
+                            .gesture(DragGesture(minimumDistance: 4).onChanged { v in if !p { glisse[k] = v.translation } }
+                                .onEnded { v in if abs(v.translation.width) > 70 { ote(k, "sfx_latte") } else { withAnimation(.spring()) { glisse[k] = .zero } } })
+                            .accessibilityIdentifier("branche_\(k)")
+                    }
+                }
+            }
+        }
+    }
+    func ote(_ k: Int, _ son: String) {
+        guard !partis.contains(k) else { return }
+        withAnimation(.easeIn(duration: 0.45)) { _ = partis.insert(k) }
+        fait += 1; Sons.shared.effet(son, volume: 0.8); Gestes.vibre(true)
+        if fait >= 6 { DispatchQueue.main.asyncAfter(deadline: .now() + 0.6) { fin() } }
     }
 }

@@ -7,6 +7,7 @@ struct VilleVue: View {
     @Environment(\.dismiss) private var fermer
     @State private var qui: String?
     @State private var enExpedition = false
+    @State private var vientDePartir = false
     // positions des 6 lieux sur le plan peint (epicerie, ecole, quincaillerie, pharmacie, chantier, parc)
     private let places: [CGPoint] = [CGPoint(x: 0.27, y: 0.24), CGPoint(x: 0.5, y: 0.86), CGPoint(x: 0.25, y: 0.5), CGPoint(x: 0.76, y: 0.52), CGPoint(x: 0.72, y: 0.2), CGPoint(x: 0.8, y: 0.68)]
 
@@ -25,7 +26,7 @@ struct VilleVue: View {
             }
             .padding(16)
             // l'expédition elle-même prend tout l'écran de la feuille, jusqu'au retour
-            if enExpedition { ExpeditionVue { enExpedition = false; fermer() } }
+            if enExpedition { ExpeditionVue(nouveau: vientDePartir) { enExpedition = false; fermer() } }
         }
         .presentationDetents([.large])
         .interactiveDismissDisabled(enExpedition)
@@ -68,7 +69,7 @@ struct VilleVue: View {
                         let L = LIEUX[l], reste = jeu.s.visites[l]
                         Button {
                             guard let id = qui, jeu.partirEnVille(id, l) else { return }
-                            Sons.shared.effet("sfx_pas_neige"); Sons.shared.effet("sfx_trouvaille", volume: 0.8, delai: 0.8); withAnimation { enExpedition = true }
+                            Sons.shared.effet("sfx_pas_neige"); Sons.shared.effet("sfx_trouvaille", volume: 0.8, delai: 0.8); vientDePartir = true; withAnimation { enExpedition = true }
                         } label: {
                             VStack(spacing: 2) {
                                 Text(T("lieu.\(L.id)")).font(.system(size: 14, weight: .bold))

@@ -173,6 +173,12 @@ final class Jeu {
     func laisserTomberLaNuit() {
         feuxHier = s.feux
         incidentsNuit = incidentsDeNuit(s, &x)
+        // tests et captures : forcer un incident précis
+        let args = ProcessInfo.processInfo.arguments
+        if let k = args.firstIndex(of: "-incident"), k + 1 < args.count {
+            let t = args[k + 1]
+            incidentsNuit = [Incident(type: t, piece: t == "poele" ? s.feux.first : t == "toit" ? 9 : (0..<12).first { !s.dans($0).isEmpty }, qui: t == "pleurs" ? presents.first?.id : nil)]
+        }
         phase = .nuit
     }
     func repondreIncident(_ i: Incident, _ choix: Int) -> SuiteIncident { repondre(&s, &x, i, choix) }

@@ -12,6 +12,8 @@ struct NuitVue: View {
     @State private var choisi: Int?
     @State private var aube = false
     @State private var lance = false
+    @State private var geste: Incident?
+    @State private var gesteOk: Bool?
     private var args: [String] { ProcessInfo.processInfo.arguments }
     private var rapide: Bool { args.contains("-nuitRapide") || UserDefaults.standard.bool(forKey: "animationsRapides") }
     private var sansChrono: Bool { UserDefaults.standard.bool(forKey: "sansChrono") || args.contains("-sansChrono") }
@@ -32,6 +34,7 @@ struct NuitVue: View {
             .padding(.horizontal, 18).padding(.top, 70).padding(.bottom, 30)
             Color(red: 1, green: 0.9, blue: 0.75).opacity(aube ? 0.85 : 0).ignoresSafeArea().allowsHitTesting(false)
                 .animation(.easeIn(duration: rapide ? 0.2 : 1.4), value: aube)
+            if let gi = geste { GesteNuit(incident: gi, sansChrono: sansChrono) { ok in gesteOk = ok }.transition(.opacity).zIndex(5) }
             if aube { Text(T("nuit.aube")).font(.custom("Cinzel-Bold", size: 30, relativeTo: .largeTitle)).foregroundStyle(Color(red: 0.35, green: 0.2, blue: 0.1)).transition(.opacity) }
         }
         .task { guard !lance else { return }; lance = true; await derouler() }
@@ -134,7 +137,15 @@ struct NuitVue: View {
                 if !sansChrono { reste = max(0, 1 - Date().timeIntervalSince(debut) / delai); if reste <= 0 { choisi = 1 } }
                 if args.contains("-nuitAuto") && Date().timeIntervalSince(debut) > 0.4 { choisi = 1 }
             }
-            let k = choisi ?? 1
+            var k = choisi ?? 1
+            // réparer se fait au doigt : si on n'y arrive pas à temps, c'est comme avoir laissé
+            if k == 0 && peutAgir(jeu.s, i) && GesteNuit.types.contains(i.type) {
+                gesteOk = nil
+                withAnimation { geste = i }
+                while gesteOk == nil { try? await Task.sleep(for: .milliseconds(60)) }
+                withAnimation { geste = nil }
+                if gesteOk == false { k = 1 }
+            }
             let agi = k == 0 && peutAgir(jeu.s, i)
             let r = jeu.repondreIncident(i, k)
             if !r.coeurs.isEmpty || r.b != 0 { Sons.shared.effet(r.coeurs.values.contains { $0 > 0 } ? "sfx_coeur" : "sfx_bois_reserve", volume: 0.6) }

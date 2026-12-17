@@ -202,6 +202,7 @@ struct ReglagesVue: View {
     @AppStorage("sonsCoupes") private var sonsCoupes = false
     @AppStorage("animationsRapides") private var rapides = false
     @AppStorage("sansChrono") private var sansChrono = false
+    @AppStorage("gestesAuto") private var gestesAuto = false
     @State private var boutique = Boutique.shared
     var body: some View {
         NavigationStack {
@@ -211,6 +212,7 @@ struct ReglagesVue: View {
                 Toggle(T("reglages.sons"), isOn: Binding(get: { !sonsCoupes }, set: { sonsCoupes = !$0; if sonsCoupes { Sons.shared.toutCouper() } }))
                 Toggle(T("reglages.vitesse"), isOn: $rapides)
                 Toggle(T("reglages.chrono"), isOn: $sansChrono)
+                Toggle(T("reglages.gestes"), isOn: $gestesAuto)
                 Section {
                     if boutique.debloque { Label(T("achat.fait"), systemImage: "checkmark.seal.fill") }
                     else { Button(T("achat.bouton") + (boutique.prix.map { " · \($0)" } ?? "")) { Task { await boutique.acheter() } } }

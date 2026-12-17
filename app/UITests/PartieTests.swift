@@ -23,7 +23,7 @@ final class PartieTests: XCTestCase {
     /// joue jusqu'à la fin ; `couper` : jour auquel on tue l'appli en plein soir pour vérifier la reprise
     func jouer(graine: Int, mode: String, couper: Int? = nil, langue: String = "fr") {
         let app = XCUIApplication()
-        app.launchArguments = ["-nuitRapide", "-nuitAuto", "-sansGuide", "-reset", "-graine", "\(graine)", "-mode", mode, "-pasPremiere", "-enJeu", "-langueJeu", langue, "-toutDebloque"]
+        app.launchArguments = ["-gesteAuto", "-nuitRapide", "-nuitAuto", "-sansGuide", "-reset", "-graine", "\(graine)", "-mode", mode, "-pasPremiere", "-enJeu", "-langueJeu", langue, "-toutDebloque"]
         app.launch()
         var coupe = false
         for tour in 0..<700 {
@@ -70,7 +70,7 @@ final class PartieTests: XCTestCase {
                     cap("\(mode)_\(graine)_avant_coupure")
                     let j = jour(app)
                     app.terminate(); coupe = true; sleep(2)
-                    app.launchArguments = ["-nuitRapide", "-nuitAuto", "-sansGuide", "-enJeu", "-toutDebloque"]; app.launch()
+                    app.launchArguments = ["-gesteAuto", "-nuitRapide", "-nuitAuto", "-sansGuide", "-enJeu", "-toutDebloque"]; app.launch()
                     XCTAssertTrue(app.staticTexts["jour"].waitForExistence(timeout: 8), "la partie ne reprend pas")
                     XCTAssertEqual(jour(app), j, "reprise au mauvais jour")
                     cap("\(mode)_\(graine)_apres_coupure")

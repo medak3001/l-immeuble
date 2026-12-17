@@ -1,0 +1,56 @@
+[
+ {
+  "nom": "res_caisse",
+  "prompt": "A closed old wooden crate with a nailed lid and rope handles, dusted with snow, seen from three-quarter front. Single object centered on a plain dark warm-brown seamless background, soft warm studio light, handcrafted miniature, ultra detailed, sharp, no text.",
+  "w": 768,
+  "h": 768,
+  "n": 1,
+  "seed": 99100,
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "res_caisseouverte",
+  "prompt": "An open empty old wooden crate with its lid leaning against it, straw inside, seen from three-quarter front. Single object centered on a plain dark warm-brown seamless background, soft warm studio light, handcrafted miniature, ultra detailed, sharp, no text.",
+  "w": 768,
+  "h": 768,
+  "n": 1,
+  "seed": 99101,
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "res_branche",
+  "prompt": "A large fallen bare tree branch covered with snow and ice, lying horizontally. Single object centered on a plain dark warm-brown seamless background, soft warm studio light, handcrafted miniature, ultra detailed, sharp, no text.",
+  "w": 768,
+  "h": 768,
+  "n": 1,
+  "seed": 99102,
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "res_neige",
+  "prompt": "A big rounded pile of fresh white snow, a snowdrift heap. Single object centered on a plain dark warm-brown seamless background, soft warm studio light, handcrafted miniature, ultra detailed, sharp, no text.",
+  "w": 768,
+  "h": 768,
+  "n": 1,
+  "seed": 99103,
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "res_buche",
+  "prompt": "A single split firewood log lying horizontally, bark on one side. Single object centered on a plain dark warm-brown seamless background, soft warm studio light, handcrafted miniature, ultra detailed, sharp, no text.",
+  "w": 768,
+  "h": 768,
+  "n": 1,
+  "seed": 99104,
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "lieu_chemin",
+  "prompt": "A narrow old Parisian street in deep winter seen at eye level, heading away between tall stone buildings with closed shutters, the cobbled road buried under snow, tracks of footsteps, unlit street lamps, grey morning light, falling snow. Cinematic still photograph of a detailed handcrafted miniature set, 1960s Paris in a hard winter during a power cut, rich realistic materials, silent wintry mood, ultra detailed, sharp, premium game illustration, no text, no letters, no people, no toy house, no model building.",
+  "w": 1344,
+  "h": 768,
+  "n": 2,
+  "seed": 99200,
+  "api": "http://127.0.0.1:8188"
+ }
+]

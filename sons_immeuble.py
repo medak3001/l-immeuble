@@ -31,6 +31,10 @@ SONS = {
  "sfx_vitre": ("A window pane cracking and breaking in a quiet room at night, glass tinkling on a wooden floor, wind rushing in", 2.0, False),
  "sfx_etoile": ("A single bright magical bell chime with shimmer, reward star", 1.2, False),
  "amb_horloge": ("An old wall clock ticking slowly in a silent sleeping house at night, faint wind outside, seamless loop", 10, BOUCLE),
+ "sfx_clou": ("A single hammer blow driving a nail into a wooden plank, sharp and dry", 0.5, False),
+ "sfx_latte": ("A wooden floorboard pried up and snapping off with a crack, nails squeaking out", 1.0, False),
+ "sfx_vis": ("A screwdriver turning an old screw in wood, short squeaky twist", 0.6, False),
+ "sfx_pelle": ("A heap of snow pushed off a roof and falling with a soft thump", 1.0, False),
  "vlc_lila_1": ("A single solo cello playing a slow tender melancholic melody in a small room, warm, intimate, no other instruments", 12, False),
  "vlc_lila_2": ("Solo cello, slow sad and hopeful lullaby, gentle bowing, intimate room, no other instruments", 12, False),
 }
