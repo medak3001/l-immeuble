@@ -103,6 +103,7 @@ struct PieceVue: View {
                     .accessibilityIdentifier("poele_\(piece)")
                     .accessibilityLabel(T(feu ? "poele.eteindre" : "poele.allumer"))
                 }
+                if jeu.phase == .soir || jeu.phase == .nuit { LiensPiece(piece: piece, taille: g.size, choisi: voisinChoisi) }
                 if !jeu.s.habitable(piece) { Image(systemName: "wind").font(.system(size: g.size.width * 0.12, weight: .bold)).foregroundStyle(.white.opacity(0.8)).position(x: g.size.width * 0.5, y: g.size.height * 0.15) }
                 if choisie { RoundedRectangle(cornerRadius: 3).stroke(Color(red: 1, green: 0.78, blue: 0.4), lineWidth: 3).shadow(color: .orange, radius: 8) }
                 if allumable { RoundedRectangle(cornerRadius: 3).stroke(.white.opacity(0.5), style: StrokeStyle(lineWidth: 1.5, dash: [5, 4])) }

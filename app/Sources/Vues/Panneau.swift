@@ -8,6 +8,7 @@ struct Panneau: View {
     @Binding var feuille: JeuVue.Feuille?
     @Binding var aConfirmer: Int?
     @Binding var voisinChoisi: String?
+    var ouvrirFiche: (String) -> Void = { _ in }
 
     var body: some View {
         VStack(spacing: 10) {
@@ -40,6 +41,15 @@ struct Panneau: View {
                     Text(T("piece.\(PIECES[p])")).font(.system(size: 16, weight: .bold))
                     Text(etat < 3 ? T("demonter.etape\(etat)") : T("demonter.vide")).font(.system(size: 13)).opacity(0.85)
                 }.foregroundStyle(.white)
+                // ceux qui vivent là : toucher un portrait ouvre sa fiche (talent, ami, brouille, demande)
+                ForEach(jeu.occupants(p), id: \.id) { g in
+                    Button { Sons.shared.tap(); ouvrirFiche(g.id) } label: {
+                        Image("v_\(g.id)_debout").resizable().scaledToFit().frame(height: 44).padding(.horizontal, 3)
+                            .background(RoundedRectangle(cornerRadius: 8).fill(.white.opacity(0.1)))
+                            .overlay(alignment: .topTrailing) { Image(systemName: "info.circle.fill").font(.system(size: 11)).foregroundStyle(Color(red: 1, green: 0.8, blue: 0.45)).offset(x: 3, y: -3) }
+                    }
+                    .buttonStyle(.plain).accessibilityIdentifier("fiche_\(g.id)").accessibilityLabel(T("gens.\(g.id).nom"))
+                }
                 Spacer()
                 BoutonAction(titre: T("act.demonter"), icone: "hammer.fill", actif: etat < 3 && jeu.s.act > 0) { aConfirmer = p }
                     .accessibilityIdentifier("bouton_demonter")
@@ -69,7 +79,16 @@ struct Panneau: View {
     }
 
     @ViewBuilder var soir: some View {
-        Text(T("soir.aide")).font(.system(size: 13)).foregroundStyle(.white.opacity(0.9)).multilineTextAlignment(.center)
+        if let v = voisinChoisi {
+            HStack(spacing: 10) {
+                Text(T("gens.\(v).nom")).font(.system(size: 15, weight: .bold))
+                if let a = ami(v), jeu.s.a(a) { Label(T("gens.\(a).nom"), systemImage: "heart.fill").font(.system(size: 13, weight: .semibold)).foregroundStyle(Color(red: 0.55, green: 0.9, blue: 0.5)) }
+                if let b = brouille(v), jeu.s.a(b) { Label(T("gens.\(b).nom"), systemImage: "bolt.fill").font(.system(size: 13, weight: .semibold)).foregroundStyle(Color(red: 1, green: 0.55, blue: 0.45)) }
+            }.foregroundStyle(.white).accessibilityIdentifier("voisin_choisi")
+            Text(T("soir.deplacer")).font(.system(size: 12)).foregroundStyle(.white.opacity(0.8))
+        } else {
+            Text(T("soir.aide")).font(.system(size: 13)).foregroundStyle(.white.opacity(0.9)).multilineTextAlignment(.center)
+        }
         HStack(spacing: 8) {
             if !jeu.feuxHier.isEmpty {
                 BoutonAction(titre: T("soir.memes"), icone: "arrow.uturn.backward", actif: true) { jeu.memesPoeles() }

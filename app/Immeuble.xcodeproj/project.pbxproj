@@ -8,14 +8,19 @@
 
 /* Begin PBXBuildFile section */
 		019426A93EB23E9850D6E509 /* JeuVue.swift in Sources */ = {isa = PBXBuildFile; fileRef = F44BC0CBB9BD40EFD4532FD4 /* JeuVue.swift */; };
+		063951955221DD9F2E2DEC0D /* sfx_incident.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = A2AB7673ACABDB349906987E /* sfx_incident.mp3 */; };
 		0667C597EF611F69F74860C6 /* amb_craquements.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = C6BF6F97C8E0796B6CB13880 /* amb_craquements.mp3 */; };
 		0A41754D286A7B889C5AF780 /* vlc_lila_2.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 7CE21CDC2FEC8840634E05D4 /* vlc_lila_2.mp3 */; };
 		0B13C5FE694C1A5579E83202 /* Boutique.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA5E82A741A65BBAC954948A /* Boutique.swift */; };
 		0FF2087DFECDC6DC81DE3369 /* textes_en.json in Resources */ = {isa = PBXBuildFile; fileRef = 734C9CE469158BFA633E3C98 /* textes_en.json */; };
+		1849FA19052E69558958F051 /* Nuit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06ED7A79DB3463DADDAED45D /* Nuit.swift */; };
+		2091984990D3DE2598BFD50A /* amb_horloge.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = C7AE6D11C3FC52D79A59FBA6 /* amb_horloge.mp3 */; };
 		34D0571830F1BCBB6D566A8D /* textes_fr.json in Resources */ = {isa = PBXBuildFile; fileRef = DF15B2624654EAFEF7849FFE /* textes_fr.json */; };
 		39D4AB438D6FE8C081EF2B10 /* Sons.swift in Sources */ = {isa = PBXBuildFile; fileRef = E248C4CA69CD375AB2BCB829 /* Sons.swift */; };
 		4288194D58CD646A83C20981 /* amb_tempete.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = AB39AF0397D8517E7AE30328 /* amb_tempete.mp3 */; };
 		4564C41541A05BD093FF506E /* Cinzel.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 78C221500306CB2AE8998A99 /* Cinzel.ttf */; };
+		49DE1343529EF89990B74BB4 /* sfx_etoile.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = DCD6E0D882C80D1F92C4987E /* sfx_etoile.mp3 */; };
+		4A7D68ACAE191A5FF8151FB3 /* sfx_perdu.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 1BDE24FCC90423EB8A4B196F /* sfx_perdu.mp3 */; };
 		52A03EA04592479F3EED7912 /* MoteurImmeuble in Frameworks */ = {isa = PBXBuildFile; productRef = 7FE9202C7F9BC2BAC56F88A8 /* MoteurImmeuble */; };
 		5DCF516F4F382F12C2C93F48 /* Feuilles.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56976CEBAFCE3D5608E6B4E6 /* Feuilles.swift */; };
 		63CFB8427ED3438472F7AC09 /* sfx_coeur.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 8CB4B9C3098012E0F05B11D1 /* sfx_coeur.mp3 */; };
@@ -24,9 +29,11 @@
 		708CA4E6101845E651AA7901 /* sfx_eteindre.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = E043018D8DB771910351A268 /* sfx_eteindre.mp3 */; };
 		7402F5552490A6A8823A8640 /* sfx_atelier.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = C20D5345CE56E5745F52B986 /* sfx_atelier.mp3 */; };
 		76DE15745A874CFEABB2180C /* Jeu.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC5770D996E3D6D7862F1448 /* Jeu.swift */; };
+		78C698960B7FDDA20634384D /* sfx_tresor.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = D07CB9156DD555B6540739F4 /* sfx_tresor.mp3 */; };
 		7ED6F1131C71F5E865B1B5E1 /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10F9873290FD148F3FC44162 /* App.swift */; };
 		8B664C04F72BB0A18A4A827E /* Immeuble.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE59EF0A764CA70FE93721CC /* Immeuble.swift */; };
 		9D3C44185A9CF7812CCB3261 /* sfx_pas_neige.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 537A4E521AD83F6977228F4A /* sfx_pas_neige.mp3 */; };
+		9DBC6EEEA5120A18BD774499 /* sfx_vitre.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = B19E870AC8F8A5C5B46DE0E0 /* sfx_vitre.mp3 */; };
 		9E07D641EDB5B28AF460D7FF /* sfx_bois_reserve.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = D6BE2EA85A4B2E116A808F2B /* sfx_bois_reserve.mp3 */; };
 		A2D0F86748022946767DA0C2 /* DemarrageTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BC6EDCF43D333811AF42984 /* DemarrageTests.swift */; };
 		A979A146E6C5040B25957F4A /* sfx_demonte_volets.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 6F297D18EEBED15411C537E8 /* sfx_demonte_volets.mp3 */; };
@@ -41,13 +48,18 @@
 		C7B969B8B20AC80EB25D3615 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CD5809AA4EDA98B553FB61D7 /* Assets.xcassets */; };
 		CEC1FA53B5934882EDE25C7B /* amb_feu.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = ED14E94C9975CC0E538912E3 /* amb_feu.mp3 */; };
 		D04484E7D580F12756338873 /* sfx_demonte_meubles.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 0CE8D234BFAAF99D253B44C9 /* sfx_demonte_meubles.mp3 */; };
+		D54345F7C92BD88594A32E51 /* sfx_danger.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = EE41CFAC6EC489A21ECA87E6 /* sfx_danger.mp3 */; };
 		D6E375034E2768CCA598AB49 /* amb_vent.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = C0410D467320124F36B3A4EA /* amb_vent.mp3 */; };
 		DBD587CBD5D472EE1736200D /* sfx_matin.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 01099CB423E876C4C1475401 /* sfx_matin.mp3 */; };
+		E0327018235B304C53E25AA1 /* Voisins2.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07C9F347EB1AF6E7A8A252BF /* Voisins2.swift */; };
 		E37E0E7CE61D7D5BAFDF8A5A /* sfx_portail.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 90D11A8037C2A38E3CC974C7 /* sfx_portail.mp3 */; };
 		E38865242C1A0C677146B806 /* Panneau.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4874F182665D409CB24A0CFD /* Panneau.swift */; };
+		E58CBAE7ADDA96CF839959FA /* Expedition.swift in Sources */ = {isa = PBXBuildFile; fileRef = 524CF9B5FA97894EE7A966E4 /* Expedition.swift */; };
+		E5BD38E97C0F2DEF7F1C5619 /* Carnet.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3FDA905DA39C9BA3629AA7A /* Carnet.swift */; };
 		E7EE91A088776B99AA694E91 /* Effets.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA257CD01BA5800C71A989A8 /* Effets.swift */; };
 		F43A12D6289D1667C5043364 /* sfx_tap.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 9BA7E91BC334906A59B17531 /* sfx_tap.mp3 */; };
 		F8FF5CCFC7CF5F2D0A49EF04 /* ApercuTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C69A82C27957C8879382158 /* ApercuTests.swift */; };
+		F978BE148188A7AB291A08A1 /* sfx_trouvaille.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 702C0037F5610A3C32A0D9E0 /* sfx_trouvaille.mp3 */; };
 		FD7AE6F4CD195CD5A5F58759 /* Ecrans.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86FD4AB7AFD08D9D53CC7615 /* Ecrans.swift */; };
 		FE68A9A47CC63D6EAA285E5F /* sfx_valise.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = EACC25AAEA76069E57D1BC02 /* sfx_valise.mp3 */; };
 /* End PBXBuildFile section */
@@ -65,19 +77,24 @@
 /* Begin PBXFileReference section */
 		01099CB423E876C4C1475401 /* sfx_matin.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = sfx_matin.mp3; sourceTree = "<group>"; };
 		06D98EE025D2507358B669FB /* Immeuble.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Immeuble.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		06ED7A79DB3463DADDAED45D /* Nuit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Nuit.swift; sourceTree = "<group>"; };
+		07C9F347EB1AF6E7A8A252BF /* Voisins2.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Voisins2.swift; sourceTree = "<group>"; };
 		0CE8D234BFAAF99D253B44C9 /* sfx_demonte_meubles.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = sfx_demonte_meubles.mp3; sourceTree = "<group>"; };
 		0F47D023F297875CD4F5FE8D /* PartieTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PartieTests.swift; sourceTree = "<group>"; };
 		10F9873290FD148F3FC44162 /* App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
+		1BDE24FCC90423EB8A4B196F /* sfx_perdu.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = sfx_perdu.mp3; sourceTree = "<group>"; };
 		211FDC633CF439D01F5F1778 /* amb_soupe.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = amb_soupe.mp3; sourceTree = "<group>"; };
 		3AAF9A9BD13515113294668A /* Textes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Textes.swift; sourceTree = "<group>"; };
 		3C0694E44126388966E01356 /* ImmeubleUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = ImmeubleUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		4874F182665D409CB24A0CFD /* Panneau.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Panneau.swift; sourceTree = "<group>"; };
 		4BC6EDCF43D333811AF42984 /* DemarrageTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemarrageTests.swift; sourceTree = "<group>"; };
+		524CF9B5FA97894EE7A966E4 /* Expedition.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Expedition.swift; sourceTree = "<group>"; };
 		537A4E521AD83F6977228F4A /* sfx_pas_neige.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = sfx_pas_neige.mp3; sourceTree = "<group>"; };
 		56976CEBAFCE3D5608E6B4E6 /* Feuilles.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Feuilles.swift; sourceTree = "<group>"; };
 		5C69A82C27957C8879382158 /* ApercuTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApercuTests.swift; sourceTree = "<group>"; };
 		6865168C345F15E1DF030B3D /* Superpositions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Superpositions.swift; sourceTree = "<group>"; };
 		6F297D18EEBED15411C537E8 /* sfx_demonte_volets.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = sfx_demonte_volets.mp3; sourceTree = "<group>"; };
+		702C0037F5610A3C32A0D9E0 /* sfx_trouvaille.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = sfx_trouvaille.mp3; sourceTree = "<group>"; };
 		734C9CE469158BFA633E3C98 /* textes_en.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = textes_en.json; sourceTree = "<group>"; };
 		78C221500306CB2AE8998A99 /* Cinzel.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = Cinzel.ttf; sourceTree = "<group>"; };
 		7CE21CDC2FEC8840634E05D4 /* vlc_lila_2.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = vlc_lila_2.mp3; sourceTree = "<group>"; };
@@ -87,19 +104,25 @@
 		90D11A8037C2A38E3CC974C7 /* sfx_portail.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = sfx_portail.mp3; sourceTree = "<group>"; };
 		9BA7E91BC334906A59B17531 /* sfx_tap.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = sfx_tap.mp3; sourceTree = "<group>"; };
 		9CCAA022F5799F33FF024EF4 /* immeuble_plan.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = immeuble_plan.json; sourceTree = "<group>"; };
+		A2AB7673ACABDB349906987E /* sfx_incident.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = sfx_incident.mp3; sourceTree = "<group>"; };
 		AB39AF0397D8517E7AE30328 /* amb_tempete.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = amb_tempete.mp3; sourceTree = "<group>"; };
 		AB5F6E0C172D452FC0A7AC33 /* sfx_allumette.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = sfx_allumette.mp3; sourceTree = "<group>"; };
 		AC5770D996E3D6D7862F1448 /* Jeu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Jeu.swift; sourceTree = "<group>"; };
 		AE533B21D139C88E47D9680F /* sfx_demonte_parquet.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = sfx_demonte_parquet.mp3; sourceTree = "<group>"; };
+		B19E870AC8F8A5C5B46DE0E0 /* sfx_vitre.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = sfx_vitre.mp3; sourceTree = "<group>"; };
+		B3FDA905DA39C9BA3629AA7A /* Carnet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Carnet.swift; sourceTree = "<group>"; };
 		C0271770E62F34C6484E7DE1 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		C0410D467320124F36B3A4EA /* amb_vent.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = amb_vent.mp3; sourceTree = "<group>"; };
 		C20D5345CE56E5745F52B986 /* sfx_atelier.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = sfx_atelier.mp3; sourceTree = "<group>"; };
 		C6BF6F97C8E0796B6CB13880 /* amb_craquements.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = amb_craquements.mp3; sourceTree = "<group>"; };
 		C74B92343EFC3ED54B916D7B /* ModeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModeTests.swift; sourceTree = "<group>"; };
+		C7AE6D11C3FC52D79A59FBA6 /* amb_horloge.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = amb_horloge.mp3; sourceTree = "<group>"; };
 		CA257CD01BA5800C71A989A8 /* Effets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Effets.swift; sourceTree = "<group>"; };
 		CD5809AA4EDA98B553FB61D7 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		D07CB9156DD555B6540739F4 /* sfx_tresor.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = sfx_tresor.mp3; sourceTree = "<group>"; };
 		D61D44020D7A3FDC1823A538 /* sfx_coups_portail.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = sfx_coups_portail.mp3; sourceTree = "<group>"; };
 		D6BE2EA85A4B2E116A808F2B /* sfx_bois_reserve.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = sfx_bois_reserve.mp3; sourceTree = "<group>"; };
+		DCD6E0D882C80D1F92C4987E /* sfx_etoile.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = sfx_etoile.mp3; sourceTree = "<group>"; };
 		DF15B2624654EAFEF7849FFE /* textes_fr.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = textes_fr.json; sourceTree = "<group>"; };
 		E043018D8DB771910351A268 /* sfx_eteindre.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = sfx_eteindre.mp3; sourceTree = "<group>"; };
 		E248C4CA69CD375AB2BCB829 /* Sons.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sons.swift; sourceTree = "<group>"; };
@@ -107,6 +130,7 @@
 		EA5E82A741A65BBAC954948A /* Boutique.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Boutique.swift; sourceTree = "<group>"; };
 		EACC25AAEA76069E57D1BC02 /* sfx_valise.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = sfx_valise.mp3; sourceTree = "<group>"; };
 		ED14E94C9975CC0E538912E3 /* amb_feu.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = amb_feu.mp3; sourceTree = "<group>"; };
+		EE41CFAC6EC489A21ECA87E6 /* sfx_danger.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = sfx_danger.mp3; sourceTree = "<group>"; };
 		F44BC0CBB9BD40EFD4532FD4 /* JeuVue.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JeuVue.swift; sourceTree = "<group>"; };
 		FE59EF0A764CA70FE93721CC /* Immeuble.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Immeuble.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -128,6 +152,7 @@
 			children = (
 				C6BF6F97C8E0796B6CB13880 /* amb_craquements.mp3 */,
 				ED14E94C9975CC0E538912E3 /* amb_feu.mp3 */,
+				C7AE6D11C3FC52D79A59FBA6 /* amb_horloge.mp3 */,
 				211FDC633CF439D01F5F1778 /* amb_soupe.mp3 */,
 				AB39AF0397D8517E7AE30328 /* amb_tempete.mp3 */,
 				C0410D467320124F36B3A4EA /* amb_vent.mp3 */,
@@ -136,15 +161,22 @@
 				D6BE2EA85A4B2E116A808F2B /* sfx_bois_reserve.mp3 */,
 				8CB4B9C3098012E0F05B11D1 /* sfx_coeur.mp3 */,
 				D61D44020D7A3FDC1823A538 /* sfx_coups_portail.mp3 */,
+				EE41CFAC6EC489A21ECA87E6 /* sfx_danger.mp3 */,
 				0CE8D234BFAAF99D253B44C9 /* sfx_demonte_meubles.mp3 */,
 				AE533B21D139C88E47D9680F /* sfx_demonte_parquet.mp3 */,
 				6F297D18EEBED15411C537E8 /* sfx_demonte_volets.mp3 */,
 				E043018D8DB771910351A268 /* sfx_eteindre.mp3 */,
+				DCD6E0D882C80D1F92C4987E /* sfx_etoile.mp3 */,
+				A2AB7673ACABDB349906987E /* sfx_incident.mp3 */,
 				01099CB423E876C4C1475401 /* sfx_matin.mp3 */,
 				537A4E521AD83F6977228F4A /* sfx_pas_neige.mp3 */,
+				1BDE24FCC90423EB8A4B196F /* sfx_perdu.mp3 */,
 				90D11A8037C2A38E3CC974C7 /* sfx_portail.mp3 */,
 				9BA7E91BC334906A59B17531 /* sfx_tap.mp3 */,
+				D07CB9156DD555B6540739F4 /* sfx_tresor.mp3 */,
+				702C0037F5610A3C32A0D9E0 /* sfx_trouvaille.mp3 */,
 				EACC25AAEA76069E57D1BC02 /* sfx_valise.mp3 */,
+				B19E870AC8F8A5C5B46DE0E0 /* sfx_vitre.mp3 */,
 				8735B85AB68DB5ADF8C6487B /* vlc_lila_1.mp3 */,
 				7CE21CDC2FEC8840634E05D4 /* vlc_lila_2.mp3 */,
 			);
@@ -189,11 +221,14 @@
 			children = (
 				86FD4AB7AFD08D9D53CC7615 /* Ecrans.swift */,
 				CA257CD01BA5800C71A989A8 /* Effets.swift */,
+				524CF9B5FA97894EE7A966E4 /* Expedition.swift */,
 				56976CEBAFCE3D5608E6B4E6 /* Feuilles.swift */,
 				FE59EF0A764CA70FE93721CC /* Immeuble.swift */,
 				F44BC0CBB9BD40EFD4532FD4 /* JeuVue.swift */,
+				06ED7A79DB3463DADDAED45D /* Nuit.swift */,
 				4874F182665D409CB24A0CFD /* Panneau.swift */,
 				6865168C345F15E1DF030B3D /* Superpositions.swift */,
+				07C9F347EB1AF6E7A8A252BF /* Voisins2.swift */,
 			);
 			path = Vues;
 			sourceTree = "<group>";
@@ -222,6 +257,7 @@
 			isa = PBXGroup;
 			children = (
 				EA5E82A741A65BBAC954948A /* Boutique.swift */,
+				B3FDA905DA39C9BA3629AA7A /* Carnet.swift */,
 				AC5770D996E3D6D7862F1448 /* Jeu.swift */,
 				E248C4CA69CD375AB2BCB829 /* Sons.swift */,
 				3AAF9A9BD13515113294668A /* Textes.swift */,
@@ -338,6 +374,7 @@
 				4564C41541A05BD093FF506E /* Cinzel.ttf in Resources */,
 				0667C597EF611F69F74860C6 /* amb_craquements.mp3 in Resources */,
 				CEC1FA53B5934882EDE25C7B /* amb_feu.mp3 in Resources */,
+				2091984990D3DE2598BFD50A /* amb_horloge.mp3 in Resources */,
 				B05239F9916203AF9D3FAC71 /* amb_soupe.mp3 in Resources */,
 				4288194D58CD646A83C20981 /* amb_tempete.mp3 in Resources */,
 				D6E375034E2768CCA598AB49 /* amb_vent.mp3 in Resources */,
@@ -347,15 +384,22 @@
 				9E07D641EDB5B28AF460D7FF /* sfx_bois_reserve.mp3 in Resources */,
 				63CFB8427ED3438472F7AC09 /* sfx_coeur.mp3 in Resources */,
 				C6384396754D840ECA35DF74 /* sfx_coups_portail.mp3 in Resources */,
+				D54345F7C92BD88594A32E51 /* sfx_danger.mp3 in Resources */,
 				D04484E7D580F12756338873 /* sfx_demonte_meubles.mp3 in Resources */,
 				C01AC8B5F7E5FE4D09411C01 /* sfx_demonte_parquet.mp3 in Resources */,
 				A979A146E6C5040B25957F4A /* sfx_demonte_volets.mp3 in Resources */,
 				708CA4E6101845E651AA7901 /* sfx_eteindre.mp3 in Resources */,
+				49DE1343529EF89990B74BB4 /* sfx_etoile.mp3 in Resources */,
+				063951955221DD9F2E2DEC0D /* sfx_incident.mp3 in Resources */,
 				DBD587CBD5D472EE1736200D /* sfx_matin.mp3 in Resources */,
 				9D3C44185A9CF7812CCB3261 /* sfx_pas_neige.mp3 in Resources */,
+				4A7D68ACAE191A5FF8151FB3 /* sfx_perdu.mp3 in Resources */,
 				E37E0E7CE61D7D5BAFDF8A5A /* sfx_portail.mp3 in Resources */,
 				F43A12D6289D1667C5043364 /* sfx_tap.mp3 in Resources */,
+				78C698960B7FDDA20634384D /* sfx_tresor.mp3 in Resources */,
+				F978BE148188A7AB291A08A1 /* sfx_trouvaille.mp3 in Resources */,
 				FE68A9A47CC63D6EAA285E5F /* sfx_valise.mp3 in Resources */,
+				9DBC6EEEA5120A18BD774499 /* sfx_vitre.mp3 in Resources */,
 				0FF2087DFECDC6DC81DE3369 /* textes_en.json in Resources */,
 				34D0571830F1BCBB6D566A8D /* textes_fr.json in Resources */,
 				BF3BE9FA96CCBD50418E2E35 /* vlc_lila_1.mp3 in Resources */,
@@ -372,16 +416,20 @@
 			files = (
 				7ED6F1131C71F5E865B1B5E1 /* App.swift in Sources */,
 				0B13C5FE694C1A5579E83202 /* Boutique.swift in Sources */,
+				E5BD38E97C0F2DEF7F1C5619 /* Carnet.swift in Sources */,
 				FD7AE6F4CD195CD5A5F58759 /* Ecrans.swift in Sources */,
 				E7EE91A088776B99AA694E91 /* Effets.swift in Sources */,
+				E58CBAE7ADDA96CF839959FA /* Expedition.swift in Sources */,
 				5DCF516F4F382F12C2C93F48 /* Feuilles.swift in Sources */,
 				8B664C04F72BB0A18A4A827E /* Immeuble.swift in Sources */,
 				76DE15745A874CFEABB2180C /* Jeu.swift in Sources */,
 				019426A93EB23E9850D6E509 /* JeuVue.swift in Sources */,
+				1849FA19052E69558958F051 /* Nuit.swift in Sources */,
 				E38865242C1A0C677146B806 /* Panneau.swift in Sources */,
 				39D4AB438D6FE8C081EF2B10 /* Sons.swift in Sources */,
 				AF91D1D4FCFA2D89E614E264 /* Superpositions.swift in Sources */,
 				63F8881B03EBE614CB9E18D0 /* Textes.swift in Sources */,
+				E0327018235B304C53E25AA1 /* Voisins2.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

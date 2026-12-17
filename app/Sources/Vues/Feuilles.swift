@@ -6,7 +6,7 @@ struct VilleVue: View {
     @Environment(Jeu.self) private var jeu
     @Environment(\.dismiss) private var fermer
     @State private var qui: String?
-    @State private var retour: (String, ResultatSortie, Int)?
+    @State private var enExpedition = false
     // positions des 6 lieux sur le plan peint (epicerie, ecole, quincaillerie, pharmacie, chantier, parc)
     private let places: [CGPoint] = [CGPoint(x: 0.27, y: 0.24), CGPoint(x: 0.5, y: 0.86), CGPoint(x: 0.25, y: 0.5), CGPoint(x: 0.76, y: 0.52), CGPoint(x: 0.72, y: 0.2), CGPoint(x: 0.8, y: 0.68)]
 
@@ -19,14 +19,17 @@ struct VilleVue: View {
                     Button { fermer() } label: { Image(systemName: "xmark.circle.fill").font(.title2) }.foregroundStyle(.white.opacity(0.8)).frame(minWidth: 44, minHeight: 44).accessibilityIdentifier("fermer_feuille")
                 }
                 if jeu.s.tempete { Text(T("ville.tempete")).foregroundStyle(.white) }
-                else if jeu.s.sorti && retour == nil { Text(T("ville.deja")).foregroundStyle(.white) }
-                else if let r = retour { resultat(r) }
+                else if jeu.s.sorti { Text(T("ville.deja")).foregroundStyle(.white) }
                 else if qui == nil { choisirQui }
                 else { plan }
             }
             .padding(16)
+            // l'expédition elle-même prend tout l'écran de la feuille, jusqu'au retour
+            if enExpedition { ExpeditionVue { enExpedition = false; fermer() } }
         }
         .presentationDetents([.large])
+        .interactiveDismissDisabled(enExpedition)
+        .onAppear { if jeu.x.expedition != nil { enExpedition = true } }
     }
 
     var choisirQui: some View {
@@ -64,13 +67,13 @@ struct VilleVue: View {
                     ForEach(0..<6, id: \.self) { l in
                         let L = LIEUX[l], reste = jeu.s.visites[l]
                         Button {
-                            guard let id = qui, let r = jeu.explorer(id, l) else { return }
-                            Sons.shared.effet("sfx_pas_neige"); retour = (id, r, l)
+                            guard let id = qui, jeu.partirEnVille(id, l) else { return }
+                            Sons.shared.effet("sfx_pas_neige"); Sons.shared.effet("sfx_trouvaille", volume: 0.8, delai: 0.8); withAnimation { enExpedition = true }
                         } label: {
                             VStack(spacing: 2) {
                                 Text(T("lieu.\(L.id)")).font(.system(size: 14, weight: .bold))
                                 Text(reste > 0 ? (L.visites > 50 ? "∞" : T("ville.visites", reste)) : T("ville.vide")).font(.system(size: 11))
-                                Text(T("ville.risque", Int(L.risque * 100))).font(.system(size: 11))
+                                Text(T("ville.danger\(L.risque < 0.12 ? 0 : L.risque < 0.3 ? 1 : 2)")).font(.system(size: 11))
                                 Text(gains(L)).font(.system(size: 11, weight: .semibold))
                             }
                             .padding(8).frame(minWidth: 110, minHeight: 44)
@@ -96,53 +99,6 @@ struct VilleVue: View {
         return t.joined(separator: " · ")
     }
 
-    func resultat(_ r: (String, ResultatSortie, Int)) -> some View {
-        ResultatSortieVue(qui: r.0, r: r.1, lieu: r.2) { fermer() }
-    }
-}
-
-/// retour de ville : le voisin rentre dans la neige, le butin tombe un par un
-struct ResultatSortieVue: View {
-    let qui: String; let r: ResultatSortie; let lieu: Int; let fin: () -> Void
-    @State private var vu = 0
-    var body: some View {
-        VStack(spacing: 14) {
-            ZStack(alignment: .bottom) {
-                Image("ville_plan").resizable().scaledToFill().frame(height: 260).clipped()
-                    .overlay(LinearGradient(colors: [.black.opacity(0.2), .black.opacity(0.85)], startPoint: .top, endPoint: .bottom))
-                    .clipShape(RoundedRectangle(cornerRadius: 16))
-                Neige(intensite: 0.4, vent: 0.3).frame(height: 260).clipShape(RoundedRectangle(cornerRadius: 16)).allowsHitTesting(false)
-                Image("v_\(qui)_\(r.blesse ? "triste" : "content")").resizable().scaledToFit().frame(height: 210)
-                    .offset(x: vu > 0 ? 0 : -180).opacity(vu > 0 ? 1 : 0)
-            }
-            Text(T("lieu.\(LIEUX[lieu].id)")).font(.system(size: 13, weight: .semibold)).opacity(0.7)
-            HStack(spacing: 18) {
-                butin("res_vivres", r.v, T("res.vivres"), 1); butin("res_bois", r.b, T("res.bois"), 2); butin("res_metal", r.p, T("res.metal"), 3)
-            }
-            Text(T("ville.retour", T("gens.\(qui).nom"), "+\(r.v) \(T("res.vivres")), +\(r.b) \(T("res.bois")), +\(r.p) \(T("res.metal"))"))
-                .font(.system(size: 15, weight: .semibold)).multilineTextAlignment(.center)
-            if r.blesse { Text(T("ville.blesse", T("gens.\(qui).nom"))).foregroundStyle(Color(red: 1, green: 0.55, blue: 0.45)) }
-            if LIEUX[lieu].soin > 0 { Text(T("lieu.pharmacie.soin")).font(.system(size: 14)).opacity(0.85) }
-            BoutonPrincipal(titre: T("suite"), icone: "house.fill") { fin() }.accessibilityIdentifier("bouton_retour_ville")
-        }
-        .foregroundStyle(.white)
-        .task {
-            let lent = !UserDefaults.standard.bool(forKey: "animationsRapides")
-            for k in 1...4 {
-                withAnimation(.spring(response: 0.5, dampingFraction: 0.7)) { vu = k }
-                if k > 1 { Sons.shared.effet("sfx_tap") }
-                try? await Task.sleep(for: .milliseconds(lent ? 450 : 120))
-            }
-        }
-    }
-    func butin(_ i: String, _ n: Int, _ nom: String, _ k: Int) -> some View {
-        VStack(spacing: 4) {
-            Image(i).resizable().scaledToFit().frame(width: 40, height: 40)
-            Text("+\(n)").font(.system(size: 18, weight: .bold)).foregroundStyle(n > 0 ? Color(red: 1, green: 0.8, blue: 0.45) : .white.opacity(0.4))
-        }
-        .scaleEffect(vu >= k + 1 ? 1 : 0.3).opacity(vu >= k + 1 ? 1 : 0)
-        .accessibilityElement(children: .ignore).accessibilityLabel("+\(n) \(nom)")
-    }
 }
 
 struct Coeurs: View {

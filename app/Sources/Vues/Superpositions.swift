@@ -78,6 +78,19 @@ struct Matin: View {
                 Label(d == 1 ? T("menace.\(m.t).demain") : T("menace.\(m.t).dans", d), systemImage: m.t == "tempete" ? "cloud.snow.fill" : "exclamationmark.triangle.fill")
                     .font(.system(size: 15, weight: .semibold)).foregroundStyle(Color(red: 1, green: 0.7, blue: 0.45))
             }
+            if let d = jeu.demandeDuMatin {
+                HStack(spacing: 10) {
+                    Image("v_\(d.qui)_debout").resizable().scaledToFit().frame(height: 80)
+                    VStack(alignment: .leading, spacing: 3) {
+                        Label(T("dem.nouvelle"), systemImage: "envelope.fill").font(.system(size: 12, weight: .bold)).foregroundStyle(Color(red: 0.6, green: 0.75, blue: 1))
+                        Text(Demandes.texte(d, jour: jeu.s.jour)).font(.system(size: 15, weight: .semibold)).fixedSize(horizontal: false, vertical: true)
+                        Text(T("dem.recompense", Demandes.cadeau(CADEAUX[d.qui] ?? Cadeau()))).font(.system(size: 12)).opacity(0.8).fixedSize(horizontal: false, vertical: true)
+                    }
+                    Spacer(minLength: 0)
+                }
+                .padding(10).background(RoundedRectangle(cornerRadius: 12).fill(Color(red: 0.1, green: 0.14, blue: 0.24)))
+                .accessibilityIdentifier("demande_matin")
+            }
             if jeu.s.aObjet("pieges") { Label(T("matin.pieges"), systemImage: "bird.fill").font(.system(size: 14)).opacity(0.85) }
             BoutonPrincipal(titre: T("matin.go"), icone: "sun.horizon.fill") { jeu.apresMatin() }.accessibilityIdentifier("bouton_matin")
         }
@@ -182,6 +195,20 @@ struct BilanVue: View {
                         }
                     }
                 }
+                VStack(alignment: .leading, spacing: 5) {
+                    ForEach(Array((b.duos ?? []).enumerated()), id: \.offset) { _, d in
+                        Label(T("bilan.duo", T("gens.\(d[0]).nom"), T("gens.\(d[1]).nom")), systemImage: "heart.fill").foregroundStyle(Color(red: 0.6, green: 0.9, blue: 0.55))
+                    }
+                    ForEach(Array((b.brouilles ?? []).enumerated()), id: \.offset) { _, d in
+                        Label(T("bilan.brouille", T("gens.\(d[0]).nom"), T("gens.\(d[1]).nom")), systemImage: "bolt.fill").foregroundStyle(Color(red: 1, green: 0.6, blue: 0.5))
+                    }
+                    ForEach(Array((b.demandes ?? []).enumerated()), id: \.offset) { _, d in
+                        if d.tenue { Label(T("bilan.demande.tenue", T("gens.\(d.qui).nom"), Demandes.cadeau(d.cadeau ?? Cadeau())), systemImage: "gift.fill").foregroundStyle(Color(red: 1, green: 0.82, blue: 0.5)) }
+                        else { Label(T("bilan.demande.ratee", T("gens.\(d.qui).nom")), systemImage: "envelope.badge.fill").foregroundStyle(Color(red: 1, green: 0.6, blue: 0.5)) }
+                    }
+                    if let c = b.cadeau { Label(T("bilan.visiteur", Demandes.cadeau(Cadeau(b: c.b, v: c.v, p: c.p))), systemImage: "figure.walk.departure").foregroundStyle(Color(red: 1, green: 0.82, blue: 0.5)) }
+                }
+                .font(.system(size: 13, weight: .semibold)).frame(maxWidth: .infinity, alignment: .leading)
                 BoutonPrincipal(titre: jeu.s.finie ? T("fin.voir") : T("bilan.suivant"), icone: "sunrise.fill") { jeu.apresBilan() }
                     .accessibilityIdentifier("bouton_bilan")
             }

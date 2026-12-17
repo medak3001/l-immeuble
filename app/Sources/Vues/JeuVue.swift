@@ -9,12 +9,13 @@ struct JeuVue: View {
     @State private var feuille: Feuille?
     @State private var voisinChoisi: String?
     @State private var aConfirmer: Int?
+    @State private var fiche: IdVoisin?
 
     enum Feuille: String, Identifiable { case ville, atelier, reconforter; var id: String { rawValue } }
 
     var moment: Moment {
         if jeu.s.tempete { return .tempete }
-        return jeu.phase == .soir || jeu.phase == .bilan ? .soir : .jour
+        return jeu.phase == .soir || jeu.phase == .bilan || jeu.phase == .nuit ? .soir : .jour
     }
 
     var body: some View {
@@ -22,6 +23,7 @@ struct JeuVue: View {
             Fond(moment: moment)
             VStack(spacing: 0) {
                 BarreHaut(accueil: accueil)
+                PuceDemande { fiche = IdVoisin(id: $0) }
                 ScrollViewReader { lecteur in
                     ScrollView(.vertical, showsIndicators: false) {
                         ImmeubleVue(moment: moment, selection: selection,
@@ -33,11 +35,14 @@ struct JeuVue: View {
                         Color.clear.frame(height: 8)
                     }
                 }
-                Panneau(selection: $selection, feuille: $feuille, aConfirmer: $aConfirmer, voisinChoisi: $voisinChoisi)
+                Panneau(selection: $selection, feuille: $feuille, aConfirmer: $aConfirmer, voisinChoisi: $voisinChoisi, ouvrirFiche: { fiche = IdVoisin(id: $0) })
             }
             if let p = aConfirmer { ConfirmerDemontage(piece: p) { ok in if ok { jeu.demonter(p) }; aConfirmer = nil } }
             Superpositions()
+            if jeu.phase == .nuit { NuitVue().transition(.opacity) }
         }
+        .animation(.easeInOut(duration: 0.4), value: jeu.x.demande)
+        .sheet(item: $fiche) { FicheVoisin(id: $0.id) }
         .sheet(item: $feuille) { f in
             switch f {
             case .ville: VilleVue()
@@ -48,8 +53,8 @@ struct JeuVue: View {
         .onChange(of: jeu.phase) { _, ph in
             if ph == .soir && jeu.s.a("lila") && jeu.s.jour % 3 == 0 { Sons.shared.violoncelle(jeu.s.jour) }
             if ph == .matin { Sons.shared.effet("sfx_matin", volume: 0.5) }
-            Sons.shared.ambiance(vide: Double(jeu.s.demonte.reduce(0, +)) / 36, feux: jeu.s.feux.count, tempete: jeu.s.tempete, soir: jeu.phase == .soir) }
-        .onAppear { Sons.shared.ambiance(vide: Double(jeu.s.demonte.reduce(0, +)) / 36, feux: jeu.s.feux.count, tempete: jeu.s.tempete, soir: jeu.phase == .soir) }
+            Sons.shared.ambiance(vide: Double(jeu.s.demonte.reduce(0, +)) / 36, feux: jeu.s.feux.count, tempete: jeu.s.tempete, soir: jeu.phase == .soir || jeu.phase == .nuit) }
+        .onAppear { if jeu.x.expedition != nil { feuille = .ville }; Sons.shared.ambiance(vide: Double(jeu.s.demonte.reduce(0, +)) / 36, feux: jeu.s.feux.count, tempete: jeu.s.tempete, soir: jeu.phase == .soir || jeu.phase == .nuit) }
     }
 
     private func toucherPiece(_ p: Int) {
@@ -65,7 +70,11 @@ struct JeuVue: View {
         }
     }
     private func toucherVoisin(_ id: String) {
+        // le jour, toucher un voisin choisit sa pièce (sa fiche s'ouvre depuis le panneau)
+        if jeu.phase == .journee { if let p = jeu.s.gens.first(where: { $0.id == id })?.piece { toucherPiece(p) }; return }
         guard jeu.phase == .soir else { return }
+        // un voisin est déjà choisi et on touche quelqu'un d'autre : on l'installe dans la pièce de celui-ci
+        if let v = voisinChoisi, v != id, let cible = jeu.s.gens.first(where: { $0.id == id })?.piece { toucherPiece(cible); return }
         voisinChoisi = voisinChoisi == id ? nil : id
     }
 }

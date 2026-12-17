@@ -23,7 +23,7 @@ final class PartieTests: XCTestCase {
     /// joue jusqu'à la fin ; `couper` : jour auquel on tue l'appli en plein soir pour vérifier la reprise
     func jouer(graine: Int, mode: String, couper: Int? = nil, langue: String = "fr") {
         let app = XCUIApplication()
-        app.launchArguments = ["-sansGuide", "-reset", "-graine", "\(graine)", "-mode", mode, "-pasPremiere", "-enJeu", "-langueJeu", langue, "-toutDebloque"]
+        app.launchArguments = ["-nuitRapide", "-nuitAuto", "-sansGuide", "-reset", "-graine", "\(graine)", "-mode", mode, "-pasPremiere", "-enJeu", "-langueJeu", langue, "-toutDebloque"]
         app.launch()
         var coupe = false
         for tour in 0..<700 {
@@ -45,6 +45,21 @@ final class PartieTests: XCTestCase {
                         }
                     }
                 }
+                // un jour sur trois : une expédition en ville (on fouille un pas de plus, puis on rentre)
+                if j % 3 == 0, toucher(app, "action_sortir", 0.8) {
+                    var parti = false
+                    for q in ["sofia", "karim", "pablo", "marius", "bako", "odile"] where toucher(app, "sortie_\(q)", 0.5) {
+                        for l in [5, 1, 0, 2, 4, 3] where toucher(app, "lieu_\(l)", 1.2) { parti = true; break }
+                        break
+                    }
+                    if parti {
+                        XCTAssertTrue(app.buttons["exp_rentrer"].waitForExistence(timeout: 5), "l'expédition ne s'ouvre pas")
+                        if j % 2 == 0 { _ = toucher(app, "exp_pousser", 1.0) }
+                        if j == 9 { cap("\(mode)_\(graine)_expedition") }
+                        XCTAssertTrue(app.buttons["exp_rentrer"].waitForExistence(timeout: 5)); _ = toucher(app, "exp_rentrer", 0.8)
+                        XCTAssertTrue(app.buttons["bouton_retour_ville"].waitForExistence(timeout: 5), "pas d'écran de retour"); _ = toucher(app, "bouton_retour_ville", 1.0)
+                    } else { _ = toucher(app, "fermer_feuille", 0.8) }
+                }
                 if tour % 9 == 0 { cap("\(mode)_\(graine)_jour_\(j)") }
                 _ = toucher(app, "bouton_soir", 0.8); continue
             }
@@ -55,7 +70,7 @@ final class PartieTests: XCTestCase {
                     cap("\(mode)_\(graine)_avant_coupure")
                     let j = jour(app)
                     app.terminate(); coupe = true; sleep(2)
-                    app.launchArguments = ["-sansGuide", "-enJeu", "-toutDebloque"]; app.launch()
+                    app.launchArguments = ["-nuitRapide", "-nuitAuto", "-sansGuide", "-enJeu", "-toutDebloque"]; app.launch()
                     XCTAssertTrue(app.staticTexts["jour"].waitForExistence(timeout: 8), "la partie ne reprend pas")
                     XCTAssertEqual(jour(app), j, "reprise au mauvais jour")
                     cap("\(mode)_\(graine)_apres_coupure")

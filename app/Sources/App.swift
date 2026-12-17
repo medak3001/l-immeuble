@@ -14,7 +14,7 @@ struct Racine: View {
 
     static func demarrage() -> Jeu? {
         let a = ProcessInfo.processInfo.arguments
-        if a.contains("-reset") { Jeu.effacer(); UserDefaults.standard.removeObject(forKey: "unHiverJoue"); for g in ["journee", "soir"] { UserDefaults.standard.removeObject(forKey: "guide_\(g)") } }
+        if a.contains("-reset") { Jeu.effacer(); Carnet.effacer(); UserDefaults.standard.removeObject(forKey: "unHiverJoue"); for g in ["journee", "soir"] { UserDefaults.standard.removeObject(forKey: "guide_\(g)") } }
         if let i = a.firstIndex(of: "-graine"), i + 1 < a.count, let g = Int32(a[i + 1]) {
             let m = a.firstIndex(of: "-mode").flatMap { Mode(rawValue: a[$0 + 1]) } ?? .normal
             return Jeu.nouvelle(mode: m, premiere: !a.contains("-pasPremiere"), graine: g)
@@ -27,8 +27,8 @@ struct Racine: View {
             if enJeu, let j = jeu {
                 JeuVue(accueil: { j.enregistrer(); enJeu = false }).environment(j)
             } else {
-                AccueilVue(partie: jeu, continuer: { enJeu = true }, nouvelHiver: { m in
-                    jeu = Jeu.nouvelle(mode: m, premiere: !UserDefaults.standard.bool(forKey: "unHiverJoue")); enJeu = true
+                AccueilVue(partie: jeu, continuer: { enJeu = true }, nouvelHiver: { m, atout, defi in
+                    jeu = Jeu.nouvelle(mode: m, premiere: !UserDefaults.standard.bool(forKey: "unHiverJoue"), graine: defi.map(Carnet.graineDuJour), atout: atout, defi: defi); enJeu = true
                 })
             }
         }

@@ -12,7 +12,10 @@ public func ami(_ id: String) -> String? { AMIS.first { $0.0 == id || $0.1 == id
 public func brouille(_ id: String) -> String? { BROUILLES.first { $0.0 == id || $0.1 == id }.map { $0.0 == id ? $0.1 : $0.0 } }
 
 /// ce qu'un voisin offre quand on tient sa demande (b bois, v vivres, p métal, c cœur pour tous)
-public struct Cadeau: Codable, Sendable, Equatable { public var b = 0, v = 0, p = 0, c = 0 }
+public struct Cadeau: Codable, Sendable, Equatable {
+    public var b = 0, v = 0, p = 0, c = 0
+    public init(b: Int = 0, v: Int = 0, p: Int = 0, c: Int = 0) { self.b = b; self.v = v; self.p = p; self.c = c }
+}
 public let CADEAUX: [String: Cadeau] = [
     "odile": Cadeau(v: 3), "gaston": Cadeau(b: 3), "marius": Cadeau(b: 5), "ines": Cadeau(c: 1), "bako": Cadeau(v: 5), "lila": Cadeau(c: 1),
     "fournier": Cadeau(p: 3), "sofia": Cadeau(v: 4), "karim": Cadeau(b: 4), "victor": Cadeau(b: 2, p: 2), "petrov": Cadeau(b: 2, v: 2), "pablo": Cadeau(p: 3)]
@@ -122,7 +125,7 @@ public func peutPartir(_ s: Partie, _ x: Extra, _ id: String, _ l: Int) -> Bool 
 func fouiller(_ s: inout Partie, _ x: inout Extra) -> Trouvaille {
     guard var e = x.expedition else { return Trouvaille() }
     let L = LIEUX[e.lieu], k = e.pas
-    let part = [1.0, 0.5, 0.7, 0.9, 1.3][min(k, 4)]
+    let part = [1.0, 0.4, 0.5, 0.7, 1.0][min(k, 4)]
     func q(_ ab: (Int, Int)) -> Int { ab.1 <= 0 ? 0 : Int((Double(x.r.entre(ab)) * part).rounded(.up)) }
     var t = Trouvaille(v: q(L.v), b: q(L.b), p: q(L.p))
     if k == 0 {

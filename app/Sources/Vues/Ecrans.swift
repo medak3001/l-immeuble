@@ -5,8 +5,10 @@ import MoteurImmeuble
 struct AccueilVue: View {
     var partie: Jeu?
     var continuer: () -> Void
-    var nouvelHiver: (Mode) -> Void
+    var nouvelHiver: (Mode, String?, String?) -> Void      // mode, atout, défi du jour (clé de date)
     @State private var reglages = false
+    @State private var carnet = false
+    @State private var defi = false
     @State private var choisirMode = false
     @State private var apparu = false
 
@@ -29,29 +31,39 @@ struct AccueilVue: View {
                     }
                     BoutonAction(titre: T("accueil.nouveau"), icone: "snowflake", actif: true) { choisirMode = true }
                         .accessibilityIdentifier("bouton_nouveau")
-                    BoutonAction(titre: T("accueil.reglages"), icone: "gearshape.fill", actif: true) { reglages = true }
-                        .accessibilityIdentifier("bouton_reglages")
+                    BoutonAction(titre: T("accueil.defi"), icone: "calendar.badge.clock", actif: true) { defi = true }
+                        .accessibilityIdentifier("bouton_defi")
+                    HStack(spacing: 10) {
+                        BoutonAction(titre: T("accueil.carnet"), icone: "book.closed.fill", actif: true) { carnet = true }
+                            .accessibilityIdentifier("bouton_carnet")
+                        BoutonAction(titre: T("accueil.reglages"), icone: "gearshape.fill", actif: true) { reglages = true }
+                            .accessibilityIdentifier("bouton_reglages")
+                    }
                 }
                 .frame(maxWidth: 420)
             }
             .padding(.horizontal, 24).padding(.top, 40).padding(.bottom, 30)
-            if choisirMode { ChoixMode(choisir: { m in choisirMode = false; nouvelHiver(m) }, annuler: { choisirMode = false }) }
+            if choisirMode { ChoixMode(choisir: { m, a in choisirMode = false; nouvelHiver(m, a, nil) }, annuler: { choisirMode = false }) }
+            if defi { DefiDuJour(lancer: { defi = false; nouvelHiver(Boutique.shared.debloque || Jeu.testsDebloques ? .normal : .doux, nil, Carnet.cleDuJour()) }, annuler: { defi = false }) }
         }
         .sheet(isPresented: $reglages) { ReglagesVue() }
+        .sheet(isPresented: $carnet) { CarnetVue() }
         .onAppear { apparu = true; Sons.shared.boucle("amb_vent", volume: 0.3) }
     }
 }
 
 struct ChoixMode: View {
-    let choisir: (Mode) -> Void
+    let choisir: (Mode, String?) -> Void
     let annuler: () -> Void
+    @State private var atout: String?
+    private let dispo = Carnet.charger().atouts
     private var premier: Bool { !UserDefaults.standard.bool(forKey: "unHiverJoue") }
     var body: some View {
         Carte(voile: 0.6) {
             Titre(t: T("mode.titre"))
             ForEach(Mode.allCases, id: \.self) { m in
                 let ok = m == .doux || Boutique.shared.debloque || Jeu.testsDebloques
-                Button { choisir(m) } label: {
+                Button { choisir(m, atout) } label: {
                     VStack(alignment: .leading, spacing: 3) {
                         HStack { Text(T("mode.\(m.rawValue)")).font(.system(size: 17, weight: .bold)); if m == .doux && premier { Text(T("mode.conseille")).font(.system(size: 12, weight: .semibold)).foregroundStyle(.orange) }; Spacer(); if !ok { Image(systemName: "lock.fill") } }
                         Text(T("mode.\(m.rawValue).aide")).font(.system(size: 13)).opacity(0.8)
@@ -62,6 +74,38 @@ struct ChoixMode: View {
                 .buttonStyle(.plain).disabled(!ok).opacity(ok ? 1 : 0.5)
                 .accessibilityIdentifier("mode_\(m.rawValue)")
             }
+            if !dispo.isEmpty {
+                Text(T("atout.titre")).font(.system(size: 13, weight: .semibold)).opacity(0.8)
+                ScrollView(.horizontal, showsIndicators: false) {
+                    HStack(spacing: 8) {
+                        ForEach(dispo, id: \.self) { a in
+                            Button { atout = atout == a ? nil : a } label: {
+                                Text(T("atout.\(a)")).font(.system(size: 13, weight: .semibold)).padding(.horizontal, 12).frame(minHeight: 38)
+                                    .background(Capsule().fill(atout == a ? Color(red: 0.85, green: 0.5, blue: 0.2) : .white.opacity(0.08)))
+                                    .overlay(Capsule().stroke(.white.opacity(0.3)))
+                            }.buttonStyle(.plain).accessibilityIdentifier("atout_\(a)")
+                        }
+                    }
+                }
+            }
+            Button(T("annuler"), action: annuler).frame(minHeight: 44).opacity(0.8)
+        }
+    }
+}
+
+/// le défi du jour : le même hiver pour tout le monde aujourd'hui (même tirage), à battre
+struct DefiDuJour: View {
+    let lancer: () -> Void
+    let annuler: () -> Void
+    var body: some View {
+        let c = Carnet.charger(), cle = Carnet.cleDuJour()
+        Carte(voile: 0.6) {
+            Image(systemName: "calendar.badge.clock").font(.system(size: 30)).foregroundStyle(Color(red: 1, green: 0.7, blue: 0.35))
+            Titre(t: T("defi.titre"))
+            Text(T("defi.texte")).font(.system(size: 15)).multilineTextAlignment(.center)
+            if let s = c.defis[cle] { Label(T("defi.score", s), systemImage: "trophy.fill").font(.system(size: 15, weight: .bold)).foregroundStyle(Color(red: 1, green: 0.82, blue: 0.5)) }
+            if c.serie > 0 { Label(T("defi.serie", c.serie), systemImage: "flame.fill").font(.system(size: 14, weight: .semibold)).foregroundStyle(.orange) }
+            BoutonPrincipal(titre: T(c.defis[cle] == nil ? "defi.go" : "defi.encore"), icone: "snowflake", action: lancer).accessibilityIdentifier("defi_go")
             Button(T("annuler"), action: annuler).frame(minHeight: 44).opacity(0.8)
         }
     }
@@ -80,6 +124,7 @@ struct FinVue: View {
                     Image("fin_\(f.rawValue)").resizable().scaledToFit().clipShape(RoundedRectangle(cornerRadius: 14)).frame(maxHeight: 240)
                     Titre(t: T("fin.\(f.rawValue).titre"))
                     Text(T("fin.\(f.rawValue).texte")).font(.system(size: 16)).multilineTextAlignment(.center)
+                    if let g = jeu.gains { ScoreFin(g: g) }
                     Text(T("fin.restes")).font(.system(size: 15, weight: .semibold)).opacity(0.8)
                     LazyVGrid(columns: Array(repeating: GridItem(.flexible()), count: 4), spacing: 8) {
                         ForEach(jeu.s.gens, id: \.id) { g in
@@ -101,7 +146,7 @@ struct FinVue: View {
                 .foregroundStyle(.white).padding(22).frame(maxWidth: 560)
             }
         }
-        .task { if partage == nil { partage = ImagePartage.creer(jeu: jeu) } }
+        .task { if jeu.gains == nil { jeu.inscrireAuCarnet(); if jeu.gains == nil { jeu.gains = GainsCarnet(score: score(jeu.s, jeu.x), etoiles: etoiles(jeu.s), flocons: 0, record: false, finNouvelle: false, atouts: []) } }; if partage == nil { partage = ImagePartage.creer(jeu: jeu) } }
     }
 }
 
@@ -156,6 +201,7 @@ struct ReglagesVue: View {
     @AppStorage("langueJeu") private var langue = Langue.courante.rawValue
     @AppStorage("sonsCoupes") private var sonsCoupes = false
     @AppStorage("animationsRapides") private var rapides = false
+    @AppStorage("sansChrono") private var sansChrono = false
     @State private var boutique = Boutique.shared
     var body: some View {
         NavigationStack {
@@ -164,6 +210,7 @@ struct ReglagesVue: View {
                     .accessibilityIdentifier("reglage_langue")
                 Toggle(T("reglages.sons"), isOn: Binding(get: { !sonsCoupes }, set: { sonsCoupes = !$0; if sonsCoupes { Sons.shared.toutCouper() } }))
                 Toggle(T("reglages.vitesse"), isOn: $rapides)
+                Toggle(T("reglages.chrono"), isOn: $sansChrono)
                 Section {
                     if boutique.debloque { Label(T("achat.fait"), systemImage: "checkmark.seal.fill") }
                     else { Button(T("achat.bouton") + (boutique.prix.map { " · \($0)" } ?? "")) { Task { await boutique.acheter() } } }
@@ -174,4 +221,118 @@ struct ReglagesVue: View {
             .toolbar { ToolbarItem(placement: .confirmationAction) { Button("OK") { fermer() } } }
         }
     }
+}
+
+
+/// le score de l'hiver : étoiles qui tombent une à une, flocons gagnés, ce qui vient de se débloquer
+struct ScoreFin: View {
+    let g: GainsCarnet
+    @State private var vu = 0
+    var body: some View {
+        VStack(spacing: 8) {
+            HStack(spacing: 10) {
+                ForEach(0..<3, id: \.self) { i in
+                    Image(systemName: i < g.etoiles ? "star.fill" : "star").font(.system(size: 34))
+                        .foregroundStyle(i < g.etoiles ? Color(red: 1, green: 0.82, blue: 0.3) : .white.opacity(0.25))
+                        .scaleEffect(vu > i ? 1 : 0.1).opacity(vu > i ? 1 : 0).shadow(color: i < g.etoiles ? .orange : .clear, radius: 8)
+                }
+            }
+            Text(T("fin.score", g.score)).font(.system(size: 26, weight: .heavy, design: .rounded)).monospacedDigit().accessibilityIdentifier("fin_score")
+            if g.record { Label(T("fin.record"), systemImage: "trophy.fill").font(.system(size: 14, weight: .bold)).foregroundStyle(Color(red: 1, green: 0.82, blue: 0.5)) }
+            if g.flocons > 0 { Label(T("fin.flocons", g.flocons), systemImage: "snowflake").font(.system(size: 15, weight: .semibold)).foregroundStyle(Color(red: 0.7, green: 0.85, blue: 1)) }
+            if g.finNouvelle { Label(T("fin.nouvelle"), systemImage: "sparkles").font(.system(size: 13, weight: .semibold)) }
+            ForEach(g.atouts, id: \.self) { a in
+                Label(T("fin.atout", T("atout.\(a)")), systemImage: "lock.open.fill").font(.system(size: 14, weight: .bold)).foregroundStyle(.green)
+            }
+        }
+        .padding(12).frame(maxWidth: .infinity).background(RoundedRectangle(cornerRadius: 14).fill(.white.opacity(0.07)))
+        .task {
+            for i in 1...3 {
+                try? await Task.sleep(for: .milliseconds(450))
+                withAnimation(.spring(response: 0.4, dampingFraction: 0.5)) { vu = i }
+                if i <= g.etoiles { Sons.shared.effet("sfx_etoile", volume: 0.7) }
+            }
+        }
+    }
+}
+
+/// le carnet : ce qui reste d'un hiver à l'autre
+struct CarnetVue: View {
+    @Environment(\.dismiss) private var fermer
+    private let c = Carnet.charger()
+    var body: some View {
+        ZStack {
+            Color(red: 0.07, green: 0.07, blue: 0.09).ignoresSafeArea()
+            ScrollView {
+                VStack(alignment: .leading, spacing: 16) {
+                    HStack { Titre(t: T("carnet.titre")); Spacer(); Button { fermer() } label: { Image(systemName: "xmark.circle.fill").font(.title2) }.frame(minWidth: 44, minHeight: 44).accessibilityIdentifier("fermer_feuille") }
+                    // flocons et prochain atout
+                    VStack(alignment: .leading, spacing: 6) {
+                        Label(T("carnet.flocons", c.flocons), systemImage: "snowflake").font(.system(size: 18, weight: .bold)).foregroundStyle(Color(red: 0.7, green: 0.85, blue: 1))
+                        Text(T("carnet.flocons.aide")).font(.system(size: 12)).opacity(0.7)
+                        if let p = c.prochain {
+                            ProgressView(value: Double(c.flocons), total: Double(p.1)).tint(Color(red: 0.7, green: 0.85, blue: 1))
+                            Text(T("carnet.prochain", T("atout.\(p.0)"), p.1 - c.flocons)).font(.system(size: 13, weight: .semibold))
+                        }
+                        ForEach(Carnet.seuils, id: \.0) { a in
+                            let ok = c.flocons >= a.1
+                            Label("\(T("atout.\(a.0)")) · \(a.1)", systemImage: ok ? "lock.open.fill" : "lock.fill").font(.system(size: 13)).foregroundStyle(ok ? .green : .white.opacity(0.45))
+                        }
+                    }.bloc()
+                    // records
+                    VStack(alignment: .leading, spacing: 6) {
+                        Text(T("carnet.records", c.hivers)).font(.system(size: 15, weight: .bold))
+                        ForEach(Mode.allCases, id: \.self) { m in
+                            HStack {
+                                Text(T("mode.\(m.rawValue)")).font(.system(size: 14, weight: .semibold)).frame(width: 110, alignment: .leading)
+                                ForEach(0..<3, id: \.self) { i in Image(systemName: i < (c.etoiles[m.rawValue] ?? 0) ? "star.fill" : "star").font(.system(size: 13)).foregroundStyle(Color(red: 1, green: 0.82, blue: 0.3)) }
+                                Spacer()
+                                Text(c.meilleur[m.rawValue].map { "\($0)" } ?? "—").font(.system(size: 15, weight: .bold, design: .rounded)).monospacedDigit()
+                            }
+                        }
+                        if c.serie > 0 { Label(T("defi.serie", c.serie), systemImage: "flame.fill").font(.system(size: 13, weight: .semibold)).foregroundStyle(.orange) }
+                    }.bloc()
+                    // fins
+                    VStack(alignment: .leading, spacing: 6) {
+                        Text(T("carnet.fins", c.fins.count, 5)).font(.system(size: 15, weight: .bold))
+                        ForEach(["printemps", "carcasse", "fidele", "murs", "vide"], id: \.self) { f in
+                            let vu = c.fins.contains(f)
+                            Label(vu ? T("fin.\(f).titre") : "? ? ?", systemImage: vu ? "checkmark.seal.fill" : "questionmark.circle").font(.system(size: 14)).foregroundStyle(vu ? .white : .white.opacity(0.4))
+                        }
+                    }.bloc()
+                    // souvenirs des voisins
+                    VStack(alignment: .leading, spacing: 6) {
+                        Text(T("carnet.souvenirs", c.souvenirs.count, 12)).font(.system(size: 15, weight: .bold))
+                        Text(T("carnet.souvenirs.aide")).font(.system(size: 12)).opacity(0.7)
+                        LazyVGrid(columns: Array(repeating: GridItem(.flexible()), count: 6), spacing: 6) {
+                            ForEach(GENS.map(\.id), id: \.self) { id in
+                                let ok = c.souvenirs.contains(id)
+                                Image("v_\(id)_content").resizable().scaledToFit().frame(height: 56).saturation(ok ? 1 : 0).opacity(ok ? 1 : 0.25)
+                                    .accessibilityLabel(T("gens.\(id).nom"))
+                            }
+                        }
+                    }.bloc()
+                    // objets trouvés en ville
+                    VStack(alignment: .leading, spacing: 6) {
+                        Text(T("carnet.curios", c.curios.count, 12)).font(.system(size: 15, weight: .bold))
+                        ForEach(LIEUX, id: \.id) { L in
+                            HStack {
+                                Text(T("lieu.\(L.id)")).font(.system(size: 13, weight: .semibold)).frame(width: 110, alignment: .leading)
+                                ForEach(0..<2, id: \.self) { k in
+                                    let z = "curio_\(L.id)_\(k)", ok = c.curios.contains(z)
+                                    Text(ok ? T("tresor.\(z)") : "?").font(.system(size: 12)).padding(.horizontal, 8).padding(.vertical, 4)
+                                        .background(Capsule().fill(ok ? Color(red: 0.32, green: 0.24, blue: 0.08) : .white.opacity(0.06))).lineLimit(1).minimumScaleFactor(0.7)
+                                }
+                                Spacer(minLength: 0)
+                            }
+                        }
+                    }.bloc()
+                }
+                .foregroundStyle(.white).padding(18)
+            }
+        }
+    }
+}
+private extension View {
+    func bloc() -> some View { self.padding(12).frame(maxWidth: .infinity, alignment: .leading).background(RoundedRectangle(cornerRadius: 14).fill(.white.opacity(0.06))) }
 }
