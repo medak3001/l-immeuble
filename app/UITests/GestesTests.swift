@@ -14,7 +14,7 @@ final class GestesTests: XCTestCase {
     }
     func lancer(_ extra: [String] = []) -> XCUIApplication {
         let app = XCUIApplication()
-        app.launchArguments = ["-sansGuide", "-sansChrono", "-reset", "-graine", "2026", "-mode", "normal", "-pasPremiere", "-enJeu", "-langueJeu", "fr", "-toutDebloque"] + extra
+        app.launchArguments = ["-sansCine", "-sansGuide", "-sansChrono", "-reset", "-graine", "2026", "-mode", "normal", "-pasPremiere", "-enJeu", "-langueJeu", "fr", "-toutDebloque"] + extra
         app.launch(); sleep(3); t(app, "bouton_commencer"); t(app, "bouton_matin"); sleep(1); return app
     }
     func bois(_ app: XCUIApplication) -> Int { Int(app.descendants(matching: .any).matching(NSPredicate(format: "label BEGINSWITH 'Bois '")).firstMatch.label.components(separatedBy: " ").last ?? "") ?? -1 }
@@ -82,14 +82,11 @@ final class GestesTests: XCTestCase {
     }
     /// l'expédition au doigt : dégager le chemin, ouvrir les caisses, fouiller plus loin, rouvrir des caisses
     func testExpeditionAuDoigt() {
-        let app = lancer()
+        let app = lancer(["-chemin", "0"])
         t(app, "action_sortir"); t(app, "sortie_sofia"); XCTAssertTrue(t(app, "lieu_0", 1.5), "lieu")
         XCTAssertTrue(el(app, "branche_0").waitForExistence(timeout: 4), "pas de chemin à dégager"); cap("e_chemin_debut")
         tirer(el(app, "branche_1"), dx: 150, dy: 0); usleep(300_000); tirer(el(app, "branche_0"), dx: -150, dy: 0); usleep(300_000); cap("e_chemin_milieu")
-        let z = el(app, "chemin_neige")
-        for (x, y) in [(0.24, 0.8), (0.52, 0.86), (0.78, 0.8), (0.5, 0.64)] {
-            z.coordinate(withNormalizedOffset: CGVector(dx: x - 0.08, dy: y)).press(forDuration: 0.05, thenDragTo: z.coordinate(withNormalizedOffset: CGVector(dx: x + 0.08, dy: y)))
-        }
+        balayer(app, [(0.24, 0.8), (0.52, 0.86), (0.78, 0.8), (0.5, 0.64)])
         XCTAssertTrue(el(app, "caisse_0").waitForExistence(timeout: 5), "pas de caisses à ouvrir"); sleep(1); cap("e_caisses_fermees")
         XCTAssertFalse(app.buttons["exp_pousser"].exists, "on ne doit pas pouvoir avancer avant d'avoir fouillé")
         for k in 0..<3 { el(app, "caisse_\(k)").tap(); usleep(450_000); if k == 1 { cap("e_caisses_milieu") } }
@@ -97,5 +94,58 @@ final class GestesTests: XCTestCase {
         app.buttons["exp_pousser"].tap(); sleep(3)
         if el(app, "caisse_0").exists { for k in 0..<3 { el(app, "caisse_\(k)").tap(); usleep(450_000) }; sleep(1); cap("e_pas2") }
         XCTAssertTrue(t(app, "exp_rentrer", 2), "rentrer"); XCTAssertTrue(t(app, "bouton_retour_ville"), "retour")
+    }
+    func balayer(_ app: XCUIApplication, _ pts: [(Double, Double)]) {
+        let z = el(app, "chemin_neige")
+        for (x, y) in pts { z.coordinate(withNormalizedOffset: CGVector(dx: x - 0.08, dy: y)).press(forDuration: 0.05, thenDragTo: z.coordinate(withNormalizedOffset: CGVector(dx: x + 0.08, dy: y))) }
+    }
+    /// les deux autres chemins : la grille gelée (glace à casser) et la barricade (caisses à écarter)
+    func testCheminGrille() {
+        let app = lancer(["-chemin", "1"])
+        t(app, "action_sortir"); t(app, "sortie_sofia"); XCTAssertTrue(t(app, "lieu_1", 1.5), "lieu")
+        XCTAssertTrue(el(app, "glace_0").waitForExistence(timeout: 4), "pas de glace à casser"); cap("c1_debut")
+        for k in 0..<3 { for i in 0..<3 { el(app, "glace_\(k)").tap(); usleep(220_000); if k == 0 && i == 1 { cap("c1_coup") } } }
+        cap("c1_milieu"); balayer(app, [(0.3, 0.84), (0.7, 0.84)])
+        XCTAssertTrue(el(app, "caisse_0").waitForExistence(timeout: 5), "le chemin de la grille ne se termine pas")
+    }
+    func testCheminBarricade() {
+        let app = lancer(["-chemin", "2"])
+        t(app, "action_sortir"); t(app, "sortie_sofia"); XCTAssertTrue(t(app, "lieu_5", 1.5), "lieu")
+        XCTAssertTrue(el(app, "caisse_2").waitForExistence(timeout: 4), "pas de barricade"); cap("c2_debut")
+        tirer(el(app, "caisse_2"), dx: 160, dy: 0); usleep(300_000); tirer(el(app, "caisse_0"), dx: -160, dy: 0); usleep(300_000); cap("c2_milieu")
+        tirer(el(app, "caisse_1"), dx: 160, dy: 0); usleep(300_000); tirer(el(app, "branche_3"), dx: -160, dy: 0); usleep(300_000)
+        balayer(app, [(0.2, 0.86), (0.82, 0.86)])
+        XCTAssertTrue(el(app, "exp_fouillez").waitForExistence(timeout: 5), "la barricade ne se termine pas")
+    }
+    /// fabriquer à l'établi : quatre morceaux à replacer, trois rivets à frapper ; renoncer ne coûte rien
+    func testFabrication() {
+        let app = lancer(["-metal", "9"])
+        func metal() -> Int { Int(app.descendants(matching: .any).matching(NSPredicate(format: "label BEGINSWITH 'Métal '")).firstMatch.label.components(separatedBy: " ").last ?? "") ?? -1 }
+        XCTAssertEqual(metal(), 9)
+        t(app, "action_fabriquer"); XCTAssertTrue(t(app, "objet_filtre"), "objet")
+        XCTAssertTrue(el(app, "morceau_0").waitForExistence(timeout: 4), "pas d'assemblage"); cap("f_debut")
+        t(app, "geste_annuler"); t(app, "fermer_feuille"); XCTAssertEqual(metal(), 9, "renoncer ne doit rien coûter")
+        t(app, "action_fabriquer"); t(app, "objet_filtre")
+        for k in 0..<4 {
+            el(app, "morceau_\(k)").coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5)).press(forDuration: 0.08, thenDragTo: el(app, "fente_\(k)").coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5)))
+            usleep(350_000); if k == 1 { cap("f_milieu") }
+        }
+        XCTAssertTrue(el(app, "rivet_0").waitForExistence(timeout: 3), "pas de rivets après l'assemblage"); cap("f_rivets")
+        for k in 0..<3 { for i in 0..<2 { el(app, "rivet_\(k)").tap(); usleep(180_000); if k == 1 && i == 0 { cap("f_frappe") } } }
+        sleep(3); XCTAssertEqual(metal(), 5, "le filtre coûte 4 métal"); cap("f_fin")
+    }
+    /// la cinématique de la tempête : elle se joue, on peut la passer, et le matin suit
+    func testCinematique() {
+        let app = XCUIApplication()
+        app.launchArguments = ["-cine", "-sansGuide", "-reset", "-graine", "2026", "-mode", "normal", "-pasPremiere", "-enJeu", "-langueJeu", "fr", "-toutDebloque"]
+        app.launch(); sleep(3); t(app, "bouton_commencer", 0.3)
+        XCTAssertTrue(app.buttons["cine_passer"].waitForExistence(timeout: 5), "la cinématique ne démarre pas")
+        sleep(2); cap("v_02s"); sleep(4); cap("v_06s"); sleep(4); cap("v_10s"); sleep(3); cap("v_13s")
+        XCTAssertTrue(app.buttons["bouton_matin"].waitForExistence(timeout: 8), "après le film, le matin doit s'afficher")
+        XCTAssertFalse(app.buttons["cine_passer"].exists, "le film doit se fermer tout seul")
+        app.terminate()
+        app.launchArguments = ["-cine", "-sansGuide", "-reset", "-graine", "2026", "-mode", "normal", "-pasPremiere", "-enJeu", "-langueJeu", "fr", "-toutDebloque"]
+        app.launch(); sleep(3); t(app, "bouton_commencer", 1.5)
+        XCTAssertTrue(t(app, "cine_passer"), "bouton passer"); XCTAssertTrue(app.buttons["bouton_matin"].waitForExistence(timeout: 4), "passer doit mener au matin")
     }
 }

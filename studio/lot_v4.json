@@ -1,0 +1,83 @@
+[
+ {
+  "nom": "res_planche",
+  "prompt": "A single long old weathered wooden plank lying perfectly horizontal, seen from the front, visible wood grain and two knots, straight edges. Single object centered on a plain dark warm-brown seamless background, soft warm studio light, handcrafted miniature, ultra detailed, sharp, no text.",
+  "w": 768,
+  "h": 768,
+  "n": 1,
+  "seed": 99300,
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "res_volet",
+  "prompt": "A single old wooden louvered window shutter panel, dark green peeling paint, iron hinges on one side, seen straight from the front, upright. Single object centered on a plain dark warm-brown seamless background, soft warm studio light, handcrafted miniature, ultra detailed, sharp, no text.",
+  "w": 768,
+  "h": 768,
+  "n": 1,
+  "seed": 99301,
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "res_vis",
+  "prompt": "Top view of a single large old steel slotted screw head, round, slightly rusty, seen exactly from above. Single object centered on a plain dark warm-brown seamless background, soft warm studio light, handcrafted miniature, ultra detailed, sharp, no text.",
+  "w": 768,
+  "h": 768,
+  "n": 1,
+  "seed": 99302,
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "res_marteau",
+  "prompt": "A single old carpenter claw hammer with a worn wooden handle, lying diagonally, head at the top right. Single object centered on a plain dark warm-brown seamless background, soft warm studio light, handcrafted miniature, ultra detailed, sharp, no text.",
+  "w": 768,
+  "h": 768,
+  "n": 1,
+  "seed": 99303,
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "res_tournevis",
+  "prompt": "A single old flat-head screwdriver with a worn wooden handle, upright, tip pointing down. Single object centered on a plain dark warm-brown seamless background, soft warm studio light, handcrafted miniature, ultra detailed, sharp, no text.",
+  "w": 768,
+  "h": 768,
+  "n": 1,
+  "seed": 99304,
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "res_piedbiche",
+  "prompt": "A single old iron crowbar, slightly rusty, lying diagonally. Single object centered on a plain dark warm-brown seamless background, soft warm studio light, handcrafted miniature, ultra detailed, sharp, no text.",
+  "w": 768,
+  "h": 768,
+  "n": 1,
+  "seed": 99305,
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "res_glace",
+  "prompt": "A big chunky block of clear blue ice with frost and cracks, irregular shape. Single object centered on a plain dark warm-brown seamless background, soft warm studio light, handcrafted miniature, ultra detailed, sharp, no text.",
+  "w": 768,
+  "h": 768,
+  "n": 1,
+  "seed": 99306,
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "res_clou",
+  "prompt": "Top view of a single large steel nail head, round and flat, seen exactly from above. Single object centered on a plain dark warm-brown seamless background, soft warm studio light, handcrafted miniature, ultra detailed, sharp, no text.",
+  "w": 768,
+  "h": 768,
+  "n": 1,
+  "seed": 99307,
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "lieu_grille",
+  "prompt": "A tall old wrought-iron gate closing a snowy Parisian passage between two stone buildings, seen straight from the front at eye level, the gate covered in frost, deep snow on the cobblestones, grey morning light, falling snow. Cinematic still photograph of a detailed handcrafted miniature set, 1960s Paris in a hard winter during a power cut, rich realistic materials, silent wintry mood, ultra detailed, sharp, premium game illustration, no text, no letters, no people, no toy house, no model building.",
+  "w": 1344,
+  "h": 768,
+  "n": 2,
+  "seed": 99400,
+  "api": "http://127.0.0.1:8188"
+ }
+]

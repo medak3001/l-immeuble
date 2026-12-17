@@ -475,5 +475,17 @@
  "exp.fouillez": "Ouvrez les caisses",
  "exp.vide": "Vide",
  "geste.chemin.titre": "Dégager le chemin",
- "geste.chemin.aide": "Tirez les branches sur le côté et balayez les congères du doigt."
+ "geste.chemin.aide": "Tirez les branches sur le côté et balayez les congères du doigt.",
+ "geste.chemin0.titre": "Dégager la rue",
+ "geste.chemin0.aide": "Tirez les branches sur le côté et balayez les congères du doigt.",
+ "geste.chemin1.titre": "La grille est prise dans la glace",
+ "geste.chemin1.aide": "Cassez chaque bloc de glace (trois coups) et balayez la neige.",
+ "geste.chemin2.titre": "Une barricade",
+ "geste.chemin2.aide": "Écartez les caisses et la branche, puis balayez la neige.",
+ "geste.fab.titre": "Assembler : %@",
+ "geste.fab.aide1": "Remettez chaque morceau à sa place sur le gabarit.",
+ "geste.fab.aide2": "Fixez l'ensemble : deux coups de marteau par rivet.",
+ "cine.tempete.titre": "La tempête",
+ "cine.tempete.sous": "Deux jours sans sortir. Le froid va redoubler.",
+ "cine.passer": "Passer"
 }

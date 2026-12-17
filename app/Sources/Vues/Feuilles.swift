@@ -116,6 +116,7 @@ struct AtelierVue: View {
     @Environment(Jeu.self) private var jeu
     @Environment(\.dismiss) private var fermer
     @State private var calfeutrer = false
+    @State private var aFabriquer: IdFabrication?
     var body: some View {
         ZStack {
             Color(red: 0.1, green: 0.08, blue: 0.07).ignoresSafeArea()
@@ -130,7 +131,7 @@ struct AtelierVue: View {
                     LazyVGrid(columns: Array(repeating: GridItem(.flexible()), count: 3), spacing: 8) {
                         ForEach(0..<12, id: \.self) { p in
                             let ok = jeu.s.habitable(p) && !jeu.s.calfeutre.contains(p)
-                            Button { if jeu.fabriquer("calfeutrage", p) { Sons.shared.effet("sfx_atelier"); fermer() } } label: {
+                            Button { lancer("calfeutrage", p) } label: {
                                 Text(T("piece.\(PIECES[p])")).font(.system(size: 12, weight: .semibold)).multilineTextAlignment(.center)
                                     .frame(maxWidth: .infinity, minHeight: 50).background(RoundedRectangle(cornerRadius: 10).fill(.white.opacity(0.08)))
                             }.buttonStyle(.plain).foregroundStyle(.white).disabled(!ok).opacity(ok ? 1 : 0.35)
@@ -143,7 +144,7 @@ struct AtelierVue: View {
                                 let fait = !o.multiple && jeu.s.aObjet(o.id)
                                 let ok = !fait && jeu.s.pieces >= o.p && jeu.s.act > 0
                                 Button {
-                                    if o.multiple { calfeutrer = true } else if jeu.fabriquer(o.id) { Sons.shared.effet("sfx_atelier"); fermer() }
+                                    if o.multiple { calfeutrer = true } else { lancer(o.id, nil) }
                                 } label: {
                                     HStack(spacing: 12) {
                                         Image("obj_\(o.id)").resizable().scaledToFit().frame(width: 64, height: 64).clipShape(RoundedRectangle(cornerRadius: 10))
@@ -164,9 +165,20 @@ struct AtelierVue: View {
                     }
                 }
             }.padding(16)
+            // l'objet s'assemble à la main sur l'établi ; rien n'est dépensé si on renonce
+            if let f = aFabriquer {
+                GesteFabrication(objet: f.objet) { ok in
+                    if ok, jeu.fabriquer(f.objet, f.piece) { aFabriquer = nil; fermer() } else { withAnimation { aFabriquer = nil } }
+                }.transition(.opacity).zIndex(5)
+            }
         }
     }
+    func lancer(_ id: String, _ piece: Int?) {
+        guard let o = OBJETS.first(where: { $0.id == id }), jeu.s.act > 0, jeu.s.pieces >= o.p else { return }
+        withAnimation { aFabriquer = IdFabrication(objet: id, piece: piece) }
+    }
 }
+struct IdFabrication { let objet: String; let piece: Int? }
 
 /// réconforter un voisin : une fois par jour et par voisin
 struct ReconforterVue: View {

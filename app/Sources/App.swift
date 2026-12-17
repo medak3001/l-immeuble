@@ -17,7 +17,9 @@ struct Racine: View {
         if a.contains("-reset") { Jeu.effacer(); Carnet.effacer(); UserDefaults.standard.removeObject(forKey: "unHiverJoue"); for g in ["journee", "soir"] { UserDefaults.standard.removeObject(forKey: "guide_\(g)") } }
         if let i = a.firstIndex(of: "-graine"), i + 1 < a.count, let g = Int32(a[i + 1]) {
             let m = a.firstIndex(of: "-mode").flatMap { Mode(rawValue: a[$0 + 1]) } ?? .normal
-            return Jeu.nouvelle(mode: m, premiere: !a.contains("-pasPremiere"), graine: g)
+            let j = Jeu.nouvelle(mode: m, premiere: !a.contains("-pasPremiere"), graine: g)
+            if let k = a.firstIndex(of: "-metal"), k + 1 < a.count, let n = Int(a[k + 1]) { j.s.pieces = n; j.enregistrer() }
+            return j
         }
         return Jeu.charger()
     }

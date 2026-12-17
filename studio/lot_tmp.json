@@ -1,0 +1,29 @@
+[
+ {
+  "nom": "tmp_toits",
+  "prompt": "Parisian zinc rooftops and chimneys at night seen from above in a violent blizzard, snow streaking sideways, heavy snow on the roofs, dark stormy sky, one small dormer window glowing warm orange. Cinematic still photograph of a detailed handcrafted miniature set, 1960s Paris in a hard winter during a power cut, rich realistic materials, dramatic blizzard night mood, ultra detailed, sharp, premium game illustration, vertical composition, no text, no letters, no people, no toy house.",
+  "w": 768,
+  "h": 1344,
+  "n": 2,
+  "seed": 99600,
+  "api": "http://127.0.0.1:8189"
+ },
+ {
+  "nom": "tmp_fenetre",
+  "prompt": "View from inside a dark Parisian apartment at night towards a tall window, thick frost creeping on the glass, a blizzard raging outside, a single candle burning on the windowsill, heavy curtains, a cast-iron stove glowing faintly in the corner. Cinematic still photograph of a detailed handcrafted miniature set, 1960s Paris in a hard winter during a power cut, rich realistic materials, dramatic blizzard night mood, ultra detailed, sharp, premium game illustration, vertical composition, no text, no letters, no people, no toy house.",
+  "w": 768,
+  "h": 1344,
+  "n": 2,
+  "seed": 99607,
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "tmp_porte",
+  "prompt": "The entrance door of an old Parisian apartment building at night in a violent blizzard, snow piling up against the heavy wooden door, an unlit iron street lamp, snow streaking sideways, a thin line of warm light under the door. Cinematic still photograph of a detailed handcrafted miniature set, 1960s Paris in a hard winter during a power cut, rich realistic materials, dramatic blizzard night mood, ultra detailed, sharp, premium game illustration, vertical composition, no text, no letters, no people, no toy house.",
+  "w": 768,
+  "h": 1344,
+  "n": 2,
+  "seed": 99614,
+  "api": "http://127.0.0.1:8189"
+ }
+]

@@ -43,6 +43,7 @@ struct JeuVue: View {
             if let p = gesteDemontage { GesteDemontage(piece: p) { ok in if ok { jeu.demonter(p) }; withAnimation { gesteDemontage = nil } }.transition(.opacity).zIndex(5) }
             Superpositions()
             if jeu.phase == .nuit { NuitVue().transition(.opacity) }
+            if let c = jeu.cinematique { CinematiqueTempete(longue: c == .longue) { withAnimation(.easeInOut(duration: 0.6)) { jeu.cinematique = nil } }.transition(.opacity).zIndex(20) }
         }
         .animation(.easeInOut(duration: 0.4), value: jeu.x.demande)
         .sheet(item: $fiche) { FicheVoisin(id: $0.id) }

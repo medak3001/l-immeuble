@@ -13,7 +13,7 @@ final class ApercuTests: XCTestCase {
         e.tap(); usleep(UInt32(s * 1_000_000)); return true
     }
     func testParcours() {
-        let app = XCUIApplication(); app.launchArguments = ["-gesteAuto", "-sansGuide", "-sansChrono", "-reset", "-graine", "2026", "-mode", "normal", "-pasPremiere", "-enJeu", "-langueJeu", "fr", "-toutDebloque"]; app.launch(); sleep(3)
+        let app = XCUIApplication(); app.launchArguments = ["-sansCine", "-gesteAuto", "-sansGuide", "-sansChrono", "-reset", "-graine", "2026", "-mode", "normal", "-pasPremiere", "-enJeu", "-langueJeu", "fr", "-toutDebloque"]; app.launch(); sleep(3)
         t(app, "bouton_commencer"); t(app, "bouton_matin"); sleep(1); cap("04_journee")
         // fiche d'un voisin
         t(app, "piece_5"); cap("05_selection"); XCTAssertTrue(t(app, "fiche_lila"), "fiche du voisin"); cap("05_fiche"); t(app, "fermer_feuille"); t(app, "bouton_deselection")
@@ -35,7 +35,7 @@ final class ApercuTests: XCTestCase {
         cap("23_journee2_puce"); XCTAssertTrue(app.descendants(matching: .any)["puce_demande"].exists, "la demande n'est pas rappelée")
     }
     func testCarnetEtAccueil() {
-        let app = XCUIApplication(); app.launchArguments = ["-gesteAuto", "-sansGuide", "-reset", "-langueJeu", "fr", "-toutDebloque", "-carnetPlein"]; app.launch(); sleep(3); cap("01_accueil")
+        let app = XCUIApplication(); app.launchArguments = ["-sansCine", "-gesteAuto", "-sansGuide", "-reset", "-langueJeu", "fr", "-toutDebloque", "-carnetPlein"]; app.launch(); sleep(3); cap("01_accueil")
         XCTAssertTrue(t(app, "bouton_carnet"), "carnet"); cap("02_carnet"); app.swipeUp(); sleep(1); cap("02_carnet_b"); t(app, "fermer_feuille")
         XCTAssertTrue(t(app, "bouton_defi"), "défi"); cap("03_defi"); app.buttons.matching(NSPredicate(format: "label == 'Annuler'")).firstMatch.tap(); sleep(1)
         XCTAssertTrue(t(app, "bouton_nouveau"), "nouveau"); XCTAssertTrue(t(app, "atout_bois", 0.5), "atouts"); cap("03_modes_atouts")

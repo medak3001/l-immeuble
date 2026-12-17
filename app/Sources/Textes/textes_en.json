@@ -475,5 +475,17 @@
  "exp.fouillez": "Open the crates",
  "exp.vide": "Empty",
  "geste.chemin.titre": "Clear the way",
- "geste.chemin.aide": "Pull the branches aside and sweep the snowdrifts away."
+ "geste.chemin.aide": "Pull the branches aside and sweep the snowdrifts away.",
+ "geste.chemin0.titre": "Clear the street",
+ "geste.chemin0.aide": "Pull the branches aside and sweep the snowdrifts away.",
+ "geste.chemin1.titre": "The gate is locked in ice",
+ "geste.chemin1.aide": "Break each block of ice (three blows) and sweep the snow.",
+ "geste.chemin2.titre": "A barricade",
+ "geste.chemin2.aide": "Push the crates and the branch aside, then sweep the snow.",
+ "geste.fab.titre": "Assemble: %@",
+ "geste.fab.aide1": "Put each piece back in place on the template.",
+ "geste.fab.aide2": "Fasten it: two hammer blows per rivet.",
+ "cine.tempete.titre": "The storm",
+ "cine.tempete.sous": "Two days without going out. The cold will bite harder.",
+ "cine.passer": "Skip"
 }

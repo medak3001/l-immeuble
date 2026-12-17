@@ -45,6 +45,9 @@ final class Jeu {
     var inscrit = false
     /// incidents de la nuit en cours (non enregistrés : une nuit interrompue reprend au soir)
     var incidentsNuit: [Incident] = []
+    /// film à montrer avant la carte du matin
+    enum Cinematique { case longue, courte }
+    var cinematique: Cinematique?
     /// demande posée ce matin (pour la carte du matin)
     var demandeDuMatin: Demande?
     /// gains du dernier hiver inscrit au carnet (écran de fin)
@@ -110,6 +113,11 @@ final class Jeu {
         let avant = x.demande
         matinV2(&s, &x)
         demandeDuMatin = x.demande != avant ? x.demande : nil
+        if ProcessInfo.processInfo.arguments.contains("-cine") && s.jour == 1 { cinematique = .longue }
+        // la tempête arrive ce matin : cinématique (entière la première fois de l'hiver, courte ensuite)
+        if let m = s.menaces.first(where: { $0.t == "tempete" && $0.j == s.jour }), !ProcessInfo.processInfo.arguments.contains("-sansCine") {
+            cinematique = s.menaces.filter { $0.t == "tempete" }.map(\.j).min() == m.j ? .longue : .courte
+        }
         phase = .matin
         enregistrer()
     }

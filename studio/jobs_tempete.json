@@ -1,0 +1,29 @@
+[
+ {
+  "nom": "imm_tmp_toits",
+  "image": "D:/usine/studio/sortie/immeuble/tmp_toits_0_00001_.png",
+  "w": 480,
+  "h": 832,
+  "images": 81,
+  "seed": 5101,
+  "prompt": "A violent blizzard at night over the rooftops: snow streaks very fast sideways across the frame, dark storm clouds race across the sky, wisps of snow are torn from the roof edges by the wind, the warm light in the small dormer window flickers gently. The camera is completely static. The roofs, chimneys and buildings do not move."
+ },
+ {
+  "nom": "imm_tmp_fenetre",
+  "image": "D:/usine/studio/sortie/immeuble/tmp_fenetre_1_00001_.png",
+  "w": 480,
+  "h": 832,
+  "images": 81,
+  "seed": 5102,
+  "prompt": "Inside a quiet dark room at night: the candle flame on the windowsill flickers, the fire glows and flickers softly behind the stove door, outside the frosted window a blizzard rages with snow rushing sideways, the heavy curtains tremble very slightly in a draught. The camera is completely static. The furniture does not move."
+ },
+ {
+  "nom": "imm_tmp_rue",
+  "image": "D:/usine/studio/sortie/immeuble/tmp_rue.png",
+  "w": 480,
+  "h": 832,
+  "images": 81,
+  "seed": 5103,
+  "prompt": "A blizzard arrives in an empty snowy street: the light darkens, dense snow is blown sideways in strong gusts across the whole frame, powder snow swirls along the ground and off the window ledges. The camera is completely static. The buildings and the street lamps do not move."
+ }
+]
