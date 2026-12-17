@@ -68,6 +68,10 @@ struct Panneau: View {
                     BoutonAction(titre: T("act.fabriquer"), icone: "wrench.and.screwdriver.fill", actif: jeu.s.act > 0) { feuille = .atelier }
                         .accessibilityIdentifier("action_fabriquer")
                 }
+                if jeu.ouvert("cuisiner") {
+                    BoutonAction(titre: T("act.cuisiner"), icone: "fork.knife", actif: jeu.s.act > 0 || min(jeu.x.c.frais, jeu.s.vivres) > 0) { feuille = .cuisine }
+                        .accessibilityIdentifier("action_cuisiner")
+                }
                 if jeu.ouvert("reconforter") {
                     BoutonAction(titre: T("act.reconforter"), icone: "heart.fill", actif: jeu.s.act > 0) { feuille = .reconforter }
                         .accessibilityIdentifier("action_reconforter")
@@ -89,6 +93,7 @@ struct Panneau: View {
         } else {
             Text(T("soir.aide")).font(.system(size: 13)).foregroundStyle(.white.opacity(0.9)).multilineTextAlignment(.center)
         }
+        RationVue()
         HStack(spacing: 8) {
             if !jeu.feuxHier.isEmpty {
                 BoutonAction(titre: T("soir.memes"), icone: "arrow.uturn.backward", actif: true) { jeu.memesPoeles() }
@@ -121,7 +126,7 @@ struct BoutonAction: View {
     let action: () -> Void
     var body: some View {
         Button { Sons.shared.tap(); action() } label: {
-            Label(titre, systemImage: icone).font(.system(size: 15, weight: .semibold))
+            Label(titre, systemImage: icone).font(.system(size: 15, weight: .semibold)).lineLimit(1).minimumScaleFactor(0.75)
                 .frame(maxWidth: .infinity, minHeight: 46)
                 .background(RoundedRectangle(cornerRadius: 12).fill(Color(red: 0.25, green: 0.17, blue: 0.11).opacity(0.92)))
                 .overlay(RoundedRectangle(cornerRadius: 12).stroke(Color(red: 0.85, green: 0.65, blue: 0.4).opacity(0.6), lineWidth: 1))

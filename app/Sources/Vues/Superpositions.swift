@@ -206,6 +206,13 @@ struct BilanVue: View {
                         if d.tenue { Label(T("bilan.demande.tenue", T("gens.\(d.qui).nom"), Demandes.cadeau(d.cadeau ?? Cadeau())), systemImage: "gift.fill").foregroundStyle(Color(red: 1, green: 0.82, blue: 0.5)) }
                         else { Label(T("bilan.demande.ratee", T("gens.\(d.qui).nom")), systemImage: "envelope.badge.fill").foregroundStyle(Color(red: 1, green: 0.6, blue: 0.5)) }
                     }
+                    if let r = b.repas {
+                        if r.creux { Label(T("bilan.repas.creux"), systemImage: "fork.knife").foregroundStyle(Color(red: 1, green: 0.6, blue: 0.5)) }
+                        else if r.servi && r.niveau == 0 { Label(T("bilan.repas.maigre"), systemImage: "fork.knife").foregroundStyle(.white.opacity(0.85)) }
+                        else if r.niveau >= 2 { Label(T("bilan.repas.bon", r.nourris.count), systemImage: "fork.knife").foregroundStyle(Color(red: 0.6, green: 0.9, blue: 0.55)) }
+                        if r.perdus > 0 { Label(T("bilan.repas.perdus", r.perdus), systemImage: "leaf.fill").foregroundStyle(Color(red: 1, green: 0.6, blue: 0.5)).accessibilityIdentifier("bilan_perdus") }
+                        if r.braises > 0 { Label(T("bilan.repas.braises", r.braises), systemImage: "sparkles").foregroundStyle(Color(red: 1, green: 0.8, blue: 0.5)).accessibilityIdentifier("bilan_braises") }
+                    }
                     if let c = b.cadeau { Label(T("bilan.visiteur", Demandes.cadeau(Cadeau(b: c.b, v: c.v, p: c.p))), systemImage: "figure.walk.departure").foregroundStyle(Color(red: 1, green: 0.82, blue: 0.5)) }
                 }
                 .font(.system(size: 13, weight: .semibold)).frame(maxWidth: .infinity, alignment: .leading)

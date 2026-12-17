@@ -19,6 +19,7 @@ struct Racine: View {
             let m = a.firstIndex(of: "-mode").flatMap { Mode(rawValue: a[$0 + 1]) } ?? .normal
             let j = Jeu.nouvelle(mode: m, premiere: !a.contains("-pasPremiere"), graine: g)
             if let k = a.firstIndex(of: "-metal"), k + 1 < a.count, let n = Int(a[k + 1]) { j.s.pieces = n; j.enregistrer() }
+            if let k = a.firstIndex(of: "-frais"), k + 1 < a.count, let n = Int(a[k + 1]) { var c = j.x.c; c.frais = n; j.x.c = c; j.s.vivres += n; j.enregistrer() }
             return j
         }
         return Jeu.charger()

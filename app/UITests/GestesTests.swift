@@ -148,4 +148,40 @@ final class GestesTests: XCTestCase {
         app.launch(); sleep(3); t(app, "bouton_commencer", 1.5)
         XCTAssertTrue(t(app, "cine_passer"), "bouton passer"); XCTAssertTrue(app.buttons["bouton_matin"].waitForExistence(timeout: 4), "passer doit mener au matin")
     }
+    /// le garde-manger : bocaux et marmite au doigt, ration du soir, frais perdu au bilan
+    func testCuisine() {
+        let app = lancer(["-frais", "9", "-nuitRapide", "-nuitAuto"])
+        func lab(_ debut: String) -> Int { Int(app.descendants(matching: .any).matching(NSPredicate(format: "label BEGINSWITH %@", debut)).firstMatch.label.components(separatedBy: " ").last ?? "") ?? -1 }
+        let v0 = lab("Vivres "), b0 = bois(app)
+        XCTAssertTrue(t(app, "action_cuisiner"), "bouton Cuisiner"); sleep(1); cap("k_gardemanger")
+        XCTAssertEqual(lab("frais "), 9)
+        // renoncer ne coûte rien
+        t(app, "cuisine_bocaux"); XCTAssertTrue(el(app, "aliment_0").waitForExistence(timeout: 4), "pas de bocaux"); cap("k_bocaux_debut")
+        t(app, "geste_annuler"); XCTAssertEqual(lab("frais "), 9)
+        t(app, "cuisine_bocaux")
+        for k in 0..<3 {
+            el(app, "aliment_\(k)").coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5)).press(forDuration: 0.08, thenDragTo: el(app, "bocal_\(k)").coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5)))
+            usleep(350_000); if k == 1 { cap("k_bocaux_milieu") }
+        }
+        for k in 0..<3 { for i in 0..<2 { el(app, "bocal_\(k)").tap(); usleep(200_000); if k == 1 && i == 1 { cap("k_bocaux_serre") } } }
+        sleep(3)
+        XCTAssertEqual(bois(app), b0 - 1, "les bocaux coûtent une bûche"); XCTAssertEqual(lab("Vivres "), v0, "les bocaux ne changent pas le total")
+        // la marmite
+        t(app, "action_cuisiner"); XCTAssertEqual(lab("frais "), 3, "6 vivres frais mis à l'abri")
+        t(app, "cuisine_marmite"); XCTAssertTrue(el(app, "legume_0").waitForExistence(timeout: 4), "pas de marmite"); cap("k_marmite_debut")
+        for k in 0..<3 { el(app, "legume_\(k)").coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5)).press(forDuration: 0.08, thenDragTo: el(app, "marmite_centre").coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5))); usleep(350_000) }
+        XCTAssertTrue(el(app, "touille_0").waitForExistence(timeout: 3), "pas de cuillère après les légumes")
+        for i in 0..<14 where el(app, "touille_0").exists {
+            let a = el(app, "touille_\(i % 4)").coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5)), b = el(app, "touille_\((i + 1) % 4)").coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5))
+            a.press(forDuration: 0.05, thenDragTo: b); if i == 5 { cap("k_marmite_tourne") }
+        }
+        sleep(3); XCTAssertEqual(bois(app), b0 - 2, "la marmite coûte une bûche")
+        // le soir : la ration
+        t(app, "bouton_soir"); sleep(1)
+        XCTAssertTrue(el(app, "ration_1").waitForExistence(timeout: 4), "pas de choix de ration"); cap("k_soir_ration")
+        t(app, "ration_0"); cap("k_soir_maigre"); t(app, "ration_2"); cap("k_soir_copieuse"); t(app, "ration_1")
+        t(app, "bouton_nuit")
+        XCTAssertTrue(el(app, "bouton_bilan").waitForExistence(timeout: 60), "la nuit ne finit pas"); sleep(1); cap("k_bilan")
+        XCTAssertTrue(lab("Vivres ") < v0, "le repas a été mangé")
+    }
 }

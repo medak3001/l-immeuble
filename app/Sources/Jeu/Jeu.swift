@@ -32,6 +32,7 @@ struct BilanCodable: Codable, Equatable {
     var brouilles: [[String]]? = nil
     var demandes: [DemandeResolue]? = nil
     var cadeau: Trouvaille? = nil
+    var repas: Repas? = nil
 }
 
 @MainActor @Observable
@@ -102,6 +103,7 @@ final class Jeu {
         case "sortir": return s.jour >= 2
         case "reconforter": return s.jour >= 3
         case "fabriquer": return s.jour >= 4
+        case "cuisiner": return s.jour >= 5
         default: return true
         }
     }
@@ -158,6 +160,11 @@ final class Jeu {
     @discardableResult func fabriquer(_ id: String, _ piece: Int? = nil) -> Bool { let ok = s.fabriquer(id, piece); if ok { enregistrer() }; return ok }
     @discardableResult func reconforter(_ id: String) -> Bool { let n = x.demandesTenues; let ok = s.reconforter(id); if ok { apresReconfort(&s, &x, id); merci(n); enregistrer() }; return ok }
 
+    // le garde-manger : marmite, bocaux, ration du soir
+    @discardableResult func cuisinerMarmite() -> Bool { let ok = cuisiner(&s, &x); if ok { message = T("cuisine.marmite.ok"); enregistrer() }; return ok }
+    @discardableResult func mettreEnBocaux() -> Int { let n = conserver(&s, &x); if n > 0 { message = T("cuisine.bocaux.ok", n); enregistrer() }; return n }
+    func ration(_ r: Int) { MoteurImmeuble.choisirRation(s, &x, r); enregistrer() }
+
     func passerAuSoir() {
         phase = .soir
         enregistrer()
@@ -195,7 +202,7 @@ final class Jeu {
         let nuit = s.jour
         let b = nuitV2(&s, &x)
         bilan = BilanCodable(nuit: nuit, faim: b.faim, variations: b.variations, partis: b.partis, note: b.note,
-                             duos: b.duos, brouilles: b.brouilles, demandes: b.demandes, cadeau: b.cadeauVisiteur)
+                             duos: b.duos, brouilles: b.brouilles, demandes: b.demandes, cadeau: b.cadeauVisiteur, repas: b.repas)
         incidentsNuit = []
         phase = .bilan
         enregistrer()

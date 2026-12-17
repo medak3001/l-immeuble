@@ -76,6 +76,9 @@ public struct Extra: Codable, Sendable {
     public var cadeauVisiteur: Trouvaille? = nil        // laissé au matin par le voyageur
     public var duosNuit: [[String]] = []                // amis réunis la nuit dernière
     public var brouillesNuit: [[String]] = []
+    /// couche v3 : le garde-manger (facultatif pour relire les sauvegardes d'avant)
+    public var cuisine: Cuisine? = nil
+    public var c: Cuisine { get { cuisine ?? Cuisine() } set { cuisine = newValue } }
     public init(_ graine: Int32) { r = Alea(graine ^ 0x2545F491) }
 }
 
@@ -153,18 +156,19 @@ public enum PasExpedition: Sendable, Equatable { case trouve(Trouvaille), perdu 
     }
     return .trouve(fouiller(&s, &x))
 }
-public struct RetourExpedition: Sendable, Equatable { public let qui: String; public let lieu: Int; public let total: Trouvaille; public let tresors: [String]; public let perdu: Bool; public let soigne: String? }
+public struct RetourExpedition: Sendable, Equatable { public let qui: String; public let lieu: Int; public let total: Trouvaille; public let tresors: [String]; public let perdu: Bool; public let soigne: String?; public var frais = 0 }
 /// fin de l'expédition : on rentre avec le sac, ou les mains vides et blessé. La fatigue du trajet reste (sauf Sofia).
 @discardableResult public func rentrer(_ s: inout Partie, _ x: inout Extra) -> RetourExpedition? {
     guard let e = x.expedition else { return nil }
     x.expedition = nil
     let perdu = e.issue == .perdu
-    var tot = Trouvaille(); var tres: [String] = []; var soigne: String? = nil
+    var tot = Trouvaille(); var tres: [String] = []; var soigne: String? = nil; var frais = 0
     if let g = s.la(e.qui) {
         if e.qui != "sofia" { s.coeur(g, s.gens[g].coeur > 1 ? -1 : 0) }
         if perdu { s.coeur(g, s.gens[g].coeur > 1 ? -1 : 0) }
     }
     if !perdu {
+        frais = Int(Double(e.sac.reduce(0) { $0 + $1.v }) * partFraiche(LIEUX[e.lieu].id))
         for t in e.sac { tot.v += t.v; tot.b += t.b; tot.p += t.p; if let z = t.tresor { tres.append(z) } }
         for z in tres {
             x.tresors += 1
@@ -178,9 +182,10 @@ public struct RetourExpedition: Sendable, Equatable { public let qui: String; pu
             }
         }
         s.vivres += tot.v; s.bois += tot.b; s.pieces += tot.p
+        if frais > 0 { var c = x.c; c.frais += frais; x.c = c }
         if LIEUX[e.lieu].soin > 0, let m = triStable(s.presents, { s.gens[$0].coeur - s.gens[$1].coeur }).first { s.coeur(m, LIEUX[e.lieu].soin); soigne = s.gens[m].id }
     }
-    return RetourExpedition(qui: e.qui, lieu: e.lieu, total: tot, tresors: tres, perdu: perdu, soigne: soigne)
+    return RetourExpedition(qui: e.qui, lieu: e.lieu, total: tot, tresors: tres, perdu: perdu, soigne: soigne, frais: frais)
 }
 
 // MARK: - Demandes des voisins
@@ -188,6 +193,7 @@ public struct RetourExpedition: Sendable, Equatable { public let qui: String; pu
 public func matinV2(_ s: inout Partie, _ x: inout Extra) {
     if x.malusActions > 0 { s.act = max(0, s.act - x.malusActions); x.malusActions = 0 }
     if let c = x.cadeauVisiteur { s.vivres += c.v; s.bois += c.b; s.pieces += c.p; x.cadeauVisiteur = nil }
+    do { var c = x.c; if s.aObjet("pieges") { c.frais += 1 }; c.frais = min(c.frais, s.vivres); c.ration = 1; c.marmite = false; x.c = c }
     guard x.demande == nil, s.jour >= 2, s.jour % 3 == 2, s.jour <= 27 else { return }
     let p = s.presents; guard !p.isEmpty else { return }
     let g = p[x.r.entier(p.count)], id = s.gens[g].id
@@ -312,6 +318,7 @@ public struct BilanV2: Sendable {
     public let duos: [[String]], brouilles: [[String]]
     public let demandes: [DemandeResolue]
     public let cadeauVisiteur: Trouvaille?
+    public var repas = Repas()
 }
 /// la nuit complète : amitiés et brouilles, demandes du soir, puis la nuit du moteur de base
 @discardableResult public func nuitV2(_ s: inout Partie, _ x: inout Extra) -> BilanV2 {
@@ -330,13 +337,16 @@ public struct BilanV2: Sendable {
     let duos = AMIS.filter(ensemble), brouilles = BROUILLES.filter(ensemble)
     for d in duos { for id in [d.0, d.1] { if let g = s.la(id) { s.coeur(g, 1) } } }
     for d in brouilles { for id in [d.0, d.1] { if let g = s.la(id), s.gens[g].coeur > 1 { s.coeur(g, -1) } } }
+    let feuxCeSoir = s.feux
+    var repas = servirRepas(&s, &x)
     let b = s.nuit()
+    apresRepas(&s, &x, feuxCeSoir, &repas)
     var variations: [String: Int] = [:]
     for (id, c0) in avant { if let g = s.gens.first(where: { $0.id == id }) { variations[id] = g.coeur - c0 } }
     x.duosNuit = duos.map { [$0.0, $0.1] }; x.brouillesNuit = brouilles.map { [$0.0, $0.1] }
     let res = x.resolues; x.resolues = []
     let cadeau = x.cadeauVisiteur
-    return BilanV2(faim: b.faim, variations: variations, partis: b.partis, note: b.note, duos: x.duosNuit, brouilles: x.brouillesNuit, demandes: res, cadeauVisiteur: cadeau)
+    return BilanV2(faim: b.faim, variations: variations, partis: b.partis, note: b.note, duos: x.duosNuit, brouilles: x.brouillesNuit, demandes: res, cadeauVisiteur: cadeau, repas: repas)
 }
 
 // MARK: - Score
@@ -348,3 +358,98 @@ public func score(_ s: Partie, _ x: Extra) -> Int {
 }
 /// flocons gagnés par un hiver (monnaie du carnet, pour débloquer les atouts)
 public func flocons(_ s: Partie) -> Int { etoiles(s) * (s.mode == .doux ? 1 : s.mode == .normal ? 2 : 3) }
+
+
+// MARK: - Couche v3 : le garde-manger (17/12, demande de Mohamed : « plus de complexité sur les vivres »)
+// Les vivres ne sont plus un simple compteur : il y a du frais, qui se perd, et des conserves, qui tiennent.
+// Chaque soir on choisit la ration. Le jour, on peut cuisiner une marmite ou mettre le frais en bocaux.
+// Un poêle rallumé dans la même pièce que la veille repart sur ses braises : une bûche de moins.
+
+public struct Cuisine: Codable, Sendable, Equatable {
+    public var frais = 0            // part des vivres qui est fraîche (toujours ≤ vivres)
+    public var ration = 1           // 0 maigre, 1 normale, 2 copieuse (choix du soir)
+    public var marmite = false      // une marmite mijote : le repas de ce soir vaut un cran de plus
+    public var creux = 0            // soirs maigres d'affilée
+    public var braises: [Int] = []  // pièces chauffées la nuit dernière
+    public var gaspille = 0, bocaux = 0, marmites = 0
+    public init() {}
+}
+public struct Repas: Codable, Sendable, Equatable {
+    public var servi = true
+    public var ration = 1, niveau = 1, cout = 0
+    public var perdus = 0           // vivres frais gâtés cette nuit
+    public var braises = 0          // bûches économisées
+    public var creux = false        // deuxième soir maigre : la faim s'installe
+    public var nourris: [String] = []
+    public init() {}
+}
+
+func partFraiche(_ lieu: String) -> Double { lieu == "parc" ? 1 : lieu == "epicerie" || lieu == "ecole" ? 0.5 : 0 }
+/// ce que coûte le repas du soir selon la ration
+public func coutRation(_ s: Partie, _ r: Int) -> Int { let n = s.soupe, d = (n + 1) / 2; return r <= 0 ? d : r == 1 ? n : n + d }
+/// la ration réellement servie ce soir : celle choisie, ou la plus haute que la réserve permet
+public func rationServie(_ s: Partie, _ x: Extra) -> Int { var r = x.c.ration; while r > 0 && s.vivres < coutRation(s, r) { r -= 1 }; return r }
+/// 0 on reste sur sa faim · 1 repas correct · 2 les 4 plus faibles reprennent un cœur · 3 tout le monde
+public func niveauRepas(_ s: Partie, _ x: Extra) -> Int { rationServie(s, x) + (x.c.marmite ? 1 : 0) }
+public func choisirRation(_ s: Partie, _ x: inout Extra, _ r: Int) { var c = x.c; c.ration = max(0, min(2, r)); x.c = c }
+/// vivres frais qui se gâtent en une nuit : un tiers, arrondi au-dessus
+public func fraisPerdus(_ frais: Int) -> Int { (max(0, frais) + 2) / 3 }
+/// ce qui se perdra cette nuit si on ne fait rien de plus
+public func perteAnnoncee(_ s: Partie, _ x: Extra) -> Int {
+    let r = rationServie(s, x), cout = coutRation(s, r)
+    return s.vivres >= cout ? fraisPerdus(min(x.c.frais, s.vivres) - cout) : 0
+}
+/// bûches que les braises d'hier feront économiser avec les poêles choisis
+public func braisesCeSoir(_ s: Partie, _ x: Extra) -> Int { s.feux.filter { x.c.braises.contains($0) }.count }
+
+public func peutCuisiner(_ s: Partie, _ x: Extra) -> Bool { s.act > 0 && s.bois >= 1 && !x.c.marmite && s.vivres >= coutRation(s, 0) }
+/// la marmite : une action et une bûche, le repas de ce soir vaut un cran de plus
+@discardableResult public func cuisiner(_ s: inout Partie, _ x: inout Extra) -> Bool {
+    guard peutCuisiner(s, x) else { return false }
+    s.act -= 1; s.bois -= 1; var c = x.c; c.marmite = true; c.marmites += 1; x.c = c; return true
+}
+public let BOCAUX = 6
+public func peutConserver(_ s: Partie, _ x: Extra) -> Bool { s.act > 0 && s.bois >= 1 && min(x.c.frais, s.vivres) > 0 }
+/// les bocaux : une action et une bûche, jusqu'à 6 vivres frais deviennent des conserves
+@discardableResult public func conserver(_ s: inout Partie, _ x: inout Extra) -> Int {
+    guard peutConserver(s, x) else { return 0 }
+    var c = x.c; let n = min(BOCAUX, min(c.frais, s.vivres))
+    s.act -= 1; s.bois -= 1; c.frais = min(c.frais, s.vivres) - n; c.bocaux += n; x.c = c; return n
+}
+
+/// avant la nuit du moteur de base : on sert la ration choisie (le moteur de base ne connaît que la soupe normale)
+func servirRepas(_ s: inout Partie, _ x: inout Extra) -> Repas {
+    var c = x.c, repas = Repas()
+    c.frais = min(c.frais, s.vivres)
+    let r = rationServie(s, x), cout = coutRation(s, r)
+    repas.ration = r; repas.cout = cout
+    guard s.vivres >= cout else {
+        // même la ration maigre manque : c'est la faim du moteur de base
+        repas.servi = false; repas.niveau = 0; repas.cout = s.vivres; c.frais = 0; c.creux += 1; x.c = c; return repas
+    }
+    let niveau = r + (c.marmite ? 1 : 0)
+    repas.niveau = niveau
+    s.vivres += s.soupe - cout          // la nuit de base retire « soupe » : au total on aura bien dépensé « cout »
+    c.frais = max(0, c.frais - cout)    // on mange le frais d'abord
+    if niveau == 0 {
+        c.creux += 1
+        if c.creux >= 2 { repas.creux = true; for g in s.presents { s.coeur(g, -1) } }
+    } else { c.creux = 0 }
+    if niveau >= 2 {
+        let faibles = triStable(s.presents) { s.gens[$0].coeur - s.gens[$1].coeur }
+        for g in (niveau >= 3 ? faibles : Array(faibles.prefix(4))) where s.gens[g].coeur < REG.coeurMax { s.coeur(g, 1); repas.nourris.append(s.gens[g].id) }
+    }
+    x.c = c
+    return repas
+}
+/// après la nuit : le frais qui reste se gâte en partie, les braises rendent une bûche par poêle rallumé au même endroit
+func apresRepas(_ s: inout Partie, _ x: inout Extra, _ feux: [Int], _ repas: inout Repas) {
+    var c = x.c
+    c.frais = min(c.frais, s.vivres)
+    let perdus = fraisPerdus(c.frais)
+    c.frais -= perdus; s.vivres -= perdus; c.gaspille += perdus; repas.perdus = perdus
+    let gain = feux.filter { c.braises.contains($0) }.count
+    s.bois += gain; repas.braises = gain
+    c.braises = feux; c.ration = 1; c.marmite = false
+    x.c = c
+}

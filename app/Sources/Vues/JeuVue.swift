@@ -12,7 +12,7 @@ struct JeuVue: View {
     @State private var fiche: IdVoisin?
     @State private var gesteDemontage: Int?
 
-    enum Feuille: String, Identifiable { case ville, atelier, reconforter; var id: String { rawValue } }
+    enum Feuille: String, Identifiable { case ville, atelier, reconforter, cuisine; var id: String { rawValue } }
 
     var moment: Moment {
         if jeu.s.tempete { return .tempete }
@@ -52,6 +52,7 @@ struct JeuVue: View {
             case .ville: VilleVue()
             case .atelier: AtelierVue()
             case .reconforter: ReconforterVue()
+            case .cuisine: CuisineVue()
             }
         }
         .onChange(of: jeu.phase) { _, ph in
@@ -114,7 +115,7 @@ struct BarreHaut: View {
             }
             HStack(spacing: 8) {
                 Reserve(icone: "res_bois", nom: T("res.bois"), valeur: jeu.s.bois)
-                Reserve(icone: "res_vivres", nom: T("res.vivres"), valeur: jeu.s.vivres)
+                Reserve(icone: "res_vivres", nom: T("res.vivres"), valeur: jeu.s.vivres, frais: min(jeu.x.c.frais, jeu.s.vivres))
                 Reserve(icone: "res_metal", nom: T("res.metal"), valeur: jeu.s.pieces)
                 Spacer(minLength: 4)
                 Meteo()
@@ -127,19 +128,30 @@ struct BarreHaut: View {
 
 struct Reserve: View {
     let icone: String, nom: String, valeur: Int
-    @State private var ancien = 0
+    var frais: Int? = nil
     @State private var pulse = false
+    @State private var deltas: [Delta] = []
     var body: some View {
         HStack(spacing: 4) {
             Image(icone).resizable().scaledToFit().frame(width: 24, height: 24)
             Text("\(valeur)").font(.system(size: 17, weight: .bold, design: .rounded)).monospacedDigit().contentTransition(.numericText())
+            // la part de frais dans les vivres : elle se perd si on ne la mange pas ou si on ne la met pas en bocaux
+            if let f = frais, f > 0 {
+                HStack(spacing: 1) { Image(systemName: "leaf.fill").font(.system(size: 9)); Text("\(f)").font(.system(size: 12, weight: .bold, design: .rounded)).monospacedDigit().contentTransition(.numericText()) }
+                    .foregroundStyle(Color(red: 0.6, green: 0.95, blue: 0.55)).transition(.scale.combined(with: .opacity))
+            }
         }
         .padding(.horizontal, 8).padding(.vertical, 4)
         .background(.ultraThinMaterial, in: Capsule())
         .scaleEffect(pulse ? 1.15 : 1)
         .foregroundStyle(.white)
+        .overlay { ZStack { ForEach(deltas) { DeltaVolant(n: $0.n) } } }
+        .animation(.spring(response: 0.3, dampingFraction: 0.6), value: frais)
         .accessibilityElement(children: .ignore).accessibilityLabel("\(nom) \(valeur)")
-        .onChange(of: valeur) { o, n in withAnimation(.spring(response: 0.25, dampingFraction: 0.4)) { pulse = true }; DispatchQueue.main.asyncAfter(deadline: .now() + 0.3) { withAnimation { pulse = false } } }
+        .onChange(of: valeur) { o, n in
+            withAnimation(.spring(response: 0.25, dampingFraction: 0.4)) { pulse = true }; DispatchQueue.main.asyncAfter(deadline: .now() + 0.3) { withAnimation { pulse = false } }
+            let d = Delta(n: n - o); deltas.append(d); DispatchQueue.main.asyncAfter(deadline: .now() + 1.4) { deltas.removeAll { $0.id == d.id } }
+        }
     }
 }
 
@@ -159,9 +171,11 @@ struct Meteo: View {
 struct Temperatures: View {
     @Environment(Jeu.self) private var jeu
     var body: some View {
+        let braises = braisesCeSoir(jeu.s, jeu.x)
         HStack(spacing: 10) {
             Label(T("soir.cout", jeu.s.coutFeu), systemImage: "flame.fill")
-            Label(T("soir.soupe", jeu.s.soupe), systemImage: "fork.knife")
+            if braises > 0 { Label(T("soir.braises", braises), systemImage: "sparkles").foregroundStyle(Color(red: 1, green: 0.7, blue: 0.4)).accessibilityIdentifier("soir_braises") }
+            Label(T("soir.soupe", coutRation(jeu.s, rationServie(jeu.s, jeu.x))), systemImage: "fork.knife")
         }
         .font(.system(size: 13, weight: .semibold)).foregroundStyle(.white)
         .padding(.vertical, 6)

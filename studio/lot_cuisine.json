@@ -1,0 +1,92 @@
+[
+ {
+  "nom": "lieu_fourneau",
+  "prompt": "Top-down view, directly from above, of a large black cast-iron cooking pot full of simmering vegetable soup standing on the top plate of an old cast-iron wood stove, the round pot fills the center of the image, orange fire glow visible through the stove rings around it, a worn wooden floor at the edges. Cinematic still photograph of a detailed handcrafted miniature set, 1960s Paris in a hard winter during a power cut, rich realistic materials, warm lamp light, ultra detailed, sharp, premium game illustration, no text, no letters, no people.",
+  "w": 1088,
+  "h": 1088,
+  "n": 2,
+  "seed": 99601,
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "lieu_table",
+  "prompt": "Top-down view, directly from above, of an old rustic wooden kitchen table lit by a candle, a folded checked cloth and a small knife at one edge, a few crumbs, the center and the lower half of the table left completely empty. Cinematic still photograph of a detailed handcrafted miniature set, 1960s Paris in a hard winter during a power cut, rich realistic materials, warm lamp light, ultra detailed, sharp, premium game illustration, no text, no letters, no people.",
+  "w": 1088,
+  "h": 1088,
+  "n": 1,
+  "seed": 99602,
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "lieu_gardemanger",
+  "prompt": "Front view of old wooden pantry shelves in a cold cellar lit by a single candle, a few glass preserving jars, two tin cans, a small crate with potatoes and carrots, a string of onions hanging, most shelves half empty, frost on the stone wall. Cinematic still photograph of a detailed handcrafted miniature set, 1960s Paris in a hard winter during a power cut, rich realistic materials, warm lamp light, ultra detailed, sharp, premium game illustration, no text, no letters, no people.",
+  "w": 1088,
+  "h": 832,
+  "n": 2,
+  "seed": 99603,
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "res_bocal",
+  "prompt": "A single empty old glass preserving jar, open, without lid, front view, standing upright. Single object centered on a plain dark warm-brown seamless background, soft warm studio light, handcrafted miniature, ultra detailed, sharp, no text.",
+  "w": 768,
+  "h": 768,
+  "n": 1,
+  "seed": 99604,
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "res_bocalplein",
+  "prompt": "A single old glass preserving jar filled with cooked vegetables in broth, closed with a metal clip lid and an orange rubber seal, front view, standing upright. Single object centered on a plain dark warm-brown seamless background, soft warm studio light, handcrafted miniature, ultra detailed, sharp, no text.",
+  "w": 768,
+  "h": 768,
+  "n": 1,
+  "seed": 99605,
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "res_patate",
+  "prompt": "A single raw potato with a little soil on its skin. Single object centered on a plain dark warm-brown seamless background, soft warm studio light, handcrafted miniature, ultra detailed, sharp, no text.",
+  "w": 768,
+  "h": 768,
+  "n": 1,
+  "seed": 99606,
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "res_carotte",
+  "prompt": "A single raw carrot with a short green top, lying diagonally. Single object centered on a plain dark warm-brown seamless background, soft warm studio light, handcrafted miniature, ultra detailed, sharp, no text.",
+  "w": 768,
+  "h": 768,
+  "n": 1,
+  "seed": 99607,
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "res_oignon",
+  "prompt": "A single yellow onion with dry papery skin. Single object centered on a plain dark warm-brown seamless background, soft warm studio light, handcrafted miniature, ultra detailed, sharp, no text.",
+  "w": 768,
+  "h": 768,
+  "n": 1,
+  "seed": 99608,
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "res_louche",
+  "prompt": "A single old wooden cooking spoon with a long handle, lying diagonally, the bowl of the spoon at the bottom left. Single object centered on a plain dark warm-brown seamless background, soft warm studio light, handcrafted miniature, ultra detailed, sharp, no text.",
+  "w": 768,
+  "h": 768,
+  "n": 1,
+  "seed": 99609,
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "res_bol",
+  "prompt": "A single enamel bowl full of hot vegetable soup seen from directly above, perfectly round. Single object centered on a plain dark warm-brown seamless background, soft warm studio light, handcrafted miniature, ultra detailed, sharp, no text.",
+  "w": 768,
+  "h": 768,
+  "n": 1,
+  "seed": 99610,
+  "api": "http://127.0.0.1:8188"
+ }
+]

@@ -33,6 +33,7 @@
 		7402F5552490A6A8823A8640 /* sfx_atelier.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = C20D5345CE56E5745F52B986 /* sfx_atelier.mp3 */; };
 		76DE15745A874CFEABB2180C /* Jeu.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC5770D996E3D6D7862F1448 /* Jeu.swift */; };
 		78C698960B7FDDA20634384D /* sfx_tresor.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = D07CB9156DD555B6540739F4 /* sfx_tresor.mp3 */; };
+		7900A62AF396A946319F3646 /* Cuisine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6560ACEF5990E6E95FB799C2 /* Cuisine.swift */; };
 		7ED6F1131C71F5E865B1B5E1 /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10F9873290FD148F3FC44162 /* App.swift */; };
 		81B7F516B51FFDC41432AB0B /* sfx_pelle.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = A6316716831CA58D6A0D7B93 /* sfx_pelle.mp3 */; };
 		8B3D6D80BAF72AF448B09853 /* Cinematique.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A90EC483E98706CFB756A58 /* Cinematique.swift */; };
@@ -104,6 +105,7 @@
 		537A4E521AD83F6977228F4A /* sfx_pas_neige.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = sfx_pas_neige.mp3; sourceTree = "<group>"; };
 		56976CEBAFCE3D5608E6B4E6 /* Feuilles.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Feuilles.swift; sourceTree = "<group>"; };
 		5C69A82C27957C8879382158 /* ApercuTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApercuTests.swift; sourceTree = "<group>"; };
+		6560ACEF5990E6E95FB799C2 /* Cuisine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Cuisine.swift; sourceTree = "<group>"; };
 		6865168C345F15E1DF030B3D /* Superpositions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Superpositions.swift; sourceTree = "<group>"; };
 		6F297D18EEBED15411C537E8 /* sfx_demonte_volets.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = sfx_demonte_volets.mp3; sourceTree = "<group>"; };
 		702C0037F5610A3C32A0D9E0 /* sfx_trouvaille.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = sfx_trouvaille.mp3; sourceTree = "<group>"; };
@@ -243,6 +245,7 @@
 			isa = PBXGroup;
 			children = (
 				7A90EC483E98706CFB756A58 /* Cinematique.swift */,
+				6560ACEF5990E6E95FB799C2 /* Cuisine.swift */,
 				86FD4AB7AFD08D9D53CC7615 /* Ecrans.swift */,
 				CA257CD01BA5800C71A989A8 /* Effets.swift */,
 				524CF9B5FA97894EE7A966E4 /* Expedition.swift */,
@@ -459,6 +462,7 @@
 				0B13C5FE694C1A5579E83202 /* Boutique.swift in Sources */,
 				E5BD38E97C0F2DEF7F1C5619 /* Carnet.swift in Sources */,
 				8B3D6D80BAF72AF448B09853 /* Cinematique.swift in Sources */,
+				7900A62AF396A946319F3646 /* Cuisine.swift in Sources */,
 				FD7AE6F4CD195CD5A5F58759 /* Ecrans.swift in Sources */,
 				E7EE91A088776B99AA694E91 /* Effets.swift in Sources */,
 				E58CBAE7ADDA96CF839959FA /* Expedition.swift in Sources */,
