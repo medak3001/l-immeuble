@@ -38,7 +38,12 @@ struct Racine: View {
         .id(langue)
         .preferredColorScheme(.dark)
         .task { await Boutique.shared.demarrer() }
-        .onAppear { if ProcessInfo.processInfo.arguments.contains("-enJeu") && jeu != nil { enJeu = true } }
+        .onAppear {
+            let a = ProcessInfo.processInfo.arguments
+            if a.contains("-enJeu") && jeu != nil { enJeu = true }
+            // capture de l'écran d'achat pour la revue App Store (jamais utilisé en jeu)
+            if a.contains("-ecranAchat"), let j = jeu { j.phase = .achat; enJeu = true }
+        }
         .onReceive(NotificationCenter.default.publisher(for: .retourAccueil)) { _ in jeu = Jeu.charger(); enJeu = false }
     }
 }
