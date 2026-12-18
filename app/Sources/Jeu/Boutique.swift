@@ -7,7 +7,7 @@ final class Boutique {
     static let shared = Boutique()
     static let produitID = "immeuble.hiver.complet"
     /// builds de test (TestFlight) entièrement débloqués ; METTRE false pour la version finale App Store
-    static let buildTest = true
+    static let buildTest = false
 
     private(set) var produit: Product?
     private(set) var debloque = UserDefaults.standard.bool(forKey: "hiverComplet")
