@@ -33,6 +33,7 @@ struct Carnet: Codable {
         let record = sc > (c.meilleur[m] ?? 0)
         c.hivers += 1; c.flocons += fl
         c.meilleur[m] = max(c.meilleur[m] ?? 0, sc); c.etoiles[m] = max(c.etoiles[m] ?? 0, et)
+        if et >= 1 { DemandeAvis.reussite(seuil: 2) }   // note App Store : apres le 2e hiver reussi, une fois par version
         let fin = jeu.s.fin.rawValue
         let finNouvelle = !c.fins.contains(fin); if finNouvelle { c.fins.append(fin) }
         for q in jeu.x.souvenirs where !c.souvenirs.contains(q) { c.souvenirs.append(q) }
