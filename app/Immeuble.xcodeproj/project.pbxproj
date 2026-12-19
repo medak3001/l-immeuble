@@ -8,6 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		019426A93EB23E9850D6E509 /* JeuVue.swift in Sources */ = {isa = PBXBuildFile; fileRef = F44BC0CBB9BD40EFD4532FD4 /* JeuVue.swift */; };
+		05AA6354867668694798EFAA /* AppStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABFAF59567099746B762A748 /* AppStoreTests.swift */; };
 		063951955221DD9F2E2DEC0D /* sfx_incident.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = A2AB7673ACABDB349906987E /* sfx_incident.mp3 */; };
 		0667C597EF611F69F74860C6 /* amb_craquements.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = C6BF6F97C8E0796B6CB13880 /* amb_craquements.mp3 */; };
 		0A41754D286A7B889C5AF780 /* vlc_lila_2.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 7CE21CDC2FEC8840634E05D4 /* vlc_lila_2.mp3 */; };
@@ -48,6 +49,7 @@
 		AF91D1D4FCFA2D89E614E264 /* Superpositions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6865168C345F15E1DF030B3D /* Superpositions.swift */; };
 		B05239F9916203AF9D3FAC71 /* amb_soupe.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 211FDC633CF439D01F5F1778 /* amb_soupe.mp3 */; };
 		B3C325C43504E1D22737FDCC /* immeuble_plan.json in Resources */ = {isa = PBXBuildFile; fileRef = 9CCAA022F5799F33FF024EF4 /* immeuble_plan.json */; };
+		B692F14883B76B54962AA609 /* DemandeAvis.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B18E76C7D5B8C00EB671E27 /* DemandeAvis.swift */; };
 		BF3BE9FA96CCBD50418E2E35 /* vlc_lila_1.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 8735B85AB68DB5ADF8C6487B /* vlc_lila_1.mp3 */; };
 		C01AC8B5F7E5FE4D09411C01 /* sfx_demonte_parquet.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = AE533B21D139C88E47D9680F /* sfx_demonte_parquet.mp3 */; };
 		C06C4863BC3AE81E0FD57F46 /* tempete_court.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = D861BED523713401C3A8B0B3 /* tempete_court.mp4 */; };
@@ -89,6 +91,7 @@
 		06D98EE025D2507358B669FB /* Immeuble.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Immeuble.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		06ED7A79DB3463DADDAED45D /* Nuit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Nuit.swift; sourceTree = "<group>"; };
 		07C9F347EB1AF6E7A8A252BF /* Voisins2.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Voisins2.swift; sourceTree = "<group>"; };
+		0B18E76C7D5B8C00EB671E27 /* DemandeAvis.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemandeAvis.swift; sourceTree = "<group>"; };
 		0CE8D234BFAAF99D253B44C9 /* sfx_demonte_meubles.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = sfx_demonte_meubles.mp3; sourceTree = "<group>"; };
 		0F47D023F297875CD4F5FE8D /* PartieTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PartieTests.swift; sourceTree = "<group>"; };
 		10F9873290FD148F3FC44162 /* App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
@@ -124,6 +127,7 @@
 		A6316716831CA58D6A0D7B93 /* sfx_pelle.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = sfx_pelle.mp3; sourceTree = "<group>"; };
 		AB39AF0397D8517E7AE30328 /* amb_tempete.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = amb_tempete.mp3; sourceTree = "<group>"; };
 		AB5F6E0C172D452FC0A7AC33 /* sfx_allumette.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = sfx_allumette.mp3; sourceTree = "<group>"; };
+		ABFAF59567099746B762A748 /* AppStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStoreTests.swift; sourceTree = "<group>"; };
 		AC5770D996E3D6D7862F1448 /* Jeu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Jeu.swift; sourceTree = "<group>"; };
 		AE533B21D139C88E47D9680F /* sfx_demonte_parquet.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = sfx_demonte_parquet.mp3; sourceTree = "<group>"; };
 		B19E870AC8F8A5C5B46DE0E0 /* sfx_vitre.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = sfx_vitre.mp3; sourceTree = "<group>"; };
@@ -265,6 +269,7 @@
 			isa = PBXGroup;
 			children = (
 				5C69A82C27957C8879382158 /* ApercuTests.swift */,
+				ABFAF59567099746B762A748 /* AppStoreTests.swift */,
 				4BC6EDCF43D333811AF42984 /* DemarrageTests.swift */,
 				33E061772B748F1194BFC1AD /* GestesTests.swift */,
 				C74B92343EFC3ED54B916D7B /* ModeTests.swift */,
@@ -287,6 +292,7 @@
 			children = (
 				EA5E82A741A65BBAC954948A /* Boutique.swift */,
 				B3FDA905DA39C9BA3629AA7A /* Carnet.swift */,
+				0B18E76C7D5B8C00EB671E27 /* DemandeAvis.swift */,
 				AC5770D996E3D6D7862F1448 /* Jeu.swift */,
 				E248C4CA69CD375AB2BCB829 /* Sons.swift */,
 				3AAF9A9BD13515113294668A /* Textes.swift */,
@@ -463,6 +469,7 @@
 				E5BD38E97C0F2DEF7F1C5619 /* Carnet.swift in Sources */,
 				8B3D6D80BAF72AF448B09853 /* Cinematique.swift in Sources */,
 				7900A62AF396A946319F3646 /* Cuisine.swift in Sources */,
+				B692F14883B76B54962AA609 /* DemandeAvis.swift in Sources */,
 				FD7AE6F4CD195CD5A5F58759 /* Ecrans.swift in Sources */,
 				E7EE91A088776B99AA694E91 /* Effets.swift in Sources */,
 				E58CBAE7ADDA96CF839959FA /* Expedition.swift in Sources */,
@@ -485,6 +492,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				F8FF5CCFC7CF5F2D0A49EF04 /* ApercuTests.swift in Sources */,
+				05AA6354867668694798EFAA /* AppStoreTests.swift in Sources */,
 				A2D0F86748022946767DA0C2 /* DemarrageTests.swift in Sources */,
 				61C05EF057C98D4A1E03B576 /* GestesTests.swift in Sources */,
 				A99739A56BA1F30564FA45CB /* ModeTests.swift in Sources */,

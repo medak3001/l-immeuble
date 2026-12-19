@@ -1,0 +1,12 @@
+[
+ {
+  "nom": "phare_archipel_gris",
+  "image": "archipel_gris_in.png",
+  "prompt": "Outpaint this picture: replace the flat grey frame around the picture with a natural continuation of the scene. Left, right and bottom of the frame become more rough dark stormy open sea at night with waves and rain, the top of the frame becomes more dark storm clouds. No grey left anywhere. No new islands, no new rocks, no boats, no lighthouse added. Keep the two islands, the two lighthouses, the hut, the jetty and the trees exactly the same, same size and same position.",
+  "w": 1664,
+  "h": 768,
+  "n": 2,
+  "seed": 99991,
+  "api": "http://127.0.0.1:8189"
+ }
+]

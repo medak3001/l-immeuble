@@ -1,0 +1,12 @@
+[
+ {
+  "nom": "phare_archipel_fond",
+  "image": "phare_archipel_3_00001_.png",
+  "prompt": "Remove the two faint beams of light coming out of the two lighthouses and fill these areas with the same dark stormy sky. Keep both lighthouse lanterns glowing warm. Keep the two islands, the lighthouses, the hut, the jetty, the trees, the rocks, the waves, the rain and everything else exactly the same.",
+  "w": 1664,
+  "h": 768,
+  "n": 1,
+  "seed": 99961,
+  "api": "http://127.0.0.1:8189"
+ }
+]

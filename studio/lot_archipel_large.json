@@ -1,0 +1,12 @@
+[
+ {
+  "nom": "phare_archipel_large",
+  "image": "archipel_large_in.png",
+  "prompt": "The outer border of this image is a mirrored copy: repaint only the outer border band on the left, right, top and bottom edges so that it becomes natural open stormy sea at night and dark storm sky, seamless with the center, with no mirrored or repeated shapes, no extra islands, no extra rocks, no boats. Keep the two islands, the two lighthouses, the hut, the jetty, the trees and the whole center of the image exactly the same, same size and same position.",
+  "w": 1664,
+  "h": 768,
+  "n": 2,
+  "seed": 99971,
+  "api": "http://127.0.0.1:8189"
+ }
+]

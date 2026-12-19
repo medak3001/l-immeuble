@@ -1,0 +1,11 @@
+[
+ {
+  "nom": "phare_paysage",
+  "prompt": "A tiny rocky island diorama alone in the middle of a wide dark stormy sea at night, seen from a high three-quarter top view, wide landscape shot: the island is small and sits in the exact center of the image, with a lot of open rough sea on every side of it, left, right, in front and behind. On the island: a white and red lighthouse with a warm glowing lantern room, a small keeper's cottage with lit windows, a few pine trees, and one wooden jetty on stilts reaching into the water at the front left of the island. Waves crash on the rocks with white foam, heavy rain, dark storm clouds only in a thin band at the very top. No boat, no ship, no light beam. In-game screenshot of a premium stylized 3D mobile game running in real time on a phone, landscape orientation, clean readable shapes, soft global illumination, rich but simple materials, cinematic lighting, no text, no letters, no user interface, no people.",
+  "w": 1664,
+  "h": 768,
+  "n": 3,
+  "seed": 99901,
+  "api": "http://127.0.0.1:8188"
+ }
+]

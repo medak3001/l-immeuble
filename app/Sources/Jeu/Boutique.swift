@@ -8,6 +8,9 @@ final class Boutique {
     static let produitID = "immeuble.hiver.complet"
     /// builds de test (TestFlight) entièrement débloqués ; METTRE false pour la version finale App Store
     static let buildTest = false
+    /// Sortie gratuite (décision de Mohamed, 19/12) : tout est débloqué et l'achat n'apparaît nulle part.
+    /// Le code d'achat reste en place : le jour où l'appli devient payante (achat intégré), il suffit de mettre false.
+    static let gratuit = true
 
     private(set) var produit: Product?
     private(set) var debloque = UserDefaults.standard.bool(forKey: "hiverComplet")

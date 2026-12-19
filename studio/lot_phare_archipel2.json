@@ -1,0 +1,11 @@
+[
+ {
+  "nom": "phare_archipel2",
+  "prompt": "Very wide aerial view from far away and high above of a huge dark stormy sea at night with two tiny rocky islands far apart from each other. Each island is small, about one seventh of the image width. The left island sits at one quarter of the image width, the right island at three quarters, both in the middle of the image height, with a very wide open channel of rough dark sea between them and a lot of open sea all around them, in front, behind and on both sides. On the left island: a white and blue striped lighthouse with a warm glowing lantern room and two pine trees. On the right island: a stone lighthouse with a green roof and a warm glowing lantern room, a small fisherman's hut with lit windows, and one wooden jetty on stilts reaching into the water at the front of the island toward the channel. Waves crash on the rocks with white foam, heavy rain, the horizon and dark storm clouds only in a thin band at the very top. The lanterns glow but cast no light beam at all. No boat, no ship. In-game screenshot of a premium stylized 3D mobile game running in real time on a phone, landscape orientation, clean readable shapes, soft global illumination, rich but simple materials, cinematic lighting, no text, no letters, no user interface, no people.",
+  "w": 1664,
+  "h": 768,
+  "n": 4,
+  "seed": 99981,
+  "api": "http://127.0.0.1:8188"
+ }
+]

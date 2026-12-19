@@ -1,0 +1,29 @@
+[
+ {
+  "nom": "obj_phare",
+  "prompt": "A tall old lighthouse tower: white painted masonry with one wide red band in the middle, a round stone base with a small wooden door, three small windows, an iron gallery with railing at the top, a glass lantern room and a dark metal dome with a spike. Single object, complete and entirely visible, centered, three-quarter view from slightly above, on a plain light grey seamless background, soft even studio light, stylized hand-painted 3D game asset, clean readable shapes, ultra detailed, sharp, no text, no water, no people.",
+  "w": 832,
+  "h": 1344,
+  "n": 1,
+  "seed": 99821,
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "obj_ilot",
+  "prompt": "A small rocky island base seen as an isolated game diorama piece: a ring of big dark wet angular boulders, a flat grassy top with a winding stone path, a short wooden jetty on stilts at one side, a small wooden fence. No buildings, no trees. Single object, complete and entirely visible, centered, three-quarter view from slightly above, on a plain light grey seamless background, soft even studio light, stylized hand-painted 3D game asset, clean readable shapes, ultra detailed, sharp, no text, no water, no people.",
+  "w": 1216,
+  "h": 1024,
+  "n": 1,
+  "seed": 99822,
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "obj_sapin",
+  "prompt": "A single dark green pine tree with layered branches and a short brown trunk. Single object, complete and entirely visible, centered, three-quarter view from slightly above, on a plain light grey seamless background, soft even studio light, stylized hand-painted 3D game asset, clean readable shapes, ultra detailed, sharp, no text, no water, no people.",
+  "w": 832,
+  "h": 1216,
+  "n": 1,
+  "seed": 99823,
+  "api": "http://127.0.0.1:8188"
+ }
+]

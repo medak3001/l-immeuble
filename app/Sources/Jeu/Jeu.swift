@@ -65,7 +65,7 @@ final class Jeu {
     var journal: [String] = []
 
     static let fichier = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask)[0].appendingPathComponent("hiver.json")
-    static var testsDebloques: Bool { ProcessInfo.processInfo.arguments.contains("-toutDebloque") || Boutique.buildTest }
+    static var testsDebloques: Bool { ProcessInfo.processInfo.arguments.contains("-toutDebloque") || Boutique.buildTest || Boutique.gratuit }
 
     init(partie: Partie, extra: Extra, premiere: Bool) {
         s = partie; x = extra; self.premiere = premiere

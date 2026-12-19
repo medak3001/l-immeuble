@@ -1,0 +1,29 @@
+[
+ {
+  "nom": "res_recif",
+  "prompt": "A small cluster of three dark wet jagged sea rocks seen from a three-quarter view from above, with white sea foam around their base. Single object centered on a plain dark warm-brown seamless background, soft studio light, stylized hand-painted 3D game asset, ultra detailed, sharp, no text.",
+  "w": 768,
+  "h": 768,
+  "n": 2,
+  "seed": 99901,
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "res_bouee",
+  "prompt": "A red and white sea navigation buoy with a small lantern on top, seen from a three-quarter view from above. Single object centered on a plain dark warm-brown seamless background, soft studio light, stylized hand-painted 3D game asset, ultra detailed, sharp, no text.",
+  "w": 768,
+  "h": 768,
+  "n": 1,
+  "seed": 99903,
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "icone_phare",
+  "prompt": "App icon illustration, square, no rounded corners, no border: a red and white striped lighthouse on a small dark rock, its warm golden beam sweeping across a deep blue stormy night sea, bold simple shapes, strong contrast, the lighthouse large and centered, stylized hand-painted 3D game art, no text, no letters.",
+  "w": 1024,
+  "h": 1024,
+  "n": 3,
+  "seed": 99905,
+  "api": "http://127.0.0.1:8188"
+ }
+]

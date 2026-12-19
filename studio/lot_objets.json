@@ -1,0 +1,29 @@
+[
+ {
+  "nom": "obj_chalutier",
+  "prompt": "A small old wooden fishing trawler boat: dark red hull with a white stripe, small white wheelhouse cabin with lit windows, a mast with a boom and rigging, nets and crates on the deck. Single object, complete and entirely visible, centered, three-quarter view from slightly above, on a plain light grey seamless background, soft even studio light, stylized hand-painted 3D game asset, clean readable shapes, ultra detailed, sharp, no text, no water, no people.",
+  "w": 1024,
+  "h": 1024,
+  "n": 2,
+  "seed": 99801,
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "obj_barque",
+  "prompt": "A small old wooden rowing boat with two bench seats and two oars resting inside, weathered planks. Single object, complete and entirely visible, centered, three-quarter view from slightly above, on a plain light grey seamless background, soft even studio light, stylized hand-painted 3D game asset, clean readable shapes, ultra detailed, sharp, no text, no water, no people.",
+  "w": 1024,
+  "h": 1024,
+  "n": 1,
+  "seed": 99802,
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "obj_chalet",
+  "prompt": "A small lighthouse keeper's wooden cottage: dark timber walls, slate gable roof with one dormer window, stone chimney, small covered porch with two posts, warm lit windows, a wooden door. Single object, complete and entirely visible, centered, three-quarter view from slightly above, on a plain light grey seamless background, soft even studio light, stylized hand-painted 3D game asset, clean readable shapes, ultra detailed, sharp, no text, no water, no people.",
+  "w": 1024,
+  "h": 1024,
+  "n": 1,
+  "seed": 99803,
+  "api": "http://127.0.0.1:8188"
+ }
+]

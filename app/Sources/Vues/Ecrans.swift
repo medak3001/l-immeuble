@@ -213,11 +213,11 @@ struct ReglagesVue: View {
                 Toggle(T("reglages.vitesse"), isOn: $rapides)
                 Toggle(T("reglages.chrono"), isOn: $sansChrono)
                 Toggle(T("reglages.gestes"), isOn: $gestesAuto)
-                Section {
+                if !Boutique.gratuit { Section {
                     if boutique.debloque { Label(T("achat.fait"), systemImage: "checkmark.seal.fill") }
                     else { Button(T("achat.bouton") + (boutique.prix.map { " · \($0)" } ?? "")) { Task { await boutique.acheter() } } }
                     Button(T("achat.restaurer")) { Task { await boutique.restaurer() } }
-                }
+                } }
             }
             .navigationTitle(T("reglages.titre"))
             .toolbar { ToolbarItem(placement: .confirmationAction) { Button("OK") { fermer() } } }

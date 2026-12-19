@@ -1,0 +1,29 @@
+[
+ {
+  "nom": "concept_phare",
+  "prompt": "A tiny rocky island diorama floating in a dark stormy sea at night, seen from a three-quarter top view: a white and red lighthouse with a warm glowing lantern room casting a visible light beam through rain, a small keeper's cottage with lit windows, a wooden jetty with a rowing boat, waves crashing on the rocks, a small fishing boat far away heading toward the light. In-game screenshot of a premium stylized 3D mobile game running in real time on a phone, portrait orientation, clean readable shapes, soft global illumination, rich but simple materials, shallow depth of field, cinematic lighting, no text, no letters, no user interface, no people.",
+  "w": 896,
+  "h": 1536,
+  "n": 2,
+  "seed": 99701,
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "concept_atelier",
+  "prompt": "Close top-down three-quarter view of a restorer's wooden workbench lit by a warm desk lamp: an antique brass music box opened and partly disassembled in the center, its cylinder, comb, tiny gears, springs and screws laid out neatly around it on a green felt mat, a small screwdriver, tweezers and a brush beside them, dust motes in the light, cosy dark workshop in the background. In-game screenshot of a premium stylized 3D mobile game running in real time on a phone, portrait orientation, clean readable shapes, soft global illumination, rich but simple materials, shallow depth of field, cinematic lighting, no text, no letters, no user interface, no people.",
+  "w": 896,
+  "h": 1536,
+  "n": 2,
+  "seed": 99702,
+  "api": "http://127.0.0.1:8188"
+ },
+ {
+  "nom": "concept_coffre",
+  "prompt": "A mysterious ornate mechanical puzzle box made of dark walnut wood and aged brass standing on a round table in a dim study, seen from a three-quarter view: brass dials, a small crank, sliding panels, an engraved compass rose on the lid, one drawer half open with a glowing blue crystal key inside, warm candle light from the side and a cold blue glow coming from the seams of the box. In-game screenshot of a premium stylized 3D mobile game running in real time on a phone, portrait orientation, clean readable shapes, soft global illumination, rich but simple materials, shallow depth of field, cinematic lighting, no text, no letters, no user interface, no people.",
+  "w": 896,
+  "h": 1536,
+  "n": 2,
+  "seed": 99703,
+  "api": "http://127.0.0.1:8188"
+ }
+]
